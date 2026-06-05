@@ -1,5 +1,8 @@
 # Reactorcore's Text Generator Nexus
 
+<img width="1920" height="1080" alt="textgen nexus 1" src="https://github.com/user-attachments/assets/1a624893-82bd-418e-8113-a3aeb3cb9557" />
+
+
 A collection of 31 curated random text generators for AI image prompts, writing ideas, and creative inspiration. Each generator combines hand-curated word lists as wildcards to produce thousands or millions of unique, usable entries with maximum variety and minimal nonsense.
 
 **To open it, run one of these shortcuts:**
