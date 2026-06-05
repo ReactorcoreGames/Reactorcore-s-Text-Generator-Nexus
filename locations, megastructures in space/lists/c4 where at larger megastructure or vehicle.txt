@@ -1,0 +1,888 @@
+atmospheric harvester structure__
+gas skimmer vehicle__
+gas refinery structure__
+cloud city__
+atmospheric station__
+gas giant rover__
+gas giant diver__
+gas giant drillship__
+gas giant habitat__
+gas giant power plant__
+atmospheric glider__
+gas giant outpost__
+gas giant skyhook__
+gas giant mining rig__
+gas giant weather station__
+gas giant balloon colony__
+gas giant transport ship__
+gas giant resource extractor__
+gas giant observatory station__
+gas giant communications array__
+gas giant science vessel__
+gas giant drone swarm__
+gas giant military base__
+gas giant stormchaser__
+gas giant icebreaker ship__
+gas giant magnetosphere research station__
+gas giant habitat module__
+gas giant terraforming station__
+gas giant gravitational wave observatory__
+planetary surface outpost__
+planetary core outpost__
+planetary mantle outpost__
+planetary crust outpost__
+planetary atmosphere outpost__
+planetary rings outpost__
+planetary orbit outpost__
+stellar surface outpost__
+stellar core outpost__
+stellar corona outpost__
+stellar nebula outpost__
+interstellar medium outpost__
+interstellar cloud outpost__
+intergalactic void outpost__
+galactic disc outpost__
+galactic halo outpost__
+galactic cluster outpost__
+galactic filament outpost__
+cosmic web outpost__
+dark matter halo outpost__
+lunar surface outpost__
+lunar mare outpost__
+lunar highlands outpost__
+lunar craters outpost__
+gaseous atmosphere outpost__
+gaseous storm outpost__
+gaseous vortex outpost__
+frozen surface outpost__
+molten interior outpost__
+celestial debris field outpost__
+asteroid belt outpost__
+cometary cloud outpost__
+meteoric stream outpost__
+quasar jet outpost__
+pulsar magnetosphere outpost__
+black hole accretion disk outpost__
+wormhole mouth outpost__
+dimensional rift outpost__
+planetary exosphere outpost__
+planetary ionosphere outpost__
+planetary stratosphere outpost__
+planetary troposphere outpost__
+stellar photosphere outpost__
+stellar chromosphere outpost__
+lunar regolith outpost__
+cometary nucleus outpost__
+cometary coma outpost__
+cometary tail outpost__
+cometary trail outpost__
+nebula interior outpost__
+nebula edge outpost__
+asteroid interior outpost__
+asteroid surface outpost__
+debris cloud outpost__
+debris stream outpost__
+wormhole interior outpost__
+wormhole exit outpost__
+planet outpost__
+moon outpost__
+star outpost__
+atmosphere outpost__
+orbit outpost__
+deep space outpost__
+celestial body outpost__
+cosmic realm outpost__
+astral plane outpost__
+galactic expanse outpost__
+void outpost__
+nebula outpost__
+cluster outpost__
+comet outpost__
+meteor outpost__
+quasar outpost__
+pulsar outpost__
+black hole outpost__
+wormhole outpost__
+dimension outpost__
+dyson sphere megastructure sector__
+ringworld megastructure sector__
+arcology megastructure sector__
+o'neill cylinder megastructure sector__
+space elevator megastructure sector__
+orbital ring megastructure sector__
+topopolis megastructure sector__
+bishop ring megastructure sector__
+mckendree cylinder megastructure sector__
+globus cassus megastructure sector__
+matrioshka brain megastructure sector__
+hyperloop megastructure sector__
+space fountain megastructure sector__
+launch loop megastructure sector__
+orbital tower megastructure sector__
+space bridge megastructure sector__
+stanford torus megastructure sector__
+bernal sphere megastructure sector__
+banks orbital megastructure sector__
+alderson disk megastructure sector__
+birch planet megastructure sector__
+heliopause electrostatic rapid transit system megastructure sector__
+shkadov thruster megastructure sector__
+stellar engine megastructure sector__
+penrose sphere megastructure sector__
+kugelblitz black hole power plant megastructure sector__
+interstellar arcology megastructure sector__
+supramundane planet megastructure sector__
+orbital halo megastructure sector__
+interstellar highway megastructure sector__
+stellar nursery megastructure sector__
+galactic superhighway megastructure sector__
+cosmic megalopolis megastructure sector__
+cosmic web megastructure sector__
+cosmic elevator megastructure sector__
+galactic garden megastructure sector__
+extragalactic bridge megastructure sector__
+cosmic engine megastructure sector__
+black hole tether megastructure sector__
+supermassive black hole mining facility megastructure sector__
+cosmic energy harvester megastructure sector__
+dyson swarm megastructure sector__
+nicoll-dyson beam megastructure sector__
+cosmic power plant megastructure sector__
+wormhole generator megastructure sector__
+warp gate megastructure sector__
+hypergate megastructure sector__
+subspace tunnel megastructure sector__
+interstellar portal megastructure sector__
+gravity tractor megastructure sector__
+quantum entanglement communicator megastructure sector__
+black hole bomb megastructure sector__
+kugelblitz reactor megastructure sector__
+time dilation field generator megastructure sector__
+antimatter reactor megastructure sector__
+quantum vacuum energy harvester megastructure sector__
+quantum dot network megastructure sector__
+stellar power plant megastructure sector__
+dark energy manipulator megastructure sector__
+gravitational wave detector megastructure sector__
+neutronium forge megastructure sector__
+quark-gluon plasma generator megastructure sector__
+cosmic string manipulator megastructure sector__
+superstring resonator megastructure sector__
+cosmic supercomputer megastructure sector__
+galactic hypercomputer megastructure sector__
+extragalactic computer network megastructure sector__
+cosmic internet megastructure sector__
+cosmic ai megastructure sector__
+cosmic consciousness megastructure sector__
+subatomic engineering facility megastructure sector__
+subatomic transporter megastructure sector__
+quark manipulator megastructure sector__
+gluon accelerator megastructure sector__
+cosmic cloaking device megastructure sector__
+cosmic force field generator megastructure sector__
+galactic energy shield megastructure sector__
+galactic defense grid megastructure sector__
+galactic war machine megastructure sector__
+cosmic peacekeeper megastructure sector__
+cosmic terraformer megastructure sector__
+universal recycler megastructure sector__
+seasteading megastructure sector__
+floating cities megastructure sector__
+underwater habitats megastructure sector__
+terrestrial biosphere reserves megastructure sector__
+underground cities megastructure sector__
+vertical cities megastructure sector__
+subterranean megaplexes megastructure sector__
+eco-cities megastructure sector__
+bio-domes megastructure sector__
+geodesic cities megastructure sector__
+land reclamation projects megastructure sector__
+megabridges megastructure sector__
+mega-dams megastructure sector__
+subsea tunnels megastructure sector__
+supersized offshore wind farms megastructure sector__
+ocean thermal energy conversion plants megastructure sector__
+submarine power grids megastructure sector__
+artificial islands megastructure sector__
+megaports megastructure sector__
+mega-airports megastructure sector__
+mega-infrastructure corridors megastructure sector__
+intercontinental high-speed railways megastructure sector__
+supersized solar farms megastructure sector__
+mega-desalination plants megastructure sector__
+subterranean energy storage facilities megastructure sector__
+mega-canals megastructure sector__
+mega-tunnels megastructure sector__
+supersized data centers megastructure sector__
+supersized waste management facilities megastructure sector__
+planetary computing infrastructure megastructure sector__
+planetary power grid megastructure sector__
+planetary internet network megastructure sector__
+geoengineering projects megastructure sector__
+cloud seeding aerial facility megastructure sector__
+stratospheric aerosol injection station megastructure sector__
+terrestrial carbon capture and storage facilities megastructure sector__
+subsea carbon capture and storage facilities megastructure sector__
+underwater mining facilities megastructure sector__
+deep-sea research stations megastructure sector__
+floating nuclear power plants megastructure sector__
+floating solar power plants megastructure sector__
+subsea habitats for aquaculture megastructure sector__
+submarine internet cables megastructure sector__
+subsea oil and gas extraction facilities megastructure sector__
+supersized oil and gas pipelines megastructure sector__
+supersized freshwater pipelines megastructure sector__
+subsea gas hydrate extraction facilities megastructure sector__
+subsea methane hydrate extraction facilities megastructure sector__
+subsea rare earth element extraction facilities megastructure sector__
+seabed mineral extraction facilities megastructure sector__
+supersized hydropower plants megastructure sector__
+supersized wave energy converters megastructure sector__
+submarine communication cables megastructure sector__
+subsea monitoring networks megastructure sector__
+submarine military bases megastructure sector__
+underwater military installations megastructure sector__
+submarine defense systems megastructure sector__
+submarine detection systems megastructure sector__
+submarine surveillance systems megastructure sector__
+underwater robot swarm networks megastructure sector__
+underwater transportation networks megastructure sector__
+active support megastructure sector__
+alderson disc megastructure sector__
+arcology megatower megastructure sector__
+arkship megastructure sector__
+artificial sun megastructure sector__
+asteroid colonies megastructure sector__
+atlas pillars megastructure sector__
+black hole gravity generator megastructure sector__
+black hole power generator megastructure sector__
+bubble hab megastructure sector__
+buckyhabs megastructure sector__
+bwc megastructures megastructure sector__
+caplan thruster megastructure sector__
+carbon nanotubes megastructure sector__
+chainworlds megastructure sector__
+chandelier cities megastructure sector__
+clarketech megastructure sector__
+cube worlds megastructure sector__
+cylinder habitat megastructure sector__
+dark sky station megastructure sector__
+disc worlds & flat earths megastructure sector__
+dyson spheres megastructure sector__
+dyson spike megastructure sector__
+ecumenopolis megastructure sector__
+edersphere/ederworld megastructure sector__
+fusion candle megastructure sector__
+graphene megastructure sector__
+grav plating megastructure sector__
+hammer hab megastructure sector__
+helios drive megastructure sector__
+hoop world or donut world megastructure sector__
+hydroshell megastructure sector__
+interstellar black hole highway megastructure sector__
+interstellar laser highway megastructure sector__
+jenkins swarm megastructure sector__
+kalpana 1 megastructure sector__
+kipping terrascope megastructure sector__
+lagite megastructure sector__
+lofstrom loop megastructure sector__
+magmatter megastructure sector__
+matrioshka shellworld megastructure sector__
+megatelescope arrays megastructure sector__
+mini earth megastructure sector__
+mushroom habitat megastructure sector__
+neptunian chainsaw megastructure sector__
+nova drive megastructure sector__
+orbital plates megastructure sector__
+paperclip maximizer & grey goo megastructure sector__
+parabolic habitat megastructure sector__
+planet brain / jupiter brain megastructure sector__
+planet ships megastructure sector__
+planet swarm megastructure sector__
+planetary cycler/aldrin cycler megastructure sector__
+power beamers megastructure sector__
+quasar drive megastructure sector__
+quasite megastructure sector__
+red globular cluster megastructure sector__
+relativistic kill missile megastructure sector__
+ribbon worlds megastructure sector__
+ring habitat megastructure sector__
+rotacity or bowl hab megastructure sector__
+rungworld megastructure sector__
+shell world megastructure sector__
+shkadov thrusters megastructure sector__
+sky cities & cloud cities megastructure sector__
+skyhooks megastructure sector__
+smoke ring megastructure sector__
+solar mirrors megastructure sector__
+solar shades megastructure sector__
+sombrero planet megastructure sector__
+space elevetors megastructure sector__
+space farms megastructure sector__
+spin gravity megastructure sector__
+space towers megastructure sector__
+starlifting megastructure sector__
+statite megastructure sector__
+stellar pinwheel megastructure sector__
+stellaser megastructure sector__
+suntower megastructure sector__
+supramundane worlds megastructure sector__
+terran ring megastructure sector__
+unobtainium megastructure sector__
+valley house megastructure sector__
+world house megastructure sector__
+wormhole megastructure sector__
+gateways megastructure sector__
+habitats megastructure sector__
+ring worlds megastructure sector__
+science nexus megastructure sector__
+sentry array megastructure sector__
+matter decompressor megastructure sector__
+mega art installation megastructure sector__
+strategic coordination center megastructure sector__
+interstellar assembly megastructure sector__
+mega shipyard megastructure sector__
+aetherophasic engine megastructure sector__
+ruined megastructure sector__
+hyper relay megastructure sector__
+quantum catapult megastructure sector__
+gigastructure megastructure sector__
+orbital maintenance drop facility megastructure sector__
+synaptic relay megastructure sector__
+orbital filing system megastructure sector__
+orbital logistics systems megastructure sector__
+alloy processing facilities megastructure sector__
+the giga-mall megastructure sector__
+stratospheric ionization element megastructure sector__
+low gravity mega-refiner megastructure sector__
+climate optimization station megastructure sector__
+planetary defense hangar megastructure sector__
+planetary defense battery megastructure sector__
+planetary defense gun megastructure sector__
+orbital anchorage platform megastructure sector__
+orbital shipyard megastructure sector__
+orbital ring habitation module megastructure sector__
+asteroid manufactory megastructure sector__
+atmospheric purifier megastructure sector__
+attack moon megastructure sector__
+automated stripmine megastructure sector__
+behemoth planetcraft megastructure sector__
+ringworld, behemoth megastructure sector__
+birch world megastructure sector__
+crystal megabore megastructure sector__
+dynamic core ignitor megastructure sector__
+equatorial shipyard megastructure sector__
+fusion supressor megastructure sector__
+ringworld, gargantuan megastructure sector__
+gateway megastructure sector__
+geothermal stabilizer megastructure sector__
+hyperstructural assembly megastructure sector__
+interstellar habitat megastructure sector__
+kaiser moon megastructure sector__
+kugelblitz containment silo megastructure sector__
+lunar macroreplicator megastructure sector__
+disco moon megastructure sector__
+macroatmospheric stabilizer megastructure sector__
+macroengineering test site megastructure sector__
+matrioskha brain megastructure sector__
+matter decompressor site megastructure sector__
+neutronium gigaforge megastructure sector__
+nidavellir forge megastructure sector__
+orbital arcology megastructure sector__
+orbital artificial ecosystem megastructure sector__
+orbital bastion megastructure sector__
+orbital elysium megastructure sector__
+planetary computing complex megastructure sector__
+planetary dockyard megastructure sector__
+planetary drive yards megastructure sector__
+planetary defense nexus megastructure sector__
+physic beacon megastructure sector__
+psychic hypersiphon megastructure sector__
+quasi stellar obliterator megastructure sector__
+sentient metal replicator megastructure sector__
+square ringworld megastructure sector__
+star lifter megastructure sector__
+stellar particle accelerator megastructure sector__
+stellar systemcraft megastructure sector__
+strategic coordination megastructure sector__
+substellar compressor megastructure sector__
+ringworld, titanic megastructure sector__
+yggdrasil orchid complex megastructure sector__
+megastructure sector__
+dyson sphere megastructure__
+ringworld megastructure__
+arcology megastructure__
+o'neill cylinder megastructure__
+space elevator megastructure__
+orbital ring megastructure__
+topopolis megastructure__
+bishop ring megastructure__
+mckendree cylinder megastructure__
+globus cassus megastructure__
+matrioshka brain megastructure__
+hyperloop megastructure__
+space fountain megastructure__
+launch loop megastructure__
+orbital tower megastructure__
+space bridge megastructure__
+stanford torus megastructure__
+bernal sphere megastructure__
+banks orbital megastructure__
+alderson disk megastructure__
+birch planet megastructure__
+heliopause electrostatic rapid transit system megastructure__
+shkadov thruster megastructure__
+stellar engine megastructure__
+penrose sphere megastructure__
+kugelblitz black hole power plant megastructure__
+interstellar arcology megastructure__
+supramundane planet megastructure__
+orbital halo megastructure__
+interstellar highway megastructure__
+stellar nursery megastructure__
+galactic superhighway megastructure__
+cosmic megalopolis megastructure__
+cosmic web megastructure__
+cosmic elevator megastructure__
+galactic garden megastructure__
+extragalactic bridge megastructure__
+cosmic engine megastructure__
+black hole tether megastructure__
+supermassive black hole mining facility megastructure__
+cosmic energy harvester megastructure__
+dyson swarm megastructure__
+nicoll-dyson beam megastructure__
+cosmic power plant megastructure__
+wormhole generator megastructure__
+warp gate megastructure__
+hypergate megastructure__
+subspace tunnel megastructure__
+interstellar portal megastructure__
+gravity tractor megastructure__
+quantum entanglement communicator megastructure__
+black hole bomb megastructure__
+kugelblitz reactor megastructure__
+time dilation field generator megastructure__
+antimatter reactor megastructure__
+quantum vacuum energy harvester megastructure__
+quantum dot network megastructure__
+stellar power plant megastructure__
+dark energy manipulator megastructure__
+gravitational wave detector megastructure__
+neutronium forge megastructure__
+quark-gluon plasma generator megastructure__
+cosmic string manipulator megastructure__
+superstring resonator megastructure__
+cosmic supercomputer megastructure__
+galactic hypercomputer megastructure__
+extragalactic computer network megastructure__
+cosmic internet megastructure__
+cosmic ai megastructure__
+cosmic consciousness megastructure__
+subatomic engineering facility megastructure__
+subatomic transporter megastructure__
+quark manipulator megastructure__
+gluon accelerator megastructure__
+cosmic cloaking device megastructure__
+cosmic force field generator megastructure__
+galactic energy shield megastructure__
+galactic defense grid megastructure__
+galactic war machine megastructure__
+cosmic peacekeeper megastructure__
+cosmic terraformer megastructure__
+universal recycler megastructure__
+seasteading megastructure__
+floating cities megastructure__
+underwater habitats megastructure__
+terrestrial biosphere reserves megastructure__
+underground cities megastructure__
+vertical cities megastructure__
+subterranean megaplexes megastructure__
+eco-cities megastructure__
+bio-domes megastructure__
+geodesic cities megastructure__
+land reclamation projects megastructure__
+megabridges megastructure__
+mega-dams megastructure__
+subsea tunnels megastructure__
+supersized offshore wind farms megastructure__
+ocean thermal energy conversion plants megastructure__
+submarine power grids megastructure__
+artificial islands megastructure__
+megaports megastructure__
+mega-airports megastructure__
+mega-infrastructure corridors megastructure__
+intercontinental high-speed railways megastructure__
+supersized solar farms megastructure__
+mega-desalination plants megastructure__
+subterranean energy storage facilities megastructure__
+mega-canals megastructure__
+mega-tunnels megastructure__
+supersized data centers megastructure__
+supersized waste management facilities megastructure__
+planetary computing infrastructure megastructure__
+planetary power grid megastructure__
+planetary internet network megastructure__
+geoengineering projects megastructure__
+cloud seeding aerial facility megastructure__
+stratospheric aerosol injection station megastructure__
+terrestrial carbon capture and storage facilities megastructure__
+subsea carbon capture and storage facilities megastructure__
+underwater mining facilities megastructure__
+deep-sea research stations megastructure__
+floating nuclear power plants megastructure__
+floating solar power plants megastructure__
+subsea habitats for aquaculture megastructure__
+submarine internet cables megastructure__
+subsea oil and gas extraction facilities megastructure__
+supersized oil and gas pipelines megastructure__
+supersized freshwater pipelines megastructure__
+subsea gas hydrate extraction facilities megastructure__
+subsea methane hydrate extraction facilities megastructure__
+subsea rare earth element extraction facilities megastructure__
+seabed mineral extraction facilities megastructure__
+supersized hydropower plants megastructure__
+supersized wave energy converters megastructure__
+submarine communication cables megastructure__
+subsea monitoring networks megastructure__
+submarine military bases megastructure__
+underwater military installations megastructure__
+submarine defense systems megastructure__
+submarine detection systems megastructure__
+submarine surveillance systems megastructure__
+underwater robot swarm networks megastructure__
+underwater transportation networks megastructure__
+active support megastructure__
+alderson disc megastructure__
+arcology megatower megastructure__
+arkship megastructure__
+artificial sun megastructure__
+asteroid colonies megastructure__
+atlas pillars megastructure__
+black hole gravity generator megastructure__
+black hole power generator megastructure__
+bubble hab megastructure__
+buckyhabs megastructure__
+bwc megastructures megastructure__
+caplan thruster megastructure__
+carbon nanotubes megastructure__
+chainworlds megastructure__
+chandelier cities megastructure__
+clarketech megastructure__
+cube worlds megastructure__
+cylinder habitat megastructure__
+dark sky station megastructure__
+disc worlds & flat earths megastructure__
+dyson spheres megastructure__
+dyson spike megastructure__
+ecumenopolis megastructure__
+edersphere/ederworld megastructure__
+fusion candle megastructure__
+graphene megastructure__
+grav plating megastructure__
+hammer hab megastructure__
+helios drive megastructure__
+hoop world or donut world megastructure__
+hydroshell megastructure__
+interstellar black hole highway megastructure__
+interstellar laser highway megastructure__
+jenkins swarm megastructure__
+kalpana 1 megastructure__
+kipping terrascope megastructure__
+lagite megastructure__
+lofstrom loop megastructure__
+magmatter megastructure__
+matrioshka shellworld megastructure__
+megatelescope arrays megastructure__
+mini earth megastructure__
+mushroom habitat megastructure__
+neptunian chainsaw megastructure__
+nova drive megastructure__
+orbital plates megastructure__
+paperclip maximizer & grey goo megastructure__
+parabolic habitat megastructure__
+planet brain / jupiter brain megastructure__
+planet ships megastructure__
+planet swarm megastructure__
+planetary cycler/aldrin cycler megastructure__
+power beamers megastructure__
+quasar drive megastructure__
+quasite megastructure__
+red globular cluster megastructure__
+relativistic kill missile megastructure__
+ribbon worlds megastructure__
+ring habitat megastructure__
+rotacity or bowl hab megastructure__
+rungworld megastructure__
+shell world megastructure__
+shkadov thrusters megastructure__
+sky cities & cloud cities megastructure__
+skyhooks megastructure__
+smoke ring megastructure__
+solar mirrors megastructure__
+solar shades megastructure__
+sombrero planet megastructure__
+space elevetors megastructure__
+space farms megastructure__
+spin gravity megastructure__
+space towers megastructure__
+starlifting megastructure__
+statite megastructure__
+stellar pinwheel megastructure__
+stellaser megastructure__
+suntower megastructure__
+supramundane worlds megastructure__
+terran ring megastructure__
+unobtainium megastructure__
+valley house megastructure__
+world house megastructure__
+wormhole megastructure__
+gateways megastructure__
+habitats megastructure__
+ring worlds megastructure__
+science nexus megastructure__
+sentry array megastructure__
+matter decompressor megastructure__
+mega art installation megastructure__
+strategic coordination center megastructure__
+interstellar assembly megastructure__
+mega shipyard megastructure__
+aetherophasic engine megastructure__
+ruined megastructure__
+hyper relay megastructure__
+quantum catapult megastructure__
+gigastructure megastructure__
+orbital maintenance drop facility megastructure__
+synaptic relay megastructure__
+orbital filing system megastructure__
+orbital logistics systems megastructure__
+alloy processing facilities megastructure__
+the giga-mall megastructure__
+stratospheric ionization element megastructure__
+low gravity mega-refiner megastructure__
+climate optimization station megastructure__
+planetary defense hangar megastructure__
+planetary defense battery megastructure__
+planetary defense gun megastructure__
+orbital anchorage platform megastructure__
+orbital shipyard megastructure__
+orbital ring habitation module megastructure__
+asteroid manufactory megastructure__
+atmospheric purifier megastructure__
+attack moon megastructure__
+automated stripmine megastructure__
+behemoth planetcraft megastructure__
+ringworld, behemoth megastructure__
+birch world megastructure__
+crystal megabore megastructure__
+dynamic core ignitor megastructure__
+equatorial shipyard megastructure__
+fusion supressor megastructure__
+ringworld, gargantuan megastructure__
+gateway megastructure__
+geothermal stabilizer megastructure__
+hyperstructural assembly megastructure__
+interstellar habitat megastructure__
+kaiser moon megastructure__
+kugelblitz containment silo megastructure__
+lunar macroreplicator megastructure__
+disco moon megastructure__
+macroatmospheric stabilizer megastructure__
+macroengineering test site megastructure__
+matrioskha brain megastructure__
+matter decompressor site megastructure__
+neutronium gigaforge megastructure__
+nidavellir forge megastructure__
+orbital arcology megastructure__
+orbital artificial ecosystem megastructure__
+orbital bastion megastructure__
+orbital elysium megastructure__
+planetary computing complex megastructure__
+planetary dockyard megastructure__
+planetary drive yards megastructure__
+planetary defense nexus megastructure__
+physic beacon megastructure__
+psychic hypersiphon megastructure__
+quasi stellar obliterator megastructure__
+sentient metal replicator megastructure__
+square ringworld megastructure__
+star lifter megastructure__
+stellar particle accelerator megastructure__
+stellar systemcraft megastructure__
+strategic coordination megastructure__
+substellar compressor megastructure__
+ringworld, titanic megastructure__
+yggdrasil orchid complex megastructure__
+megastructure__
+point defence craft vehicle__
+probe vehicle__
+drone vehicle__
+scout vehicle__
+attack droid vehicle__
+fighter vehicle__
+interceptor vehicle__
+lancer vehicle__
+bomber vehicle__
+starfighter vehicle__
+assault craft vehicle__
+clipper vehicle__
+gunship vehicle__
+gunboat vehicle__
+corvette vehicle__
+frigate vehicle__
+cruiser vehicle__
+destroyer vehicle__
+carrier vehicle__
+battleship vehicle__
+battlecruiser vehicle__
+dreadnaught (mega starship) vehicle__
+colossus (tall giga starship) vehicle__
+behemoth (thick giga starship) vehicle__
+leviathan (wide giga starship) vehicle__
+titan (mountain sized tera starship) vehicle__
+celestial (moon sized exa starship) vehicle__
+cosmic (star sized zetta starship) vehicle__
+omniversal (star system sized yotta starship) vehicle__
+stealth infiltrator vehicle__
+marine boarding shuttle vehicle__
+cloak submarine vehicle__
+phase ship vehicle__
+raider vehicle__
+monitor ship vehicle__
+mothership vehicle__
+von neumann probe vehicle__
+berserker probe vehicle__
+proximity sensor vehicle__
+telescope sensor vehicle__
+turret platform vehicle__
+minelayer vehicle__
+minesweeper vehicle__
+space mine vehicle__
+space minefield vehicle__
+defense field vehicle__
+space ion cannon emplacement vehicle__
+planetary defence cannon vehicle__
+orbital defence cannon vehicle__
+orbital strike cannon vehicle__
+planetkiller construct vehicle__
+superweapon megastructure vehicle__
+outpost space station vehicle__
+space fortress vehicle__
+star command mega space station vehicle__
+prison complex space station vehicle__
+factory complex space station vehicle__
+refinery complex space station vehicle__
+biodome space station vehicle__
+space colony vehicle__
+orbital ring megastructure vehicle__
+planetary space port vehicle__
+orbital space port vehicle__
+orbital shipyard vehicle__
+planetary shipyard vehicle__
+orbital satellite vehicle__
+warning beacon vehicle__
+comm relay vehicle__
+nav buoy vehicle__
+tradelane vehicle__
+hyperspace jump gate vehicle__
+stellar converter vehicle__
+coronal hypershunt vehicle__
+hyperspace core unit vehicle__
+space traffic control tower vehicle__
+combat service vehicle vehicle__
+armored transport vehicle__
+atmospheric lander craft vehicle__
+re-entry ship vehicle__
+heavy lift rocket vehicle__
+space dropship vehicle__
+supply ship vehicle__
+repair ship vehicle__
+barge ship vehicle__
+light hauler vehicle__
+heavy lifter vehicle__
+mover vehicle__
+salvage vessel vehicle__
+electronic warfare ship vehicle__
+life boat vehicle__
+space tug vehicle__
+utility craft vehicle__
+shuttle vehicle__
+transport vehicle__
+transporter vehicle__
+freighter vehicle__
+space haul train vehicle__
+cargoship vehicle__
+vip shuttle vehicle__
+luxury liner vehicle__
+hospital ship vehicle__
+civilian liner vehicle__
+prison ship vehicle__
+galactic explorer ship vehicle__
+colony ship vehicle__
+starship vehicle__
+seedship vehicle__
+expedition ship vehicle__
+survey ship vehicle__
+asteroid miner vehicle__
+gas miner vehicle__
+resource collector vehicle__
+space harvester vehicle__
+mobile refinery vehicle__
+planet cracker ship vehicle__
+space laboratory vehicle__
+orbital habitat__
+spaceborne habitat__
+off-world colony__
+extraterrestrial colony__
+exoplanetary colony__
+sphereworld megastructure__
+shellworld megastructure__
+city__
+megacity__
+cave__
+spacestation__
+starship__
+rural area__
+village__
+suburban area__
+town__
+arcology__
+island__
+floating island__
+floating on water__
+floating city__
+floating town__
+floating village __
+underwater district__
+underground network__
+space habitat__
+cave system__
+sky city__
+virtual world__
+virtual environment__
+cyberspace__
+space elevator__
+artificial island__
+reclaimed land__
+moving vehicle__
+train__
+caravan__
+mobile city__
+mega dome__
+dome city__
+bio-dome__
+self-contained environment__
+ship__
+seafaring city__
+massive ship__
+crater__
+crater bas__
+underwater city__
+giant tree__
+plateau__
+mountain city__
+floating fortress__
+fortress__
+bunker complex__
+castle__
+dungeon__

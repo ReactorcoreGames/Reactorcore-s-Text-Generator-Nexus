@@ -1,0 +1,26 @@
+looking up,__
+looking down,__
+ceiling view,__
+floor view,__
+wall view,__
+normal view,__
+wall view,__
+entrance view,__
+exit view,__
+panoramic view,__
+introductory view,__
+side view,__
+horizontal view,__
+vertical view,__
+diagonal view,__
+low angle view,__
+high angle view,__
+dutch angle view,__
+tilted angle view,__
+oblique angle view,__
+eye-level angle view,__
+wide angle view,__
+narrow angle view,__
+reverse angle view,__
+dramatic angle view,__
+dynamic angle view,__

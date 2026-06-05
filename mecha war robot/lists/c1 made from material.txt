@@ -1,0 +1,504 @@
+it is made from neosteel__
+it is made from titanium-x__
+it is made from carbide alloy__
+it is made from chromium steel__
+it is made from vibra-alloy__
+it is made from plasteel__
+it is made from cerametal__
+it is made from nanosteel__
+it is made from titanium-carbide__
+it is made from cyber-alloy__
+it is made from starlite__
+it is made from carbon fiber reinforced titanium__
+it is made from molybdenum alloy__
+it is made from armatite__
+it is made from durasteel__
+it is made from flexi-steel__
+it is made from nanoceramic__
+it is made from bio-ceramic__
+it is made from silica aerogel__
+it is made from ceraglass__
+it is made from polyceramic__
+it is made from hexaceramic__
+it is made from alumina ceramic__
+it is made from fiberglass composite__
+it is made from metalloceramic__
+it is made from graphene composite__
+it is made from carbon nanotube polymer__
+it is made from plasma-infused polymer__
+it is made from kevlar-titanium composite__
+it is made from polykevlar__
+it is made from duralumin polymer__
+it is made from silicone-tungsten composite__
+it is made from neopolymer__
+it is made from elastosteel__
+it is made from techno-plastic__
+it is made from synth-bone__
+it is made from bio-nanite gel__
+it is made from hyper-plasma__
+it is made from energy crystal__
+it is made from liquid metal__
+it is made from quantum alloy__
+it is made from photonic mesh__
+it is made from neon-vibranium__
+it is made from plasma-weave__
+it is made from nano-foam__
+it is made from psychoactive alloy__
+it is made from plasmaprene__
+it is made from aramid fiber__
+it is made from reactive gel__
+it is made from holo-glass__
+it is made from ionite__
+it is made from phased plasma__
+it is made from hypercarbon__
+it is made from quantum filament__
+it is made from electro-metal__
+it is made from luminite__
+it is made from tesla-coil alloy__
+it is made from magneto-plasma__
+it is made from tachyon steel__
+it is made from void crystal__
+it is made from bio-alloy__
+it is made from organic metal__
+it is made from chitin composite__
+it is made from bionanite__
+it is made from synthe-sinew__
+it is made from mycelium fiber__
+it is made from bioplasma__
+it is made from genetically modified spider silk__
+it is made from organic kevlar__
+it is made from living metal__
+it is made from psi-steel__
+it is made from cryo-fiber__
+it is made from ectoplasmic alloy__
+it is made from aetherium__
+it is made from neuro-weave__
+it is made from warp steel__
+it is made from phase-shift polymer__
+it is made from void alloy__
+it is made from stasis metal__
+it is made from quantum foam__
+it is made from mercurite__
+it is made from venusite__
+it is made from territe__
+it is made from lunite__
+it is made from aresite__
+it is made from phobite__
+it is made from deimite__
+it is made from juvite__
+it is made from ionite__
+it is made from europite__
+it is made from ganysite__
+it is made from callosite__
+it is made from saturnite__
+it is made from tiselite__
+it is made from rhesite__
+it is made from iapalloy__
+it is made from uranite__
+it is made from mirandite__
+it is made from arielite__
+it is made from umbrilloy__
+it is made from oberonan__
+it is made from neptulite__
+it is made from tritite__
+it is made from plutite__
+it is made from charonium__
+it is made from eridanite__
+it is made from cerilloy__
+it is made from pallenite__
+it is made from hydrite__
+it is made from neixite__
+it is made from andromedan__
+it is made from perseian__
+it is made from triangulite__
+it is made from cygnsotope__
+it is made from cassiopeium__
+it is made from auriganium__
+it is made from gemilloy__
+it is made from cancrite__
+it is made from leoite__
+it is made from virgite__
+it is made from libryte__
+it is made from scorpion steel__
+it is made from ophiulloy__
+it is made from sagittarium__
+it is made from capricite__
+it is made from aquariun__
+it is made from piscian blend__
+it is made from aritesite__
+it is made from taurillium__
+it is made from orionite__
+it is made from eridianloy__
+it is made from centaurion__
+it is made from luputite__
+it is made from coronium__
+it is made from serpentium__
+it is made from ophiuchite__
+it is made from herculian alloy__
+it is made from lyranium__
+it is made from cygnite__
+it is made from pegasium__
+it is made from draconian steel__
+it is made from carinium__
+it is made from hydrite__
+it is made from apusium__
+it is made from chamaeleite__
+it is made from volantium__
+it is made from pyxidian alloy__
+it is made from antlium__
+it is made from pavonium__
+it is made from indium__
+it is made from grusium__
+it is made from phoenicite__
+it is made from sculporium__
+it is made from microscopium__
+it is made from telescopium__
+it is made from horologium__
+it is made from reticulum__
+it is made from fornacite__
+it is made from eridanian steel__
+it is made from columban alloy__
+it is made from blast-resistant__
+it is made from shock-resistant__
+it is made from waterproof__
+it is made from fireproof__
+it is made from impact-resistant__
+it is made from heat-resistant__
+it is made from shatterproof__
+it is made from scratch-resistant__
+it is made from corrosion-resistant__
+it is made from stain-resistant__
+it is made from windproof__
+it is made from rustproof__
+it is made from bulletproof__
+it is made from tamper-resistant__
+it is made from earthquake-resistant__
+it is made from uv-resistant__
+it is made from moisture-resistant__
+it is made from dustproof__
+it is made from weatherproof__
+it is made from leakproof__
+it is made from mildew-resistant__
+it is made from puncture-resistant__
+it is made from freeze-resistant__
+it is made from tear-resistant__
+it is made from slip-resistant__
+it is made from acid-resistant__
+it is made from chemical-resistant__
+it is made from oil-resistant__
+it is made from pressure-resistant__
+it is made from theft-resistant__
+it is made from decay-resistant__
+it is made from temperature-resistant__
+it is made from vermin-resistant__
+it is made from warp-resistant__
+it is made from fungus-resistant__
+it is made from insect-resistant__
+it is made from flame-retardant__
+it is made from soundproof__
+it is made from crush-resistant__
+it is made from fade-resistant__
+it is made from shockproof__
+it is made from chip-resistant__
+it is made from static-resistant__
+it is made from frost-resistant__
+it is made from wrinkle-resistant__
+it is made from mold-resistant__
+it is made from abrasion-resistant__
+it is made from fatigue-resistant__
+it is made from odor-resistant__
+it is made from pest-resistant__
+it is made from rot-resistant__
+it is made from slipproof__
+it is made from uv-protected__
+it is made from humidity-resistant__
+it is made from glare-resistant__
+it is made from magnetic-resistant__
+it is made from decay-proof__
+it is made from peel-resistant__
+it is made from boilproof__
+it is made from steam-resistant__
+it is made from blister-resistant__
+it is made from flex-resistant__
+it is made from ozone-resistant__
+it is made from bacteria-resistant__
+it is made from deformation-resistant__
+it is made from alkali-resistant__
+it is made from solvent-resistant__
+it is made from tarnish-resistant__
+it is made from burst-resistant__
+it is made from bio-resistant__
+it is made from hydro-resistant__
+it is made from scuff-resistant__
+it is made from stainproof__
+it is made from chemical-proof__
+it is made from light-resistant__
+it is made from crushproof__
+it is made from warp-proof__
+it is made from termite-resistant__
+it is made from sag-resistant__
+it is made from decayproof__
+it is made from shrink-resistant__
+it is made from dent-resistant__
+it is made from sag-proof__
+it is made from puncture-proof__
+it is made from biodegradation-resistant__
+it is made from age-resistant__
+it is made from thermal-resistant__
+it is made from germ-resistant__
+it is made from ignition-resistant__
+it is made from rupture-resistant__
+it is made from wear-resistant__
+it is made from glare-proof__
+it is made from condensation-resistant__
+it is made from compression-resistant__
+it is made from mildew-proof__
+it is made from solvent-proof__
+it is made from flameproof__
+it is made from vibration-resistant__
+it is made from rust-resistant__
+it is made from submersion-proof__
+it is made from deformation-proof__
+it is made from blister-proof__
+it is made from splinter-resistant__
+it is made from chemical-repellent__
+it is made from acid-proof__
+it is made from alkali-proof__
+it is made from fungus-proof__
+it is made from bacterial-proof__
+it is made from bio-proof__
+it is made from hydro-proof__
+it is made from static-proof__
+it is made from fatigue-proof__
+it is made from puncture-resistant__
+it is made from corrosion-proof__
+it is made from wearproof__
+it is made from tamper-proof__
+it is made from pressure-proof__
+it is made from bacteria-proof__
+it is made from vermin-proof__
+it is made from dent-proof__
+it is made from burst-proof__
+it is made from condensation-proof__
+it is made from degradation-resistant__
+it is made from neon-lit__
+it is made from cyber-enhanced__
+it is made from bio-augmented__
+it is made from hologram-protected__
+it is made from ai-integrated__
+it is made from mind-linked__
+it is made from tech-fused__
+it is made from cyber-resistant__
+it is made from neural-connected__
+it is made from drone-patrolled__
+it is made from nanotech-embedded__
+it is made from quantum-encrypted__
+it is made from bio-synthetic__
+it is made from exo-skeletal__
+it is made from mech-assisted__
+it is made from cyber-hardened__
+it is made from data-secured__
+it is made from gene-modded__
+it is made from virtual-reality-enhanced__
+it is made from augmented-reality__
+it is made from cybernetic__
+it is made from laser-proof__
+it is made from plasmid-infused__
+it is made from biotech__
+it is made from neuro-stimulated__
+it is made from hyperlinked__
+it is made from cyber-forged__
+it is made from synthetic-skinned__
+it is made from bio-engineered__
+it is made from digi-protected__
+it is made from optic-enhanced__
+it is made from bio-digital__
+it is made from cyber-secured__
+it is made from quantum-stabilized__
+it is made from nano-reinforced__
+it is made from holo-projected__
+it is made from cyber-synced__
+it is made from data-encrypted__
+it is made from virtual-optimized__
+it is made from neural-interface__
+it is made from sub-dermal__
+it is made from tech-shielded__
+it is made from cyber-immune__
+it is made from mech-armored__
+it is made from data-resistant__
+it is made from sensory-augmented__
+it is made from pulse-resistant__
+it is made from neuro-enhanced__
+it is made from bio-cybernetic__
+it is made from tech-infused__
+it is made from cyber-fortified__
+it is made from holo-augmented__
+it is made from neural-hardened__
+it is made from cyber-tuned__
+it is made from bio-integrated__
+it is made from data-hardened__
+it is made from tech-optimized__
+it is made from cybernetically-enhanced__
+it is made from drone-optimized__
+it is made from ai-coordinated__
+it is made from virtual-synced__
+it is made from neuro-linked__
+it is made from cyber-reinforced__
+it is made from bio-adaptive__
+it is made from digi-linked__
+it is made from holo-secured__
+it is made from mech-enhanced__
+it is made from plasma-shielded__
+it is made from quantum-optimized__
+it is made from nano-secured__
+it is made from cyber-protected__
+it is made from neural-adapted__
+it is made from ai-driven__
+it is made from synthetic-enhanced__
+it is made from bio-shielded__
+it is made from cyber-adaptive__
+it is made from data-protected__
+it is made from tech-secured__
+it is made from virtual-enhanced__
+it is made from cyber-stabilized__
+it is made from bio-hardened__
+it is made from nano-enhanced__
+it is made from cyber-synaptic__
+it is made from data-integrated__
+it is made from neuro-optimized__
+it is made from holo-protected__
+it is made from cyber-bonded__
+it is made from ai-synchronized__
+it is made from quantum-secured__
+it is made from neural-integrated__
+it is made from cyber-safeguarded__
+it is made from bio-reinforced__
+it is made from data-stabilized__
+it is made from tech-reinforced__
+it is made from virtual-protected__
+it is made from neural-stabilized__
+it is made from holo-enhanced__
+it is made from cyber-embedded__
+it is made from bio-secured__
+it is made from nano-integrated__
+it is made from overpowered__
+it is made from invincible__
+it is made from unstoppable__
+it is made from unbeatable__
+it is made from indestructible__
+it is made from almighty__
+it is made from all-powerful__
+it is made from omnipotent__
+it is made from unmatched__
+it is made from unrivaled__
+it is made from supreme__
+it is made from dominant__
+it is made from superhuman__
+it is made from supernatural__
+it is made from godlike__
+it is made from titanic__
+it is made from colossal__
+it is made from mighty beyond measure__
+it is made from overwhelmingly powerful__
+it is made from unfathomably strong__
+it is made from unimaginably potent__
+it is made from unbelievably skilled__
+it is made from unearthly__
+it is made from mythical__
+it is made from legendary__
+it is made from strong__
+it is made from powerful__
+it is made from robust__
+it is made from vigorous__
+it is made from sturdy__
+it is made from durable__
+it is made from mighty__
+it is made from potent__
+it is made from forceful__
+it is made from tenacious__
+it is made from resilient__
+it is made from hardened__
+it is made from brawny__
+it is made from beefy__
+it is made from muscular__
+it is made from athletic__
+it is made from agile__
+it is made from fit__
+it is made from capable__
+it is made from competent__
+it is made from gifted__
+it is made from proficient__
+it is made from trained__
+it is made from well-prepared__
+it is made from adept__
+it is made from skilled__
+it is made from seasoned__
+it is made from futuristic__
+it is made from cyberpunk__
+it is made from sci-fi__
+it is made from science fiction__
+it is made from speculative__
+it is made from avant-garde__
+it is made from cutting-edge__
+it is made from advanced__
+it is made from innovative__
+it is made from vanguard__
+it is made from trailblazing__
+it is made from pioneering__
+it is made from visionary__
+it is made from contemporary__
+it is made from modern__
+it is made from postmodern__
+it is made from neo__
+it is made from neo-future__
+it is made from techno__
+it is made from technological__
+it is made from high-tech__
+it is made from ultramodern__
+it is made from sleek__
+it is made from streamlined__
+it is made from aerodynamic__
+it is made from cybernetic__
+it is made from bionic__
+it is made from synthetic__
+it is made from robotic__
+it is made from mechanized__
+it is made from computerized__
+it is made from technologized__
+it is made from techwear__
+it is made from cyberculture__
+it is made from cypherpunk__
+it is made from nanopunk__
+it is made from biopunk__
+it is made from postcyberpunk__
+it is made from radpunk__
+it is made from atompunk__
+it is made from steampunk__
+it is made from dieselpunk__
+it is made from cybernetic__
+it is made from mechanized__
+it is made from robotic__
+it is made from bionic__
+it is made from augmented__
+it is made from enhanced__
+it is made from prosthetic__
+it is made from synthetic__
+it is made from biomimetic__
+it is made from nano-fabricated__
+it is made from hydraulic__
+it is made from pneumatic__
+it is made from servomotor__
+it is made from actuated__
+it is made from polyceramic__
+it is made from cerametal__
+it is made from titanium-alloy__
+it is made from carbon-fiber__
+it is made from plasteel__
+it is made from holographic__
+it is made from luminescent__
+it is made from circuitry-laced__
+it is made from nano-tube__
+it is made from fractal-patterned__
+it is made from hexagonal-latticed__
+it is made from gyro-stabilized__
+it is made from sensor-tipped__

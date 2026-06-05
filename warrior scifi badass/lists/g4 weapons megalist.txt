@@ -1,0 +1,2067 @@
+gun,__
+pistol,__
+rifle,__
+cannon,__
+launcher,__
+device,__
+blaster,__
+ejector,__
+printer,__
+pump,__
+projector,__
+emitter,__
+bazooka,__
+thrower,__
+torch,__
+lance,__
+howitzer,__
+trebuchet,__
+catapult,__
+one-shot,__
+painter,__
+dispenser,__
+weapon,__
+array,__
+rack,__
+repeater,__
+blunderbuss,__
+bombard,__
+musket,__
+revolver,__
+carbine,__
+expulsor,__
+sprayer,__
+hose,__
+sling,__
+longbow,__
+recurved bow,__
+arbalest,__
+bow,__
+crossbow,__
+ballista,__
+driver,__
+mortar,__
+caster,__
+spitter,__
+generator,__
+hurler,__
+shunt,__
+pod,__
+layer,__
+magnum,__
+shooter,__
+injector,__
+accelerator,__
+repulsor,__
+drive,__
+reflector,__
+detonator,__
+unit,__
+artifact,__
+engine,__
+node,__
+implant,__
+cyberware,__
+skullgun,__
+arquebus,__
+jezail,__
+derringer,__
+chucker,__
+flinger,__
+discharger,__
+lobber,__
+spewer,__
+pitcher,__
+slinger,__
+firer,__
+tosser,__
+impeller,__
+expeller,__
+daikyu,__
+decurve bow,__
+deflex bow,__
+english longbow,__
+flatbow,__
+self bow,__
+welsh longbow,__
+warbow,__
+cable-backed bow,__
+composite bow,__
+hungarian bow,__
+perso-parthian bow,__
+short bow,__
+reflex bow,__
+gungdo,__
+hwal,__
+hankyu,__
+mongol bow,__
+turkish bow,__
+cheiroballistra,__
+gastraphetes,__
+pistol crossbow,__
+repeating crossbow,__
+chu ko nu,__
+stone bow ,__
+throwning dart,__
+throwing blade,__
+chakram ,__
+kunai ,__
+mambele ,__
+plumbata ,__
+shuriken ,__
+swiss arrow ,__
+throwing dart ,__
+throwing knife ,__
+throwing spear,__
+chakram,__
+kunai,__
+nzappa zap,__
+shuriken,__
+throwing knife,__
+wurfkreuz ,__
+throwing cross,__
+angon ,__
+assegai,__
+assagai ,__
+atlatl,__
+falarica,__
+phalarica ,__
+harpoon ,__
+jangchang ,__
+javelin ,__
+lancea ,__
+mesangylon ,__
+metal bar,__
+metal pipe ,__
+northern spear ,__
+pilum ,__
+soliferrum,__
+saunion,__
+soliferreum ,__
+spiculum ,__
+vel ,__
+verutum ,__
+woomera,__
+amirre ,__
+throwing axe,__
+francisca,__
+francesca ,__
+hunga munga,__
+danisco,__
+goleyo,__
+njiga ,__
+hurlbat,__
+whirlbat ,__
+kapak siam ,__
+nzappa zap ,__
+tomahawk,__
+throwing ball,__
+bolas,__
+ayllo,__
+liwi,__
+qilumitautit ,__
+slungshot ,__
+slingshot ,__
+stone,__
+rock ,__
+throwing stick,__
+boomerang ,__
+knobkierrie,__
+knopkierie,__
+knobkerry,__
+rungu ,__
+stick,__
+branch ,__
+kestros,__
+stave sling,__
+fustibale,__
+gun-sword,__
+gun-blade,__
+gun-hammer,__
+gun-mace,__
+gun-tomahawk,__
+gun-ball-and-chain,__
+gun-dagger,__
+gun-kris,__
+gun-kukri,__
+gun-knuckles,__
+gun-trident,__
+gun-yari,__
+gun-shotel,__
+gun-tonfa,__
+gun-battle-axe,__
+gun-bludgeon,__
+gun-club,__
+gun-flail,__
+gun-morning-star,__
+gun-quarterstaff,__
+gun-pernach,__
+gun-bardiche,__
+gun-halberd,__
+gun-lance,__
+gun-swordstaff,__
+gun-warhammer,__
+gun-gauntlet,__
+gun-katar,__
+gun-cutlass,__
+gun-falchion,__
+gun-scimitar,__
+gun-broadsword,__
+gun-uchigatana,__
+gun-two-handed-greatsword,__
+gun-claymore,__
+gun-katana,__
+gun-longsword,__
+gun-bastard-sword,__
+gun-zweihänder,__
+gun-greatsword,__
+gun-shortsword,__
+gun-wakizashi,__
+gun-hatchet,__
+gun-truncheon,__
+gun-cudgel,__
+gun-sai,__
+gun-stick,__
+gun-pike,__
+gun-glaive,__
+gun-naginata,__
+gun-whip,__
+gun-switchblade,__
+gun-shuriken,__
+gun-kunai,__
+gun-rapier,__
+gun-polearm,__
+gun-poleaxe,__
+gun-shield,__
+gun-hook,__
+gun-cleaver,__
+gun-sickle,__
+gun-hoe,__
+gun-lasso,__
+gun-knife,__
+gun-mallet,__
+gun-maul,__
+gun-wrench,__
+gun-crowbar,__
+gun-sledgehammer,__
+gun-spear,__
+gun-javelin,__
+gun-saber,__
+gun-drill,__
+gun-saw,__
+gun-chainsaw,__
+gun-axe,__
+gun-machete,__
+gun-pickaxe,__
+gun-pitchfork,__
+gun-rake,__
+gun-scythe,__
+gun-spade,__
+gun-pincer,__
+gun-claw,__
+gun-stinger,__
+gun-brella,__
+gun-staff,__
+gun-scepter,__
+gun-baton,__
+abus howitzer ,__
+caliver,__
+hackbut,__
+harkbus,__
+harquebus ,__
+bajozutsu pistol ,__
+basilisk cannon ,__
+baton a feu hand cannon ,__
+bedil tumbak hand cannon ,__
+donderbus ,__
+bo-hiya rocket arrow ,__
+bombard ,__
+byzantine bombard ,__
+byzantine fire tube ,__
+byzantine rocket launcher,__
+cannon ,__
+cetbang cannon ,__
+che dian chong musket ,__
+chongtong cannon ,__
+culverin cannon ,__
+dardanelles bombard ,__
+dulle griet bombard ,__
+ekor lotong cannon ,__
+falconet,__
+falcon cannon ,__
+fauconneau cannon ,__
+faule grete bombard ,__
+faule mette bombard ,__
+fire arrow,__
+rocket arrow ,__
+fire lance,__
+huo qiang lance hand cannon ,__
+grose bochse bombard ,__
+hand cannon ,__
+hand mortar ,__
+heilongjiang hand cannon ,__
+hu dun pao cannon ,__
+huo che rocket arrow launcher ,__
+huo chong hand cannon ,__
+hwacha rocket arrow launcher ,__
+istinggar arquebus ,__
+java arquebus ,__
+jiaozhi arquebus ,__
+korean cannon,__
+lantaka,__
+rentaka cannon ,__
+lela cannon ,__
+meriam kecil hand cannon ,__
+mons meg bombard ,__
+mortar ,__
+musket ,__
+musketoon ,__
+orban bombard ,__
+organ gun,__
+ribauldequin,__
+ribauiidkin,__
+ribault,__
+rabauld ,__
+petronel hand cannon ,__
+pierrier a boite cannon ,__
+pistol ,__
+pot de fer cannon ,__
+prangi,__
+pranki,__
+pranku,__
+paranki,__
+pranga,__
+parangi,__
+prangu,__
+parangu,__
+piranki,__
+pirangi,__
+farangi,__
+firingi,__
+firingiha cannon ,__
+pumhart von steyr bombard ,__
+saker cannon ,__
+san yan chong three barrel hand cannon ,__
+shou chong hand cannon ,__
+singijeon,__
+shinkichon rocket arrow ,__
+tanegashima arquebus ,__
+tarasnice cannon ,__
+toradar,__
+torador arquebus ,__
+tu huo qiang hand cannon ,__
+veuglaire cannon ,__
+wall gun,__
+janjal,__
+jingal,__
+gingal ,__
+wankou chong cannon ,__
+xanadu cannon ,__
+xi xia cannon ,__
+xun lei chong spear five barrel revolver musket ,__
+bomb,__
+timebomb,__
+grenade,__
+beam,__
+pulse,__
+energy,__
+missile,__
+liquid,__
+explosive,__
+container,__
+shell,__
+gas,__
+particle,__
+mirv,__
+slam,__
+rkkv,__
+icbm,__
+ipbm,__
+isbm,__
+igbm,__
+cruise-missile,__
+rocket,__
+wave,__
+syringe,__
+statue,__
+flask,__
+dish,__
+cuvette,__
+core,__
+test tube,__
+vial,__
+sine wave,__
+volley,__
+dart,__
+ball,__
+orb,__
+sphere,__
+box,__
+shockwave,__
+impulse,__
+ray,__
+powder,__
+javelin,__
+arrow,__
+bola,__
+fist,__
+hand,__
+net,__
+web,__
+rod,__
+needle,__
+droplet,__
+bead,__
+coil,__
+gauss,__
+spring,__
+spikeball,__
+torpedo,__
+mine,__
+warhead,__
+pellet,__
+disk,__
+boomerang,__
+barrier,__
+wall,__
+cloud,__
+string,__
+rope,__
+nanobot,__
+nanite,__
+platform,__
+circle,__
+square,__
+triangle,__
+hexagon,__
+octagon,__
+fuse,__
+tether,__
+ribbon,__
+filament,__
+fiber,__
+strand,__
+webbing,__
+twine,__
+yarn,__
+thread,__
+cord,__
+line,__
+cable,__
+leash,__
+lash,__
+lanyard,__
+lasso,__
+block,__
+goop,__
+jelly,__
+slurry,__
+aggregate,__
+sludge,__
+balloon,__
+tesseract,__
+hypercube,__
+glome,__
+hypersphere,__
+tetrahedron,__
+hypertetrahedron,__
+octahedron,__
+hyperoctahedron,__
+doll,__
+gyrojet,__
+snare,__
+trap,__
+anchor,__
+aerostat ,__
+glider ,__
+satellite,__
+cubesat ,__
+kite ,__
+airship,__
+shred,__
+puree,__
+paste,__
+juice,__
+crush,__
+dust,__
+cube,__
+cone,__
+pebble,__
+grind,__
+gunk,__
+ooze,__
+vapor,__
+mist,__
+plugs,__
+hook,__
+spike,__
+stake,__
+gyroslug,__
+fragment,__
+phase,__
+field,__
+point,__
+nail,__
+speck,__
+chip,__
+clipping,__
+splinter,__
+chunk,__
+pile,__
+slab,__
+bar,__
+blob,__
+cluster,__
+harpoon,__
+pipe,__
+tube,__
+pipebomb,__
+wrap,__
+satchel,__
+bot,__
+drone,__
+micro-drone,__
+turret,__
+droid,__
+ring,__
+sheet,__
+granule,__
+barrel,__
+brick,__
+bolt,__
+capsule,__
+glob,__
+dollop,__
+grain,__
+caltrop,__
+tack,__
+pot,__
+vase,__
+snippet,__
+football,__
+basketball,__
+tennis ball,__
+ping-pong ball,__
+disco ball,__
+soccer ball,__
+hockeypuck,__
+rugby ball,__
+bowling ball,__
+volleyball,__
+marble ball,__
+golf ball,__
+petanque ball,__
+baseball,__
+claymore-mine,__
+limpet-mine,__
+bounding-mine,__
+butterfly-mine,__
+stick-mine,__
+disk-mine,__
+stake-mine,__
+button-mine,__
+pebble-mine,__
+gravel-mine,__
+depth-charge,__
+bundled-charge,__
+bundle,__
+cannonball,__
+case,__
+casette,__
+god-ray,__
+prism,__
+flechette,__
+tracer,__
+shrapnel,__
+decoy,__
+flare,__
+bubble,__
+seed,__
+bottle,__
+keg,__
+ampoule,__
+can,__
+strip,__
+shard,__
+sack,__
+bag,__
+charge,__
+canister,__
+package,__
+saw-blade,__
+buzz-saw,__
+round,__
+screw,__
+nut,__
+rivet,__
+peg,__
+dowel,__
+pin,__
+wedge,__
+clip,__
+magazine,__
+slug,__
+beacon,__
+solid,__
+cell,__
+supercritical-fluid,__
+dog,__
+fish,__
+snake,__
+mouse,__
+rat,__
+bird,__
+rabbit,__
+grasshopper,__
+beetle,__
+turtle,__
+dolphin,__
+squid,__
+octopus,__
+spider,__
+parrot,__
+vulture,__
+eagle,__
+duck,__
+hummingbird,__
+squirrel,__
+gecko,__
+otter,__
+swordfish,__
+rhino,__
+ostrich,__
+bat,__
+crab,__
+shrimp,__
+wasp,__
+bee,__
+penguin,__
+starfish,__
+monkey,__
+frog,__
+cheetah,__
+staple,__
+brad,__
+lag bolt,__
+stud,__
+fastener,__
+drive pin,__
+anchor bolt,__
+saw blade,__
+wrecking ball,__
+drill bit,__
+arm blade,__
+axe,__
+battle axe,__
+ball and chain,__
+baton,__
+bayonet,__
+expandable baton,__
+bo staff,__
+club,__
+kanabou,__
+blade,__
+double-blade,__
+flail,__
+spiked ball and chain,__
+hammer,__
+sledgehammer,__
+war hammer,__
+jitte,__
+jamadhar,__
+welder,__
+knife,__
+combat knife,__
+dagger,__
+kris,__
+kukri,__
+knuckles,__
+mace,__
+machete,__
+macuahuitl,__
+nunchaku,__
+polearm,__
+glaive,__
+halberd,__
+nagimaki,__
+naginata,__
+partisan,__
+sasumata,__
+scythe,__
+sickle,__
+spear,__
+bident,__
+fangtian ji,__
+trident,__
+yari,__
+juumonji yari,__
+fire axe,__
+sai,__
+switch axe,__
+sword,__
+long sword,__
+kriegsmesser,__
+szczerbiec,__
+concealed weapon,__
+jian,__
+dao,__
+katana,__
+chokutou,__
+nagamaki,__
+ootachi,__
+tachi,__
+short sword,__
+kodachi,__
+ninjatou,__
+tantou,__
+cutlass,__
+cleaver,__
+rapier,__
+saber,__
+scimitar,__
+shashka,__
+shotel,__
+greatsword,__
+zweihander,__
+flamberge,__
+whip sword,__
+crystal sword,__
+energy sword,__
+lightsaber,__
+saberstaff,__
+beam saber,__
+windfire wheel,__
+three section staff,__
+shinai,__
+wooden sword,__
+bokken,__
+tonfa,__
+bec de corbin,__
+bludgeon,__
+flanged mace,__
+horseman's pick,__
+morning star,__
+quarterstaff,__
+shestopyor,__
+pernach,__
+sword curved,__
+sword straight,__
+arming sword,__
+estoc,__
+falchion,__
+longsword,__
+messer,__
+sabre,__
+shortsword,__
+ulfberht,__
+ahlspiess,__
+bardiche,__
+goedendag,__
+guisarme,__
+lochaber axe,__
+lucerne hammer,__
+man catcher polearm,__
+military fork,__
+partisan spear,__
+pike,__
+plançon a picot,__
+ranseur,__
+sovnya,__
+spetum,__
+swordstaff,__
+voulge,__
+war scythe,__
+warhammer,__
+melee weapon,__
+hand weapon,__
+fist weapon,__
+fan weapon,__
+single-handed weapon,__
+bagh nakha,__
+tiger claws ,__
+brass knuckles,__
+knuckle dusters ,__
+cestus,__
+bladed cestus,__
+caestus,__
+myrmex,__
+sfere ,__
+deer horn knives ,__
+emeici ,__
+finger knife ,__
+gauntlet ,__
+indian parrying weapon,__
+japanese fan,__
+iron fan,__
+katar,__
+suwaiya  ,__
+korean fan,__
+mubuchae ,__
+tempered birch fan,__
+larim fighting bracelet,__
+nyepel ,__
+maduvu,__
+buckhorn parrying stick,__
+maru ,__
+pata,__
+sword gauntlet ,__
+push dagger,__
+katar  ,__
+tekko,__
+tekko kagi ,__
+wind and fire wheels,__
+moche tiger claw ,__
+edged weapon,__
+bladed weapon,__
+curved one-handed sword,__
+ayudha katti ,__
+butterfly sword ,__
+hanger,__
+hangar ,__
+beidao,__
+zhibei dao ,__
+dao ,__
+dha ,__
+dussack,__
+disackn,__
+dusack,__
+dusagge,__
+dusegg,__
+dusegge,__
+dysack,__
+tesak,__
+thuseckn,__
+tuseckn ,__
+falchion ,__
+hunting sword ,__
+hwando ,__
+kampilan ,__
+karabela ,__
+kastane ,__
+khopesh,__
+sappara,__
+sickle sword ,__
+kilij ,__
+klewang ,__
+krabi ,__
+liuyedao ,__
+mameluke ,__
+großmesser,__
+hiebmesser,__
+langes messer ,__
+nimcha ,__
+parang nabur ,__
+piandao ,__
+pulwar ,__
+briquet ,__
+schweizersäbel ,__
+saif ,__
+shamshir ,__
+shashka ,__
+surik ,__
+szabla ,__
+talwar ,__
+yanmaodao ,__
+straight one-handed sword,__
+war sword ,__
+backsword ,__
+basket-hilted sword,__
+schiavona,__
+broadsword,__
+mortuary sword,__
+heavy cavalry sword ,__
+chokuto ,__
+épée ,__
+estoc ,__
+firangi,__
+firanghi ,__
+flamberge ,__
+flyssa ,__
+hwandudaedo ,__
+ida ,__
+jian ,__
+kaskara ,__
+katzbalger ,__
+khanda ,__
+moplah ,__
+patag ,__
+rapier ,__
+saingeom ,__
+seax ,__
+side sword ,__
+sikin panyang ,__
+spadroon ,__
+spatha ,__
+takoba ,__
+tibetan jian ,__
+tsurugi ,__
+ulfberht ,__
+curved two-handed sword,__
+dotanuki ,__
+falx ,__
+katana ,__
+miao dao ,__
+nandao ,__
+nihonto ,__
+panabas ,__
+ssangsudo ,__
+tachi ,__
+uchigatana ,__
+two-handed greatsword,__
+assamese dao ,__
+boar sword ,__
+changdao ,__
+claidheamh da laimh,__
+highland sword ,__
+claymore,__
+dadao ,__
+executioner's sword,__
+heading sword,__
+sword of justice ,__
+flame-bladed sword,__
+flambard,__
+flammard,__
+flammenschwert ,__
+bastard sword,__
+espée bastarde,__
+half sword ,__
+nagamaki ,__
+nodachi,__
+odachi ,__
+parade sword,__
+paratschwerter ,__
+wodao ,__
+zanbato ,__
+zhanmadao ,__
+zweihänder,__
+great sword,__
+espadon,__
+spadone,__
+tuck,__
+montante,__
+lowland sword,__
+two handed sword,__
+dopplehänder ,__
+curved shortsword,__
+aikuchi,__
+haikuchi ,__
+akrafena ,__
+barong ,__
+janbiya,__
+jambiya,__
+jambya,__
+jambia,__
+janbia ,__
+kaduthala,__
+kerala ,__
+khanjar ,__
+kodachi ,__
+pinuti ,__
+shikomizue ,__
+talibon ,__
+wakizashi ,__
+straight shortsword,__
+bakatwa ,__
+baselard ,__
+bilbo ,__
+billao ,__
+bolo,__
+itak ,__
+cinquedea,__
+anelace ,__
+colichemarde ,__
+cossack dagger,__
+ottoman quama,__
+kinjal,__
+quama,__
+kama ,__
+gladius ,__
+khanjali ,__
+luwuk ,__
+misericorde ,__
+ninjato,__
+shinobi gatana ,__
+small sword ,__
+swiss dagger,__
+holbein dagger,__
+schweizerdegen ,__
+xiphos,__
+xifos ,__
+axe-like sword,__
+aruval ,__
+falcata ,__
+golok ,__
+harpe,__
+harpi ,__
+kopis ,__
+kora ,__
+kudi ,__
+khukri ,__
+machete ,__
+vettukathi ,__
+mahera ,__
+one handed dacian falx,__
+sica ,__
+parang pandit ,__
+sosun pattah ,__
+yatagan,__
+yataghan ,__
+other sword,__
+hook sword ,__
+keris sundang,__
+keris bahari ,__
+nandaka,__
+nair,__
+nayar ,__
+fighting knives,__
+fighting knife,__
+concave blade,__
+arit ,__
+karambit,__
+kerambit,__
+korambit ,__
+kujang ,__
+kukri ,__
+mandau ,__
+pichangatti ,__
+punyal ,__
+sickle ,__
+sudanese sickle knife ,__
+pick,__
+pickaxe,__
+chicken sickles ,__
+crowbill ,__
+elephant goad,__
+ankus,__
+ankusha,__
+bullhook,__
+elephant hook ,__
+hakapik ,__
+martel de fer,__
+blunt weapon ,__
+mattock ,__
+pickaxe ,__
+adze ,__
+bardiche ,__
+battle axe ,__
+bhuj,__
+dagger on a long shaft,__
+broadaxe ,__
+congolese axe ,__
+dahomey axe club,__
+danish axe,__
+hafted axe,__
+english long axe,__
+viking axe,__
+danish longer axe ,__
+doloire ,__
+fu ,__
+hand axe,__
+ovate handaxe ,__
+hatchet ,__
+igorot headhunting axe,__
+labrys,__
+pelekys ,__
+long-bearded axe ,__
+masakari ,__
+ono ,__
+palstave ,__
+sagaris ,__
+shepherd's axe,__
+valaška ,__
+sparth axe ,__
+tabarzin ,__
+spontoon tomahawk,__
+tlaximaltepoztli ,__
+vechevoral ,__
+truncheon,__
+blunt weapon,__
+aklys ,__
+bo ,__
+bokken ,__
+clubbing boomerang ,__
+returning boomerang ,__
+cambuk ,__
+canne de combat ,__
+chúi ,__
+baseball bat,__
+stone club,__
+cudgel,__
+crop ,__
+bastons,__
+eskrima sticks,__
+straight sticks ,__
+flail ,__
+gada ,__
+gunstock ,__
+war club,__
+gurz,__
+ottoman gurz ,__
+hammer ,__
+hanbo ,__
+horseman's hammer,__
+pickaxe weapon ,__
+jawbone war club ,__
+jo ,__
+jutte,__
+jitte ,__
+kanabo ,__
+knobkerry ,__
+kotiate ,__
+kurunthadi,__
+churuvadi,__
+kuruvadi,__
+muchan,__
+otta ,__
+macana ,__
+spiked mace,__
+flanged mace ,__
+maquahuitl ,__
+mallet ,__
+mere used to strike,__
+jab ,__
+holy water sprinkler ,__
+mughal ,__
+otsuchi ,__
+patu,__
+patuki ,__
+planson ,__
+quauhololli ,__
+roundhead ,__
+sai ,__
+pernach ,__
+shillelagh ,__
+short scepter,__
+mace scepter ,__
+maul ,__
+stone war club ,__
+suburito ,__
+sword mace ,__
+tambo,__
+tanbo ,__
+tekkan ,__
+tekpi ,__
+tewhatewha ,__
+tonfa ,__
+waddy,__
+nulla nulla ,__
+wooden war club,__
+wrench ,__
+yawara,__
+pasak,__
+yawara bo,__
+dulodulo ,__
+yubi-bo ,__
+blunt staves,__
+bâton français ,__
+eku ,__
+gun ,__
+lathi ,__
+naboot,__
+shoum,__
+nabboot,__
+asa,__
+asaya ,__
+quarterstaff ,__
+shareeravadi ,__
+taiaha ,__
+awl pike ,__
+atgeir ,__
+boar spear ,__
+brandistock,__
+feather staff,__
+buttafuore ,__
+dangpa chang ,__
+dory ,__
+hasta ,__
+hoko yari ,__
+iklwa ,__
+jukjangchangbo,__
+daijichang,__
+toupjang,__
+nangsun,__
+dongyemochang,__
+chichang,__
+sabarichang,__
+yangjimochang ,__
+lance ,__
+menavlion,__
+menavlon ,__
+migration period spear,__
+geirr,__
+gaizaz,__
+gar,__
+ger,__
+framea ,__
+military fork ,__
+pike ,__
+pitchfork ,__
+qiang ,__
+rawcon,__
+runka ,__
+saintie ,__
+sang ,__
+sarissa ,__
+sibat,__
+bangkaw,__
+palupad,__
+sumbling ,__
+sovnya ,__
+spetum ,__
+swordstaff ,__
+trishula ,__
+yari ,__
+polearm with axe-like blade,__
+arbir ,__
+bec de faucon ,__
+bill,__
+english bill,__
+bill hook,__
+bill guisarme ,__
+bisento ,__
+chacing staff ,__
+dagger-axe,__
+ko ,__
+epsilon axe ,__
+fauchard ,__
+glaive ,__
+guan  dao ,__
+guisarme ,__
+halberd ,__
+jedwart stave ,__
+ji ,__
+lochaber axe ,__
+long handled nagamaki ,__
+man catcher ,__
+monk's spade ,__
+naginata ,__
+ngao ,__
+nulbjakchang,__
+galgorichang ,__
+ox tongue spear ,__
+partizan ,__
+pollaxe,__
+poleaxe ,__
+pudao ,__
+romphea,__
+romfea ,__
+sasumata ,__
+scythe ,__
+sodegarami ,__
+tepoztopilli ,__
+tongi,__
+four pointed tongi,__
+two pointed ,__
+tsukubo ,__
+two handed dacian falx ,__
+voulge ,__
+polearm with spikes,__
+polearm with hammer,__
+bec de corbin ,__
+lucerne hammer ,__
+zhua ,__
+whip,__
+bullwhip ,__
+buntot pagi ,__
+cat o' nine tails ,__
+chain whip,__
+jiujiebian,__
+samjitbin,__
+qijiebian ,__
+knout ,__
+nagyka,__
+nagaika,__
+nogaika ,__
+sjambok,__
+fimbo,__
+imvubu,__
+kiboko,__
+kurbash,__
+litupa,__
+mnigolo,__
+chicotte ,__
+small whips,__
+crops ,__
+stockwhip ,__
+urumi,__
+chuttuval ,__
+nunchaku ,__
+tabak-toyok,__
+chako ,__
+three-section staff,__
+two-section staff,__
+xhang xiao ban,__
+chain melee weapon,__
+rope melee weapon,__
+chigiriki ,__
+cumberjung,__
+double ended flail,__
+flail with quoits ,__
+fleau d'armes,__
+kriegsflegel ,__
+flying claws ,__
+flying guillotine ,__
+kusari-fundo,__
+manrikigusari,__
+manriki ,__
+kusari-gama ,__
+kyoketsu-shoge ,__
+uurga,__
+lariat ,__
+meteor hammer,__
+dragon's fist,__
+dai chui,__
+flying hammer,__
+sheng bao,__
+liu xing chui ,__
+rope dart,__
+jouhyou,__
+rope javelin,__
+sheng biao ,__
+monkey's fist ,__
+surujin,__
+suruchin,__
+edged weapon ,__
+switchblade,__
+épée,__
+alpenstock,__
+poleaxe,__
+knuckleduster,__
+kakute,__
+shield,__
+japanese war fan,__
+hook sword,__
+baston,__
+bo,__
+sceptre,__
+walking stick,__
+kubotan,__
+cricket bat,__
+hockey stick,__
+cue stick,__
+golf club,__
+racket,__
+frisbee,__
+boxing gloves,__
+paintball marker,__
+hardware tool ,__
+utility tool,__
+adze,__
+crowbar,__
+pipe wrench,__
+saw,__
+pruning shears,__
+ice axe,__
+ice tool,__
+ice pick,__
+pitchfork,__
+rake,__
+shovel,__
+hoe,__
+anvil,__
+auger,__
+awl,__
+band saw,__
+bevel square,__
+blowtorch,__
+bolt cutters,__
+bradawl,__
+caliper,__
+chainsaw,__
+chisel,__
+circular saw,__
+clamp,__
+clincher,__
+cold chisel,__
+compressor,__
+crimper,__
+cutter,__
+deburring tool,__
+die grinder,__
+drill,__
+edge trimmer,__
+end mill,__
+file,__
+firearm tool,__
+fish tape,__
+flaring tool,__
+flushcut saw,__
+forstner bit,__
+framing nailer,__
+grinder,__
+guillotine shear,__
+hacksaw,__
+hand truck,__
+hatchet,__
+hoist,__
+hole saw,__
+impact driver,__
+jack,__
+jigsaw,__
+jointer,__
+lathe,__
+lawnmower blade sharpener,__
+level,__
+locking pliers,__
+lopper,__
+machine press,__
+mallet,__
+maul,__
+measuring tape,__
+metal inert gas welder,__
+micrometer,__
+mill file,__
+minigrinder,__
+nail gun,__
+nail puller,__
+needle nose pliers,__
+nipper,__
+nut driver,__
+oxyacetylene torch,__
+peen hammer,__
+pipe cutter,__
+pipe threader,__
+planer,__
+pliers,__
+plumb bob,__
+pole pruner,__
+power drill,__
+pry bar,__
+punch,__
+putty knife,__
+ratchet,__
+ratchet set,__
+razor knife,__
+reamer,__
+rivet gun,__
+router,__
+sander,__
+sawhorse,__
+sawzall,__
+scraper,__
+screwdriver,__
+snips,__
+socket set,__
+soldering iron,__
+spanner,__
+splicer,__
+spokeshave,__
+stud finder,__
+stump grinder,__
+tap and die set,__
+thermometer,__
+tin snips,__
+tongs,__
+torque wrench,__
+trowel,__
+tube cutter,__
+tweezers,__
+utility knife,__
+vise,__
+vise grip,__
+wire brush,__
+wire crimper,__
+wire stripper,__
+wood chisel,__
+wood rasp,__
+wrench,__
+jackhammer,__
+angle grinder,__
+reciprocating saw,__
+pole saw,__
+hedge trimmer,__
+brush cutter,__
+power auger,__
+leaf blower,__
+concrete saw,__
+impact wrench,__
+rotary tool,__
+hammer drill,__
+bolt cutter,__
+electric bolt cutter,__
+electric sledgehammer,__
+concrete vibrator,__
+electric planer,__
+caulking gun,__
+electric caulking gun,__
+tile cutter,__
+electric ratchet,__
+hand tool,__
+claw hammer,__
+tire iron,__
+mattock,__
+splitting maul,__
+hand saw,__
+fencing pliers,__
+wire cutter,__
+brick hammer,__
+post hole digger,__
+bush axe,__
+tamping tool,__
+logging pickaroon,__
+chain,__
+zip tie,__
+duct tape,__
+bungee cord,__
+heavy-duty flashlight,__
+fire extinguisher,__
+metal file,__
+ratcheting socket wrench,__
+hydraulic jack,__
+come-along winch,__
+garden tool,__
+padlock on a chain,__
+diy flamethrower ,__
+aerosol can ,__
+lighter,__
+fireplace poker,__
+welding torch,__
+defensive tool,__
+utility item,__
+portable generator,__
+battery pack,__
+solar charger,__
+portable floodlights,__
+heavy-duty tarp,__
+barbed wire spool,__
+sandbag,__
+portable water pump,__
+hand crank radio,__
+firestarter kit,__
+sports equipment,__
+tennis racket,__
+sharpened lacrosse stick,__
+billiard cue,__
+kendo shinai,__
+soccer shin guards,__
+ski pole,__
+razor-edged rim frisbee,__
+weightlifting barbell,__
+dumbbell,__
+gymnastics parallel bar,__
+spade,__
+garden hoe,__
+pruning saw,__
+extended blade,__
+weeding tool,__
+garden fork,__
+soil rake,__
+lawn mower blade,__
+garden shears,__
+garden trowel,__
+garden hose,__
+metal nozzle,__
+garden cultivator,__
+compost shredder blade,__
+tree pruner,__
+garden sprayer,__
+potting bench,__
+garden kneeler pad,__
+leaf rake,__
+garden arch trellis,__
+sharpened plant stakes ,__
+birdhouse pole,__
+wood chipper blade,__
+manipulator,__
+scalpel,__
+shears,__
+hydraulic fist,__
+vibroblade,__
+impact drill,__
+exothermic torch,__
+adaptive wrench,__
+pressure wave hammer,__
+thermal lance,__
+hydraulic clamp,__
+magnetic lifter,__
+arc welder,__
+spike driver,__
+vortex cannon,__
+energy shield projector,__
+magnetic clamp,__
+tesla coil,__
+shock rod,__
+chemical injector,__
+industrial drill,__
+thermoplastic sealer,__
+pneumatic press,__
+construction hammer,__
+industrial stapler,__
+cryo-welder,__
+abrasive saw,__
+aerial saw,__
+backsaw,__
+bandsaw,__
+bow saw,__
+bucksaw,__
+carbide saw,__
+cold saw,__
+compass saw,__
+coping saw,__
+crosscut saw,__
+diamond blade,__
+dicing saw,__
+disston saw works,__
+dragsaw,__
+frame saw,__
+fretsaw,__
+gigli saw,__
+head saw,__
+thrown sawdust,__
+japanese saw,__
+jigsaw tool,__
+keyhole saw,__
+lumber edger,__
+miter gauge,__
+miter saw,__
+mitre box,__
+oscillating multi-tool,__
+panel saw,__
+pendulum saw,__
+piercing saw,__
+plunge saw,__
+plywood saw,__
+polesaw,__
+portable sawmill,__
+radial arm saw,__
+resaw,__
+ring saw,__
+ripsaw,__
+rotary saw,__
+sabre saw,__
+sally saw,__
+saw chain,__
+saw pit,__
+saw set,__
+sawdust,__
+sawfiler,__
+sawmill,__
+scroll saw,__
+sternal saw,__
+strob saw blade,__
+swing saw,__
+table saw,__
+two-man saw,__
+veneer saw,__
+whipsaw,__
+wire saw,__
+plough,__
+averruncator,__
+berry-picking rake,__
+billhook,__
+broadfork,__
+brushcutter,__
+coa de jima,__
+cultivator,__
+daisy grubber,__
+dethatcher,__
+dibber,__
+digging stick,__
+earth auger,__
+edger,__
+foot plough,__
+grafter,__
+grain cradle,__
+grass shears,__
+grass stitcher,__
+hoe tool,__
+hori hori,__
+irrigation sprinkler,__
+khurpa,__
+kirpi,__
+lawn aerator,__
+lawn mower,__
+lawn sweeper,__
+loppers,__
+mammoty,__
+post pounder,__
+rhubarb forcer,__
+riddle tool,__
+sling blade,__
+sokha,__
+string trimmer,__
+sussex trug,__
+valve tap ,__
+watering can,__
+weeder,__
+wood auger,__
+buckler shield,__
+kite shield,__
+heater shield,__
+tower shield,__
+riot shield,__
+ballistic shield,__
+bulwark shield,__
+aegis shield,__
+barrier shield,__
+ward shield,__
+rampart shield,__
+pavise shield,__
+mantlet shield,__
+rondel shield,__
+targe shield,__
+scutum shield,__
+aspis shield,__
+pelta shield,__
+clipeus shield,__
+parma shield,__
+convex shield,__
+concave shield,__
+circular shield,__
+rectangular shield,__
+ovoid shield,__
+curved shield,__
+flat shield,__
+domed shield,__
+spiked shield,__
+reinforced shield,__
+plated shield,__
+layered shield,__
+banded shield,__
+studded shield,__
+ridged shield,__
+grooved shield,__
+slatted shield,__
+grilled shield,__
+mesh shield,__
+chain shield,__
+spherical shield,__
+cubic shield,__
+pyramidal shield,__
+conical shield,__
+cylindrical shield,__
+tetrahedron shield,__
+octahedron shield,__
+dodecahedron shield,__
+icosahedron shield,__
+ellipsoid shield,__
+torus shield,__
+hexagonal shield,__
+pentagonal shield,__
+triangular shield,__
+square shield,__
+rhombus shield,__
+wedge shield,__
+crescent shield,__
+arched shield,__
+parabolic shield,__
+tubular shield,__
+cylindrical shield,__
+toroidal shield,__
+horseshoe shield,__
+crescent shield,__
+spiral shield,__
+helical shield,__
+corkscrewed shield,__
+vortex shield,__
+curvilinear shield,__
+serpentine shield,__
+undulating shield,__
+sinuous shield,__
+mushroom shield,__
+umbrella shield,__
+flared shield,__
+tapered shield,__
+cambered shield,__
+cusped shield,__
+lobed shield,__
+stellated shield,__
+radial shield,__
+sectored shield,__
+segmented shield,__
+chambered shield,__
+corrugated shield,__
+coiled shield,__
+furled shield,__
+folded shield,__
+faceted shield,__
+polyhedral shield,__
+geodesic shield,__
+tesselated shield,__
+reticulated shield,__
+latticed shield,__
+honeycombed shield,__
+ribbed shield,__
+grooved shield,__
+striated shield,__
+corrugated shield,__
+serrated shield,__
+crenellated shield,__
+scalloped shield,__
+frilled shield,__
+ruffled shield,__
+stalactiform shield,__
+dentate shield,__
+bifurcated shield,__
+branching shield,__
+tentacular shield,__
+fractal shield,__
+algorithmic shield,__
+fourmictic shield,__
+ameobic shield,__
+cribellate shield,__
+retiformed shield,__
+spiculate shield,__
+echinated shield,__
+faveolate shield,__
+favose shield,__
+gyroid shield,__
+scherzoid shield,__
+triply periodic shield,__
+hyperbolic shield,__
+parabolic shield,__
+ellipsoidal shield,__
+toroidal shield,__
+catenoid shield,__
+pseudosphere shield,__
+loxodrome shield,__
+clavi-cord shield,__
+botryoidal shield,__
+stralucid shield,__
+nervured shield,__
+cyclitic shield,__
+isotelic shield,__
+anomotatic shield,__
+antizygetic shield,__
+cymatoidal shield,__
+glyptopetaloid shield,__
+mamillosely shield,__
+polycamerate shield,__
+trophospherical shield,__
+triradiate shield,__
+pentaculiform shield,__
+hexactinic shield,__
+asteracanthid shield,__
+asteroblastular shield,__
+staurospherical shield,__
+rhizocrinal shield,__
+spiked shield,__
+studded shield,__
+barbed shield,__
+serrated shield,__
+ridged shield,__
+grooved shield,__
+corrugated shield,__
+fluted shield,__
+ribbed shield,__
+plated shield,__
+scaled shield,__
+quilted shield,__
+padded shield,__
+felted shield,__
+furred shield,__
+bristled shield,__
+tasseled shield,__
+fringed shield,__
+embossed shield,__
+etched shield,__
+engraved shield,__
+inscribed shield,__
+jeweled shield,__
+bejeweled shield,__
+gilded shield,__
+silvered shield,__
+burnished shield,__
+polished shield,__
+brushed shield,__
+glazed shield,__
+enameled shield,__
+lacquered shield,__
+opalescent shield,__
+iridescent shield,__
+pearlescent shield,__
+tinted shield,__
+stained shield,__
+tempered shield,__
+reinforced shield,__
+laminated shield,__
+riveted shield,__
+segmented shield,__
+tessellated shield,__
+honeycombed shield,__
+latticed shield,__
+perforated shield,__
+grilled shield,__
+mesh shield,__
+chainmail shield,__
+scaled shield,__
+slatted shield,__
+banded shield,__
+wrought shield,__
+cast shield,__
+forged shield,__
+molded shield,__
+carved shield,__
+chiseled shield,__
+sculpted shield,__
+faceted shield,__
+spiked shield,__
+bladed shield,__
+horned shield,__
+tined shield,__
+clawed shield,__
+fanged shield,__
+taloned shield,__
+barbed shield,__
+pronged shield,__
+forkated shield,__
+scythed shield,__
+serrated shield,__
+scarified shield,__
+studded shield,__
+riveted shield,__
+bolted shield,__
+chained shield,__
+ringed shield,__
+banded shield,__
+plated shield,__
+scaled shield,__
+tessellated shield,__
+emblazoned shield,__
+emblemed shield,__
+insigniated shield,__
+crested shield,__
+pennanted shield,__
+bannerolled shield,__
+iconographed shield,__
+glyphed shield,__
+sceptered shield,__
+maced shield,__
+flanged shield,__
+rayed shield,__
+quilloned shield,__
+vambraced shield,__
+knobbed shield,__
+noduled shield,__
+spiked shield,__
+campanulated shield,__
+turbinated shield,__
+foliated shield,__
+fleuretted shield,__
+pommeled shield,__
+crestfallen shield,__
+plumed shield,__
+pennached shield,__
+manteled shield,__
+haired shield,__
+tasseled shield,__
+fimbriated shield,__
+fringed shield,__
+cingulated shield,__
+braided shield,__
+corded shield,__
+cabled shield,__
+catenated shield,__
+chenilled shield,__
+crenelated shield,__
+dentilated shield,__
+bezanted shield,__
+billeted shield,__
+cloued shield,__
+cotticed shield,__
+goutte shield,__
+grilletted shield,__
+lozenged shield,__
+masoned shield,__
+rustred shield,__
+vaired shield,__
+verdant shield,__
+encrusted shield,__
+bejeweled shield,__
+gemmed shield,__
+sequined shield,__
+rhinestoned shield,__
+studdeded shield,__
+nailable shield,__
+draconated shield,__
+gryphoned shield,__
+chimerated shield,__
+grotesqued shield,__
+lambrequined shield,__
+cyphered shield,__
+hieroglyphed shield,__
+runed shield,__
+digitated shield,__
+sacralized shield,__
+sanctified shield,__
+glorified shield,__
+laminated shield,__
+veneered shield,__
+inlaid shield,__
+damascened shield,__
+repousséd shield,__
+cloisonné shield,__
+enameled shield,__
+niellated shield,__
+chased shield,__
+reticulated shield,__
+filigreed shield,__
+openworked shield,__
+pierced shield,__
+trellised shield,__
+cancellated shield,__
+grillaged shield,__
+ajouréd shield,__
+retiformed shield,__
+cribellated shield,__
+loculicidal shield,__
+operculoid shield,__
+disciferous shield,__
+circumscissile shield,__
+pyxidical shield,__
+petaliferous shield,__
+squamulose shield,__
+paleaceous shield,__
+bracteated shield,__
+papyraceous shield,__
+sarcophagous shield,__
+aspis shield,__
+catapult shield,__
+cyclone shield,__
+deflector shield,__
+discus shield,__
+dynamo shield,__
+egis shield,__
+escutcheon shield,__
+forcefield shield,__
+fusor shield,__
+gallop shield,__
+geoscutum shield,__
+gorgon shield,__
+hoplite shield,__
+howitzer shield,__
+impeller shield,__
+inductor shield,__
+ionizer shield,__
+jerkin shield,__
+juggernaut shield,__
+kalkan shield,__
+krupp shield,__
+lambrum shield,__
+magen shield,__
+manifer shield,__
+mantilla shield,__
+mushet shield,__
+oblate shield,__
+oplomachus shield,__
+orbital shield,__
+palomet shield,__
+parmula shield,__
+pavesine shield,__
+peltarion shield,__
+pezhetairoi shield,__
+plasmogen shield,__
+poleyn shield,__
+prolate shield,__
+proscutum shield,__
+prunion shield,__
+pulvinar shield,__
+refractor shield,__
+rogadine shield,__
+rotella shield,__
+secutor shield,__
+shieldbearer shield,__
+slingguard shield,__
+spiculum shield,__
+spirillum shield,__
+tholenarius shield,__

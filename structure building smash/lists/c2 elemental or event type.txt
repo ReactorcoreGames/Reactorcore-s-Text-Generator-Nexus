@@ -1,0 +1,5047 @@
+gasoline__
+kerosene__
+jet fuel__
+propane__
+butane__
+natural gas__
+biomass__
+biofuel__
+ethanol__
+methanol__
+biodiesel__
+coal__
+peat__
+lignite__
+anthracite__
+bitumen__
+naphtha__
+syngas__
+hydrogen__
+methane__
+liquefied petroleum gas__
+compressed natural gas__
+liquefied natural gas__
+synthesis gas__
+fuel oil__
+fire__
+earth__
+air__
+ice__
+wood__
+light__
+darkness__
+poison__
+sound__
+psychic__
+time__
+space__
+gravity__
+plasma__
+laser__
+tachyon__
+neutron__
+radiation__
+nuclear__
+magma__
+steam__
+celestial__
+normal__
+fighting__
+techno__
+nova__
+flying__
+ground__
+rock__
+aerogel__
+chrome__
+liquid crystal__
+bug__
+ghost__
+steel__
+grass__
+dragon__
+dark__
+fairy__
+soul__
+storm__
+nature__
+crystal__
+sand__
+mist__
+shadow__
+mirror__
+glass__
+explosion__
+rainbow__
+magic__
+bismuth__
+string__
+wire__
+nanomaterial__
+glowing__
+sonic__
+dimensional__
+aurora__
+gem__
+primal__
+ember__
+unusual__
+smoke__
+void__
+gemstone__
+lunar__
+solar__
+volcanic__
+prism__
+tidal__
+acid__
+tornado__
+hurricane__
+whirlpool__
+meteor__
+star__
+arcane__
+illusion__
+quantum__
+magnetic__
+plague__
+bio__
+vortex__
+echo__
+geothermal__
+chrono__
+frost__
+inferno__
+venom__
+melody__
+essence__
+odd__
+xenon gas__
+inkblot__
+marbleized__
+oil slick__
+topaz__
+galactic__
+molten glass__
+ethereal mist__
+eclipsed__
+spectrum__
+liquid gold__
+magnetite__
+silhouette__
+velvet__
+carbon fiber__
+thermal gradient__
+ombre__
+frostbite__
+spectral silk__
+sulfuric__
+ephemeral__
+galvanic__
+negative__
+energized__
+superpowered__
+godly__
+demon__
+angel__
+pastel__
+love__
+fireworks__
+horror__
+doll__
+weird__
+sludge__
+muck__
+mold__
+slime__
+wax__
+psycho__
+plastic__
+vinyl__
+dna__
+stylish__
+worker__
+racer__
+latex__
+shiny__
+hazmat__
+terminator__
+tentacle__
+alien__
+jungle__
+speed__
+lego__
+pearl__
+napalm__
+flame__
+tesla__
+electro__
+thermo__
+cryo__
+hydro__
+aero__
+geo__
+chem__
+magneto__
+gravito__
+radio__
+signal__
+chrono warp__
+chrono erasure__
+neuro__
+lightning__
+zap__
+memory erasure__
+hypnosis__
+trance__
+mind control__
+pacification__
+sleep__
+amnesia__
+enslavement__
+sedative__
+inebriation__
+intoxication__
+restraint__
+stasis__
+capture__
+brainwash__
+assimilation__
+transformation__
+polymorphing__
+fear__
+sonar__
+anxiety__
+delirium__
+energy vortex__
+cyclone__
+typhoon__
+blizzard__
+lunar dust__
+jovian gas__
+solar material__
+solar flare__
+rift__
+gravity vortex__
+pyre__
+infernal__
+thorazine__
+paralysis__
+entropy__
+chaos__
+gamma radiation__
+beta radiation__
+alpha radiation__
+positron__
+ion__
+phaser__
+graviton__
+ether__
+dark matter__
+cyber__
+synth__
+holo__
+electrostatic__
+circuit__
+data__
+viral__
+photon__
+copper__
+silver__
+gold__
+cobalt__
+obsidian__
+basalt__
+moss__
+vine__
+root__
+thorn__
+wind__
+ash__
+shock__
+rust__
+blast__
+holy__
+unholy__
+aether__
+nullification__
+blaze__
+spark__
+lead__
+stone__
+toxic__
+grav__
+rad__
+illumination__
+psionic__
+hard light__
+ultrasonic__
+thermoacoustic__
+petrification__
+vitrification__
+gelatinization__
+saponification__
+mummification__
+mineralization__
+fossilization__
+polymerization__
+ossification__
+metallization__
+carbonization__
+plasterification__
+ichorification__
+ceramification__
+encrustation__
+lithification__
+calcification__
+crystallization__
+transmutation__
+translocation__
+nullification__
+infatuation__
+zombification__
+ferrofluid__
+stupor__
+confusion__
+enrage__
+stupidification__
+dark-fire__
+hair__
+fur__
+fluff__
+ichor__
+ambrosia__
+candy__
+cotton candy__
+fire-ice__
+earth-wind-fire-water__
+harmless__
+cupid__
+snow__
+firecracker__
+firework__
+alchemical__
+gunpowder__
+anti-freeze__
+cast iron__
+chaff__
+flak__
+voltage__
+stun__
+scrap__
+portal__
+noise__
+flux__
+microwave__
+energy__
+toxin__
+mass__
+mineral__
+confetti__
+glitter__
+birdseed__
+pepper__
+cinnamon__
+lubricant__
+laundry detergent__
+toilet cleaner__
+fabric softener__
+coffee beans__
+shampoo__
+dish soap__
+deodorant__
+cream__
+mayonaise__
+ketchup__
+money__
+coin__
+oats__
+wheat__
+soylent__
+mustard__
+coconut__
+pineapple__
+honeymelon__
+honey__
+popcorn__
+cantaloupe__
+grapefruit__
+banana__
+aggressive music__
+eerie music__
+uplifting music__
+sad music__
+ambient music__
+intense music__
+relaxing music__
+romantic music__
+dark music__
+watermelon__
+peanuts__
+almonds__
+hazel nuts__
+butter__
+sunflower seed__
+flax seeds__
+pumpkin seed__
+raisin__
+milk__
+hummus__
+pesto__
+vegemite__
+mozarella__
+cheddar__
+parmesan__
+feta__
+caramel__
+lotion__
+olive__
+chilli__
+nutella__
+dough__
+syrup__
+strawberry jam__
+strawberry__
+lingonberry__
+raspberry__
+blueberry__
+turpentine__
+bleach__
+grease__
+epoxy__
+spit__
+floral__
+seed__
+hay__
+nectar__
+cement__
+cloning__
+fusion__
+radium__
+electron__
+gluon__
+paint__
+anti matter__
+singularity__
+nullwave__
+virus__
+bacteria__
+bacterial__
+force__
+x-ray__
+black hole__
+zero-point__
+egg__
+fungus__
+spore__
+biohazard__
+mutant__
+mutagen__
+dynamite__
+thunder__
+ammonia__
+blight__
+flesh__
+sinew__
+gore__
+meat__
+marrow__
+fat__
+skin__
+tissue__
+muscle__
+cartilage__
+blood__
+bone__
+rot__
+fungal__
+urine__
+fecal__
+sweat__
+bile__
+vomit__
+perfume__
+cologne__
+depleted uranium__
+tungsten__
+gravity well__
+thermobaric__
+nanoswarm__
+concussion__
+chemical reaction__
+fuel-air__
+pyroshock__
+asteroid__
+space junk__
+meteorite__
+comet__
+silicate__
+lava__
+magnetar__
+pulsar__
+quasar__
+neutron star__
+hawking radiation__
+wormhole__
+dark energy__
+coronal mass ejection__
+protostar__
+red giant__
+white dwarf__
+brown dwarf__
+blue giant__
+supergiant__
+hypergiant__
+binary star__
+variable star__
+t tauri star__
+wolf-rayet star__
+cepheid variable star__
+supernova__
+hypernova__
+galactic core__
+stellar cluster__
+galactic halo__
+stellar wind__
+ultraviolet__
+infrared__
+radio wave__
+neutrino__
+cosmic ray__
+stellar remnant__
+big bang__
+thermonuclear__
+temgrav__
+reality disruption__
+vacuum__
+fuel air__
+temporal__
+ink__
+petroleum__
+diesel__
+glue__
+super glue__
+oil__
+crude oil__
+fuel__
+rebar__
+thermite__
+nanocarbon__
+phase__
+mucus__
+sewage__
+trash__
+filth__
+medical__
+pharmaceutical__
+drug__
+stimulant__
+stim__
+organism__
+garbage__
+nuclear waste__
+medical waste__
+industrial waste__
+military waste__
+aerospace waste__
+construction waste__
+tnt__
+quake__
+tranquilizer__
+tranq__
+heat__
+thermal__
+thermic__
+white phosphorus__
+minor damage__
+scratch__
+dent__
+nick__
+chip__
+crack__
+scrape__
+abrasion__
+scuff__
+tear__
+snag__
+discoloration__
+staining__
+blemish__
+marring__
+marking__
+spotting__
+corrosion__
+oxidation__
+weathering__
+aging__
+fading__
+wearing__
+wearing away__
+worn out__
+moderate damage__
+break__
+fracture__
+rupture__
+tear__
+rip__
+puncture__
+perforation__
+split__
+crater__
+crease__
+bend__
+warp__
+distortion__
+disfigurement__
+mangling__
+deformation__
+misshapen__
+crooked__
+lopsided__
+asymmetrical__
+impairment__
+malfunction__
+glitch__
+error__
+defect__
+irregularity__
+severe damage__
+shatter__
+smash__
+crush__
+demolish__
+pulverize__
+fragment__
+splinter__
+disintegrate__
+dismantle__
+annihilate__
+obliterate__
+devastate__
+destroy__
+ruination__
+wreckage__
+rubble__
+debris__
+collapse__
+catastrophic failure__
+complete destruction__
+irreparable damage__
+energy blast__
+laser beam__
+explosion__
+muzzle flash__
+particle trail__
+tracer streak__
+thermal glow__
+energy blast__
+laser beam__
+explosion__
+muzzle flash__
+particle trail__
+tracer streak__
+thermal glow__
+plasma burst__
+fireball__
+shockwave__
+electromagnetic pulse__
+spark shower__
+smoke cloud__
+incendiary burst__
+flashbang__
+radiant flare__
+ember drift__
+lightning strike__
+ion beam__
+arc flash__
+napalm wave__
+photon blast__
+pyroclastic surge__
+chromatic flash__
+kinetic pulse__
+radiant pulse__
+luminescent trail__
+radiant surge__
+blinding ray__
+volcanic eruption__
+comet tail__
+vapor trail__
+streaking comet__
+heat wave__
+fiery arc__
+radiant cascade__
+light burst__
+spark flare__
+radiant eruption__
+luminous burst__
+thermal pulse__
+photon surge__
+radiant trail__
+glimmer ray__
+blazing beam__
+dazzle burst__
+energy stream__
+light cascade__
+glowing arc__
+scintillant streak__
+coruscating beam__
+bright pulse__
+nova burst__
+luminous wave__
+flare trail__
+spark streak__
+thermal flash__
+glistening pulse__
+shimmering trail__
+blazing streak__
+luminous ray__
+illuminating pulse__
+radiant spark__
+incandescent burst__
+energy ripple__
+spark trail__
+radiant stream__
+smoke plume__
+dust cloud__
+dirt spray__
+mud splash__
+water splash__
+bullet impact__
+ricochet spark__
+shrapnel burst__
+debris cloud__
+shock dust__
+flame burst__
+gunpowder flash__
+ember spark__
+impact puff__
+heat haze__
+steam jet__
+shell casing ejection__
+sand scatter__
+gravel spray__
+blast wave__
+cartridge ejection__
+ricochet trail__
+spark scatter__
+blast flare__
+grit blast__
+water mist__
+smoke wisp__
+explosion debris__
+concussion wave__
+impact scatter__
+impact crater__
+flame jet__
+ash cloud__
+shock spark__
+scorch mark__
+heat ripple__
+rubble scatter__
+blazing ember__
+soot plume__
+gunfire spark__
+barrel smoke__
+explosion flash__
+propellant trail__
+impact dust__
+bullet whiz__
+fragmentation burst__
+ricochet flash__
+blast debris__
+ignition flare__
+flame tongue__
+firestorm glow__
+impact shimmer__
+fragment spark__
+kinetic scatter__
+flame surge__
+blistering flash__
+thermal flicker__
+fire streak__
+radiant ember__
+detonation glow__
+muzzle smoke__
+fireball flash__
+hot debris__
+incendiary flash__
+burning trail__
+impact spray__
+radiant flicker__
+blast flicker__
+pyro burst__
+shattered shrapnel__
+ember cloud__
+glowing shards__
+smoke tendrils__
+dust swirl__
+bullet burst__
+incendiary spark__
+rapid flash__
+ballistic trace__
+detonation spark__
+ember drift__
+pulverized dust__
+radiant blaze__
+spark burst__
+vapor flash__
+fiery streak__
+fragment flash__
+gunfire blaze__
+ignition spark__
+flaring ember__
+flame flash__
+tire smoke__
+mud splat__
+gravel kickup__
+skid mark__
+engine backfire__
+exhaust plume__
+tire burnout__
+road dust__
+mud trail__
+wheel spray__
+ground shockwave__
+dirt cloud__
+oil slick__
+radiator steam__
+brake light glare__
+vehicle flare__
+suspension bounce__
+track marks__
+road debris__
+tail light glow__
+chassis spark__
+overheat smoke__
+impact dent__
+underbody flash__
+radiator hiss__
+exhaust flame__
+headlight beam__
+wheel skid__
+fuel spill__
+gravel spray__
+engine glow__
+axle spark__
+brake dust__
+tire shred__
+mud flare__
+rim flash__
+hubcap glint__
+fender spark__
+overturn dust__
+shock absorption__
+gravel scatter__
+headlight glint__
+radiator drip__
+suspension creak__
+mud splash__
+skid smoke__
+chassis dust__
+axle drip__
+road ripple__
+engine pulse__
+exhaust pop__
+wheel sizzle__
+tailpipe spark__
+windshield glare__
+mud spray__
+headlamp flicker__
+bumper dent__
+tire squirm__
+radiator burst__
+ground ripple__
+jet stream__
+wingtip vortices__
+afterburner glow__
+vapor cone__
+contrail__
+aerial burst__
+propeller wash__
+flare burst__
+exhaust plume__
+wing glint__
+engine smoke__
+aileron flutter__
+rocket trail__
+rotor wash__
+cloud penetration__
+turbulence wake__
+heat haze__
+canopy reflection__
+fuselage glint__
+missile trail__
+bomb burst__
+chaff dispersion__
+jet wash__
+airburst flash__
+altitude dust__
+airfoil flash__
+exhaust flame__
+shock collar__
+sky bloom__
+rotor spark__
+airframe shimmer__
+vertical burst__
+sonic boom__
+parachute deployment__
+heat distortion__
+air ripple__
+wing flash__
+propeller glint__
+rudder spark__
+missile exhaust__
+airburst flare__
+jet exhaust__
+contrail burst__
+aerial spark__
+navigation light glow__
+wing streak__
+radar echo__
+turbulence spark__
+heat signature__
+aerial ripple__
+propeller spark__
+wingtip glare__
+engine flare__
+helicopter downdraft__
+fuselage flash__
+canopy glare__
+supersonic shockwave__
+high-altitude trail__
+air-to-air flare__
+cockpit reflection__
+flight path ripple__
+thrust glare__
+missile flash__
+ejection smoke__
+engine vapor__
+tail fin spark__
+midair burst__
+aerodynamic flicker__
+horizon glare__
+flight trail__
+wake trail__
+bow wave__
+propeller wash__
+spray plume__
+water displacement__
+wake ripple__
+foam crest__
+hull splash__
+sea spray__
+submarine periscope ripple__
+torpedo trail__
+surface foam__
+rudder wake__
+depth charge burst__
+water plume__
+wave crest__
+anchor splash__
+stern wave__
+hull wake__
+buoyancy ripple__
+hydroplane spray__
+surf break__
+keel line__
+bilge discharge__
+oil slick glare__
+ship roll wake__
+underwater bubble trail__
+bow spray__
+wave surge__
+rudder flutter__
+torpedo wake__
+subsurface ripple__
+bow splash__
+stern spray__
+hull reflection__
+eddying current__
+water jet__
+turbulent wake__
+sonar ping glare__
+foam streak__
+rocket plume__
+booster separation__
+thruster glow__
+solar panel glint__
+orbital debris__
+reentry trail__
+spacecraft reorientation__
+docking maneuver__
+satellite flare__
+earthshine__
+solar array deployment__
+micrometeoroid impact__
+ion engine glare__
+solar reflection__
+orbital maneuver__
+antenna deployment__
+space debris cloud__
+rocket stage separation__
+satellite drift__
+reaction wheel spin__
+solar sail deployment__
+thruster burn__
+orbital insertion__
+sun glint__
+stellar occultation__
+plasma trail__
+docking flash__
+stellar flare__
+orbital adjustment__
+radar cross section__
+atmospheric entry glow__
+umbilical release__
+satellite flare__
+translational thrust__
+orbital decay__
+spacecraft rotation__
+solar array rotation__
+gravitational lensing__
+ion thrust glare__
+spacecraft roll__
+reaction blast plume__
+starlight reflection__
+celestial occultation__
+space station glint__
+orbital sunset__
+orbital sunrise__
+spacecraft spin__
+lunar transit__
+spacecraft tumble__
+solar panel rotation__
+asteroid impact flash__
+satellite drift__
+earthshine glare__
+satellite deployment__
+star tracker flash__
+lunar eclipse__
+solar eclipse__
+spacecraft roll__
+spacecraft yaw__
+spacecraft pitch__
+lunar reflection__
+solar flare reflection__
+orbital plane change__
+spacecraft translation__
+lunar surface glint__
+spacecraft dither__
+spacecraft thrust vectoring__
+lunar regolith scatter__
+solar probe maneuver__
+solar wind interaction__
+lunar dust plume__
+gunshot wound__
+bullet hole__
+bullet holes__
+burn marks__
+blast craters__
+metal debris__
+ash piles__
+skid marks__
+shrapnel scars__
+oil stains__
+rust patches__
+dents__
+scratches__
+cracks__
+fractures__
+splinters__
+chips__
+scorch marks__
+soot deposits__
+melted spots__
+warped metal__
+shattered glass__
+punctures__
+tears__
+rips__
+gouges__
+abrasions__
+water damage__
+mold spots__
+rot patches__
+corrosion__
+erosion marks__
+potholes__
+frost damage__
+hail dents__
+lightning scars__
+wind-blown debris__
+flood lines__
+mud splatters__
+graffiti__
+paint chips__
+stains__
+discoloration__
+fading__
+peeling paint__
+grease marks__
+tire tracks__
+impact craters__
+collision dents__
+bent frames__
+broken hinges__
+smashed headlights__
+crumpled fenders__
+acid burns__
+chemical spills__
+radiation marks__
+biohazard residue__
+blood stains__
+slash marks__
+bullet ricochets__
+shockwave ripples__
+grenade fragments__
+missile impact sites__
+bomb scorches__
+arson blackening__
+earthquake cracks__
+landslide scars__
+tornado debris trails__
+hurricane wreckage__
+tsunami remnants__
+vandalism cuts__
+drill holes__
+saw marks__
+hammer dents__
+axe gashes__
+crowbar pries__
+blowtorch marks__
+abrasion__
+blemish__
+blister__
+bloodstain__
+burn mark__
+char mark__
+chip__
+crack__
+crater__
+crease__
+cut__
+dent__
+ding__
+discoloration__
+distortion__
+duct tape__
+fracture__
+frayed edge__
+graffiti__
+gouge__
+hole__
+impact crater__
+indentation__
+ink stain__
+laceration__
+leak__
+mar__
+mildew__
+mold__
+nick__
+oil stain__
+puncture__
+rip__
+rupture__
+rust spot__
+scab__
+scald mark__
+scorch mark__
+scuff__
+seam split__
+shatter__
+shattered glass__
+smudge__
+snap__
+soiling__
+splash of oil__
+splinter__
+split__
+spot__
+stain__
+stress mark__
+tarnish__
+tear__
+water damage__
+watermark__
+wear__
+wound__
+ash residue__
+bent corner__
+blood smear__
+boil mark__
+bullet hole__
+burn hole__
+chafing__
+charring__
+chemical burn__
+chip mark__
+claw mark__
+compression mark__
+corrosion__
+crackle__
+crumple__
+curdling__
+curd mark__
+cut mark__
+deformation__
+degradation__
+depression__
+dilapidation__
+disfiguration__
+disintegration__
+drape tear__
+dried blood__
+drip mark__
+dust layer__
+efflorescence__
+erosion__
+etching__
+exposed wire__
+fade__
+fissure__
+fragment__
+fray__
+frostbite mark__
+gash__
+graze__
+grind mark__
+grime__
+hairline crack__
+heat mark__
+hinge crack__
+impact dent__
+ink blot__
+lacquer chip__
+liquid spill__
+mark__
+mildew spot__
+nibble mark__
+nodule__
+notch__
+oil smear__
+paint chip__
+paint crack__
+patch__
+perforation__
+pit__
+plaster crack__
+pockmark__
+powder residue__
+pressure mark__
+pucker__
+pull__
+puncture mark__
+scald__
+score__
+scratch__
+scrunch__
+scrape__
+scrim__
+seam gap__
+shard__
+shear mark__
+singe mark__
+slit__
+smolder mark__
+soil__
+speck__
+speckle__
+splatter__
+spray mark__
+streak__
+stretch mark__
+stress crack__
+strike mark__
+taint__
+tatter__
+tarnish spot__
+tatter__
+tear mark__
+tinge__
+tooth mark__
+twist__
+warp__
+weathering__
+web crack__
+wear mark__
+whack mark__
+wrench mark__
+acid burn__
+air bubble__
+algae growth__
+bent edge__
+blotch__
+buckle__
+bulge__
+burst__
+canker__
+cavity__
+chafe__
+chasm__
+chip off__
+clump__
+cold crack__
+compaction mark__
+compression fracture__
+crinkle__
+crumple mark__
+crust__
+damage mark__
+defect__
+deflation__
+dimple__
+disfigurement__
+douse mark__
+dust coating__
+dust mark__
+efflorescent bloom__
+encroachment__
+fading__
+flake__
+flaw__
+flaw mark__
+flimsy spot__
+fluctuation mark__
+fracture line__
+fragmentation__
+frost crack__
+fuzz__
+gnarled mark__
+gouge mark__
+graze mark__
+grind__
+hairline fracture__
+heat crack__
+hinge tear__
+hole puncture__
+ink mark__
+irregularity__
+jagged edge__
+lint__
+mar mark__
+mash__
+microcrack__
+mold stain__
+mottle__
+muck__
+mud splash__
+murk__
+nick mark__
+oil leak__
+oil mark__
+overlap tear__
+oxidation mark__
+patch mark__
+peel__
+peeling paint__
+pinch mark__
+pit mark__
+plaster flake__
+pocket__
+powder mark__
+pressure dent__
+prick__
+pull mark__
+pulp__
+punch__
+puncture hole__
+ragged edge__
+rasp mark__
+resin stain__
+ripple__
+rip mark__
+rust patch__
+sand mark__
+saw mark__
+scratch mark__
+scrub mark__
+shatter mark__
+shear__
+sheer crack__
+shiver mark__
+shrink mark__
+shred__
+shred mark__
+singe__
+slit mark__
+smear__
+smudge mark__
+snap mark__
+soil mark__
+speck mark__
+splice__
+split mark__
+spray__
+squash mark__
+stain mark__
+stress line__
+stretch__
+strike__
+strip__
+stubble__
+sunder__
+sunder mark__
+surface crack__
+swell__
+tarnish mark__
+tarnish streak__
+tear streak__
+tear trace__
+temperature crack__
+thread pull__
+thump mark__
+thunder crack__
+tooth nick__
+torn edge__
+torn fiber__
+torn seam__
+torn thread__
+trace__
+tug mark__
+twist mark__
+underlay crack__
+uneven edge__
+vein__
+warp mark__
+warp streak__
+water blotch__
+water mark__
+weather crack__
+weld mark__
+whip mark__
+wire nick__
+wobble mark__
+wrinkle__
+wrinkle mark__
+claw scratches__
+bite marks__
+gnaw marks__
+trampled areas__
+scuff marks__
+scrape marks__
+charred remains__
+smoldering ruins__
+demolition rubble__
+debris fields__
+wreckage sites__
+impact zones__
+blast radii__
+shattered stonework__
+collapsed structures__
+toppled monuments__
+buckled pavement__
+sinkholes__
+subsidence cracks__
+crumbling masonry__
+eroded surfaces__
+tarnished metals__
+faded colors__
+worn treads__
+frayed ropes__
+snapped cables__
+broken chains__
+severed lines__
+ruptured pipes__
+leaking fluids__
+contamination zones__
+toxic spills__
+radioactive hotspots__
+biochemical residues__
+viral infections__
+fungal growths__
+termite damage__
+rodent gnawing__
+insect borings__
+parasite infestations__
+weed overgrowth__
+algal blooms__
+lichen growth__
+moss spread__
+barnacle encrustations__
+oxidation pitting__
+galvanic corrosion__
+crevice corrosion__
+microbial corrosion__
+fungal rot__
+mold stains__
+bacterial colonies__
+slime trails__
+spider webs__
+cocoon casings__
+guano puddles__
+feather debris__
+egg splatter__
+plant galls__
+algal blooms__
+rust fungus__
+scattered fur tufts__
+matted hair clumps__
+discarded carapaces__
+shed exoskeletons__
+small gnaw marks__
+large claw gashes__
+ragged bite wounds__
+oozing sap trails__
+withered leaves__
+dried leaf litter__
+decomposing detritus__
+rotting vegetation__
+putrid odors__
+fetid miasmas__
+viscous secretions__
+sticky residues__
+crusty encrustations__
+hardened resins__
+crystallized minerals__
+calcified deposits__
+petrified remains__
+desiccated husks__
+hollowed out rinds__
+pulpy masses__
+gelatinous blobs__
+visceral stains__
+rancid staining__
+decaying matter__
+feculent matter__
+organic wastes__
+putrescent buildups__
+noxious effluvia__
+malodorous vapors__
+septic reeks__
+rotten stenches__
+fibrous tangles__
+stringy mats__
+gossamer strands__
+spore dispersions__
+fungal blooms__
+mycelial networks__
+microbial patinas__
+bacterial films__
+algal scums__
+lichen crusts__
+bryophyte coverings__
+necromass accumulations__
+humic buildups__
+compost heaps__
+duff layers__
+loamy extrusions__
+peaty deposits__
+sargassum driftlines__
+beached wrack__
+decaying seaweed__
+washed up detritus__
+tidal debris fields__
+stranded marine life__
+desiccated carcasses__
+mummified remains__
+leathery husks__
+ossified skeletons__
+denuded bones__
+discarded molts__
+vacant shells__
+empty exuviae__
+abandoned nests__
+derelict hives__
+vacated burrows__
+dilapidated colonies__
+devastated ecosystems__
+rust patches__
+corrosion pitting__
+oxidation scales__
+flaking paint__
+chipped enamel__
+worn treads__
+frayed belts__
+warped panels__
+dented casings__
+stressed welds__
+cracked seams__
+split seals__
+punctured tanks__
+ruptured hydraulics__
+leaking lubricants__
+spilled solvents__
+chemical residues__
+radioactive contamination__
+radiation burns__
+melted components__
+scorched surfaces__
+thermal scarring__
+slagged metal__
+vitrified debris__
+impact fractures__
+sheared fasteners__
+snapped cables__
+severed piping__
+torn insulation__
+frayed wiring__
+stripped threads__
+cross-threaded fittings__
+galled cylinders__
+scored pistons__
+scuffed bearings__
+chewed gears__
+crystallized grease__
+sludge buildup__
+coagulated oils__
+sedimented tanks__
+encrusted plating__
+worn erosion__
+abrasive scoring__
+cavitation pitting__
+impingement damage__
+deformed shapes__
+buckled structures__
+crumpled frameworks__
+twisted girders__
+mangled railings__
+snapped joints__
+failed welds__
+cracked castings__
+fractured forgings__
+sheared fasteners__
+stripped threads__
+pulled rivets__
+detached panels__
+shredded insulation__
+embedded shrapnel__
+blast fragmentation__
+ballistic pitting__
+overpressure damage__
+concussive deformation__
+explosive spalling__
+shattered masonry__
+pulverized concrete__
+crushed rubble__
+demolition debris__
+toppled structures__
+collapsed buildings__
+crumbling infrastructure__
+breached containment__
+hazardous spills__
+toxic leakage__
+noxious emissions__
+radioactive plumes__
+reactor breaches__
+meltdown residues__
+electrical arcing__
+burned insulation__
+melted wiring__
+fused components__
+charred circuitry__
+plasma scoring__
+power surges__
+voltage spikes__
+short circuits__
+electrostatic discharges__
+electromagnetic pulses__
+system overloads__
+logic faults__
+program crashes__
+data corruption__
+network intrusions__
+malware infections__
+hacking damage__
+phishing exploits__
+ransomware attacks__
+industrial sabotage__
+machinery failures__
+bearing seizures__
+gear stripping__
+shaft misalignment__
+coupling failures__
+loose mountings__
+vibration damage__
+resonance fractures__
+fatigue cracking__
+stress corrosion__
+temperature excursions__
+thermal shocks__
+creep deformation__
+vacuum damage__
+outgassing residue__
+overspray accumulation__
+coating delamination__
+galvanic corrosion__
+crevice corrosion__
+intergranular attacks__
+microbiologically induced corrosion__
+erosion-corrosion damage__
+flow-assisted corrosion__
+impingement attack__
+cavitation erosion__
+liquid droplet impingement__
+solid particle erosion__
+fretting damage__
+galling deterioration__
+adhesive wear__
+abrasive wear__
+gouging scratches__
+machining grooves__
+grinding marks__
+cutting scores__
+stamping defects__
+forming cracks__
+blanking shears__
+punching burrs__
+blanking slivers__
+scribing scratches__
+engraving marks__
+etching patterns__
+laser ablation__
+plasma cutting__
+water jet cutting__
+electric discharge machining__
+flame cutting__
+thermal lancing__
+plasma cut gashes__
+laser ablation pits__
+water jet erosion__
+oxy-fuel gouges__
+thermite slag__
+explosive shears__
+ballistic perforations__
+shrapnel pockmarks__
+overpressure deformations__
+impact craters__
+collision fractures__
+dropped object dents__
+falling debris damage__
+crane crush zones__
+forklift impact sites__
+loading accidents__
+transit damage__
+rough handling marks__
+improper storage effects__
+long-term weathering__
+uv degradation__
+thermal cycling fatigue__
+freeze-thaw damage__
+wet-dry cycling__
+atmospheric corrosion__
+chemical attack__
+acid erosion__
+caustic exposures__
+alkaline damage__
+solvent interactions__
+paint strippers__
+degreaser residues__
+weld spatter__
+arc strikes__
+slag inclusions__
+undercutting__
+lack of fusion__
+porosity defects__
+weld cracking__
+heat affected zones__
+grinding burns__
+polishing grooves__
+buffing haze__
+sandblasting pitting__
+shot peening dimples__
+bead blasting roughness__
+grit blasting profiles__
+waterjet cutting trails__
+hydrodemolition scars__
+thermic lance gouges__
+stray current corrosion__
+dissimilar metal corrosion__
+dealloying corrosion__
+dezincification damage__
+knife-line attack__
+filiform corrosion__
+exfoliation corrosion__
+stress-assisted corrosion__
+hydrogen embrittlement__
+mercury embrittlement__
+liquid metal embrittlement__
+molten salt corrosion__
+hot corrosion attack__
+sulfidation corrosion__
+skid marks__
+tire tracks__
+burned rubber__
+collision impacts__
+crumpled bodies__
+shattered glass__
+broken headlights__
+deployed airbags__
+bent frames__
+wrinkled panels__
+caved-in roofs__
+accordioned sections__
+t-bone dents__
+sideswipe scrapes__
+rear-end crumpling__
+underride damage__
+rollover casualties__
+pothole fractures__
+curb scrapes__
+parking dings__
+door dents__
+hatchback dents__
+quarter panel creases__
+bumper scuffs__
+grille cracks__
+windshield chips__
+wiper scratches__
+paint scratches__
+clear coat peeling__
+road rash__
+truck dock scratches__
+loading scratches__
+tow hitch gouges__
+trailer hitch scuffs__
+pinstripe scratches__
+flipped vehicles__
+crushed chassis__
+tangled wreckage__
+scattered debris fields__
+embedded shrapnel__
+blast craters__
+sheared lampposts__
+toppled traffic signals__
+buckled guardrails__
+ripped road barriers__
+caved-in overpasses__
+collapsed bridges__
+derailed train cars__
+twisted railway tracks__
+jackknifed semi-trucks__
+overturned tractor-trailers__
+ruptured fuel tanks__
+burnt-out vehicle husks__
+charred interiors__
+melted dashboards__
+warped framework__
+tornado-tossed vehicles__
+hurricane debris__
+storm surge wreckage__
+flood-submerged cars__
+water damage stains__
+muddy sediment layers__
+sinkhole craters__
+earthquake cracks__
+shaken loose parts__
+structural twisting__
+military vehicle impacts__
+armor-piercing damage__
+ballistic penetrations__
+explosive residues__
+crater ejecta patterns__
+overpressure deformations__
+shrapnel pockmarks__
+fragmentation scars__
+incendiary scorching__
+chemical agent residues__
+riot debris__
+looting aftermath__
+vandalism damage__
+sledgehammer impacts__
+crowbar pry marks__
+angle grinder gouges__
+catalytic converter thefts__
+battery terminal corrosion__
+abandoned vehicles__
+derelict transit__
+environmental overgrowth__
+nature reclamation__
+insect infestations__
+rodent nests__
+bird guano accumulation__
+fungal rot takeover__
+salvage yard stacking__
+wrecking yard impacts__
+demolition derby remains__
+chop shop evidence__
+scorch marks__
+char patterns__
+ash deposits__
+smoke stains__
+melted surfaces__
+warped metal__
+cracked glass__
+burned debris__
+arc scoring__
+arcing pits__
+electrical burns__
+insulation charring__
+fused components__
+power surge damage__
+esp burns__
+freeze fractures__
+ice buildup__
+frost heaving__
+cryogenic embrittlement__
+condensation corrosion__
+heat discoloration__
+oxidation scaling__
+thermal deformation__
+stress cracks__
+temper embrittlement__
+soil/mud staining__
+mineral deposits__
+crystallization damage__
+concrete spalling__
+masonry crumbling__
+erosion scoring__
+airborne particulate__
+aeolian deposits__
+wind abrasion patterns__
+leading edge pitting__
+rust pitting__
+galvanic corrosion__
+dissimilar metal corrosion__
+fretting damage__
+galling deterioration__
+blistered paint__
+carbonized surfaces__
+flame licking patterns__
+scorched insulation__
+burnt electrical wiring__
+fiberglass melting__
+plastic distortion__
+fuel residues__
+plasma etching__
+discharge tracks__
+lightning attachments__
+dielectric breakdowns__
+electromagnet scoring__
+magnetic field fringing__
+frost wedging__
+ice lens formation__
+regelation restrictions__
+cryopumping effects__
+rime ice accretion__
+ablation plumes__
+case hardening__
+spheroidization__
+grain growth patterns__
+intermetallic spalling__
+molten drip patterns__
+slag accumulations__
+sedimentary deposits__
+avalanche erosion__
+landslide destruction__
+sinkhole subsidence__
+mudslide overburden__
+fault ruptures__
+sandblast scoring__
+leading edge erosion__
+surface pitting__
+deflected streaking__
+downdraft scour marks__
+snow drifting patterns__
+dezincification attack__
+dealloying corrosion__
+liquid metal embrittlement__
+mercury contamination__
+knife-line corrosion__
+exfoliation corrosion__
+mental scorching__
+psionic burns__
+thought erosion__
+mindfire scars__
+telekinetic impacts__
+biomorphic distortions__
+hypnotic fracturing__
+domination fissures__
+id ruptures__
+ego fragmentation__
+psyche shards__
+astral lacerations__
+ectoplasmic residues__
+phantasmal etchings__
+spectral corrosion__
+psychotronic pitting__
+noetic ablations__
+entropic decay__
+metaphysical disintegration__
+reality destabilization__
+dimensional bleeding__
+planar breaches__
+cosmic interference__
+quantum destabilization__
+probability erosion__
+potential scouring__
+chronal disruption__
+temporal distortions__
+retrocausal scarring__
+paradox fissures__
+existential rifts__
+bullet strikes__
+gunshot residues__
+shrapnel pockmarks__
+fragmentation scars__
+blast craters__
+overpressure ripples__
+shaped charge jets__
+kinetic penetrators__
+depleted uranium impacts__
+heat warhead residues__
+thermobaric scorching__
+fuel-air explosive damage__
+cluster munitions footprints__
+landmine aftermaths__
+ied remnants__
+booby trap marks__
+tripwire scoring__
+grenade shrapnel__
+rocket backblast__
+missile fragmentation__
+cannon shot pitting__
+autocannon impacts__
+tracer burn patterns__
+illumination flare residue__
+smoke grenade staining__
+chaff cloud scoring__
+radar burn streaks__
+laser pitting__
+directed energy scarring__
+microwave damage__
+emp disruption__
+cyber attack artifacts__
+network infiltration__
+data corruption__
+drone munitions strikes__
+plasma rifle burns__
+particle beam lacerations__
+railgun perforations__
+coilgun craters__
+gauss rifle impacts__
+emp pulse arcing__
+ion weapon pitting__
+disruption field distortions__
+sonic weapon shockwaves__
+infrasonic tremor damage__
+nanodisruptor corrosion__
+nanite deconstructed areas__
+replicator overgrowth__
+bioweapon festering__
+mutagenic contamination__
+radioactive hotspots__
+neutron particle strikes__
+antimatter annihilation craters__
+zero-point energy disruption__
+tachyon weapon rifts__
+chroniton destabilization__
+entropic decay zones__
+reality anchoring failures__
+akashic pattern corruption__
+wetware infection lesions__
+viral intrusion damage__
+malware data scrambling__
+cryptographic data rot__
+cyberbrain hacking trauma__
+neural disruption echoes__
+drip patterns__
+overspray buildup__
+paint stripper shadows__
+roller textures__
+brush strokes__
+airbrush misting__
+stencil bleeding__
+splatter patterns__
+coagulated pools__
+dried smears__
+handprints__
+arterial spray__
+serum stains__
+hemoglobin crusts__
+slick sheens__
+hydrocarbon rainbows__
+emulsion slicks__
+sludge buildups__
+grease streaks__
+fuel stains__
+sticky residues__
+dried pulp bits__
+fermentation odors__
+mold blooms__
+sugar crystallization__
+acid etching__
+caustic burns__
+solvent damage__
+dye staining__
+ink blotting__
+resin pooling__
+adhesive drippings__
+sap bleeding__
+sealant oozing__
+molten spills__
+slag splatters__
+mercury beading__
+radiological seepages__
+toxic leachates__
+atomic blast craters__
+radiation scorching__
+thermal pulse searing__
+electromagnetic pulse__
+fallout dusting__
+trinitite glassification__
+nuclear shadowing__
+atomized debris__
+residual radiation zones__
+mushroom cloud dispersal__
+radioactive contamination__
+fission product residues__
+spent fuel accumulations__
+criticality excursions__
+coolant leak staining__
+control rod degradation__
+neutron activation__
+decay product buildup__
+radon gas exposure__
+uranium hexafluoride leaks__
+blister agent burns__
+mustard gas lesions__
+chlorine gas irritation__
+phosgene lung damage__
+sarin nerve poisoning__
+vx residual sweating__
+hydrogen cyanide asphyxiation__
+phosgene oxime corrosion__
+lewisite burn scarring__
+sulfur mustard blistering__
+fire-related damages__
+ash residue__
+burn mark__
+char mark__
+fire scorch__
+flame blister__
+heat crack__
+heat damage__
+scald mark__
+singe mark__
+soot mark__
+electricity-related damages__
+arc burn__
+electrical burn__
+electrical scorch__
+electric shock mark__
+electrocution mark__
+lightning burn__
+power surge mark__
+short circuit scorch__
+spark burn__
+static discharge mark__
+ice-related damages__
+frost crack__
+frostbite mark__
+freeze fracture__
+ice crystal mark__
+ice damage__
+icicle puncture__
+permafrost crack__
+rime mark__
+snow damage__
+thaw crack__
+heat-related damages__
+heat blister__
+heat deformation__
+heat mark__
+heat stain__
+high-temperature warp__
+melting mark__
+overheat mark__
+radiant heat mark__
+scorch mark__
+thermal crack__
+cold-related damages__
+cold crack__
+cold fracture__
+cold mark__
+frost damage__
+ice mark__
+low-temperature warp__
+polar crack__
+refrigeration burn__
+subzero crack__
+winter crack__
+earth-related damages__
+clay crack__
+dirt mark__
+earth fissure__
+erosion mark__
+ground impact__
+landslide scar__
+mud stain__
+rock chip__
+soil mark__
+stone scratch__
+wind-related damages__
+air erosion__
+breeze abrasion__
+cyclone damage__
+gale mark__
+hurricane scratch__
+sandblast mark__
+tornado damage__
+wind abrasion__
+wind burn__
+wind erosion__
+metal-related damages__
+alloy fatigue__
+corrosion mark__
+iron dent__
+metal chip__
+metal fatigue__
+metal gouge__
+oxidation spot__
+rust mark__
+steel scratch__
+tarnish streak__
+aura burn__
+brainwave disruption mark__
+cerebral hemorrhage__
+clairvoyant imprint__
+confusion residue__
+cranial fracture__
+dream scar__
+empathic imprint__
+energy drain mark__
+hallucination trace__
+illusion fragment__
+kinetic force impact__
+levitation mark__
+mental assault mark__
+mind blast scar__
+mind control residue__
+mind crush mark__
+neural burn__
+neural disruption__
+paranoia mark__
+phantasm residue__
+psionic burn__
+psionic fracture__
+psychic backlash__
+psychic burn__
+psychic disruption__
+psychic feedback mark__
+psychic fracture__
+psychic imprint__
+psychic residue__
+psychokinetic crack__
+psychokinetic mark__
+psychokinetic scar__
+psychometric imprint__
+shadow scar__
+spirit scratch__
+telekinetic bruise__
+telekinetic impact__
+telekinetic mark__
+telepathic burn__
+telepathic scar__
+thought wound__
+vision disruption mark__
+augmentation failure__
+bioelectric burn__
+biohack scar__
+black market implant scar__
+circuit scorch__
+cybernetic malfunction__
+data corruption mark__
+digital fracture__
+electric pulse burn__
+energy field scorch__
+hacking trace__
+implant rejection mark__
+laser burn__
+neural interface scar__
+optical flash burn__
+overclocking mark__
+plasma scorch__
+power surge scar__
+prosthetic malfunction__
+reprogramming mark__
+sensory overload mark__
+signal interference mark__
+subdermal implant scar__
+synthetic skin tear__
+tech breach mark__
+tech degradation__
+tech scar__
+terminal scorch__
+virus residue__
+vr immersion damage__
+heatwave__
+drought__
+famine__
+flood__
+pandemic__
+nuclear accident__
+tornado__
+hurricane__
+cyclone__
+typhoon__
+twister__
+whirlwind__
+earthquake__
+tremor__
+seismic activity__
+meteor strike__
+asteroid impact__
+comet strike__
+armageddon__
+doomsday__
+apocalypse__
+extinction event__
+mass extinction__
+cataclysm__
+firestorm__
+wildfire__
+bush fire__
+forest fire__
+conflagration__
+lightning storm__
+thunderstorm__
+hail storm__
+ice storm__
+blizzard__
+snowstorm__
+avalanche__
+landslide__
+mudslide__
+rockslide__
+sinkhole__
+tsunami__
+tidal wave__
+volcanic eruption__
+volcanic ash__
+lava flow__
+pyroclastic flow__
+lahar__
+explosion__
+blast__
+ion storm__
+superstorm__
+derecho__
+drought__
+famine__
+starvation__
+malnutrition__
+heatwave__
+heat dome__
+cold wave__
+deep freeze__
+flood__
+deluge__
+inundation__
+flash flood__
+monsoon__
+cloudburst__
+dam failure__
+levee breach__
+pandemic__
+epidemic__
+outbreak__
+biological disaster__
+nuclear accident__
+radiation leak__
+meltdown__
+oil spill__
+hazardous materials__
+industrial accident__
+structural failure__
+bridge collapse__
+building collapse__
+sinkhole__
+erosion__
+desertification__
+solar flare__
+tornado__
+earthquake__
+meteor strike__
+armageddon__
+extinction event__
+firestorm__
+volcanic eruption__
+lightning storm__
+explosion__
+blizzard__
+hurricane__
+tsunami__
+flood__
+landslide__
+avalanche__
+wildfire__
+drought__
+cyclone__
+typhoon__
+sandstorm__
+hailstorm__
+heatwave__
+ice storm__
+mudslide__
+severe thunderstorm__
+storm surge__
+nuclear disaster__
+radiation leak__
+chemical spill__
+pandemic__
+plague__
+famine__
+sinkhole__
+solar flare__
+supernova__
+gamma ray burst__
+dust storm__
+meteorological drought__
+flash flood__
+glacial burst__
+lahar__
+limnic eruption__
+maelstrom__
+megatsunami__
+paleoflood__
+rogue wave__
+seaquake__
+submarine earthquake__
+tornado outbreak__
+weather bomb__
+windstorm__
+winter storm__
+superstorm__
+derecho__
+microburst__
+downburst__
+polar vortex__
+firenado__
+fire whirl__
+geomagnetic storm__
+haboob__
+squall line__
+cloudburst__
+tropical cyclone__
+extraterrestrial impact__
+black swan event__
+cascading disaster__
+compound event__
+complex humanitarian emergency__
+crisis__
+cataclysm__
+calamity__
+disaster__
+catastrophe__
+apocalypse__
+holocaust__
+annihilation__
+ruination__
+armageddon__
+destruction__
+collapse__
+devastation__
+epidemic__
+collapse__
+conflagration__
+upheaval__
+meltdown__
+inundation__
+washout__
+breakdown__
+disintegration__
+pandemonium__
+chaos__
+unraveling__
+upheaval__
+disruption__
+turmoil__
+trauma__
+emergency__
+critical incident__
+incident__
+accident__
+setback__
+crisis__
+blow__
+scourge__
+wreck__
+havoc__
+hell__
+trouble__
+suffering__
+affliction__
+hardship__
+misfortune__
+woe__
+pain__
+distress__
+grief__
+misery__
+adversity__
+sorrow__
+hardship__
+struggle__
+ordeal__
+gamma ray burst__
+supernova__
+black hole__
+rogue planet__
+alien invasion__
+rage virus__
+nanite swarm__
+grey goo__
+technological singularity__
+robotic uprising__
+cybernetic revolt__
+computer virus__
+electromagnetic pulse emp__
+coronal mass ejection__
+magnetar__
+quasar__
+wormhole__
+dimensional rift__
+space-time anomaly__
+planetkiller__
+death star__
+doomsday machine__
+dyson sphere__
+planet cracker__
+stellar collision__
+hypernova__
+big rip__
+false vacuum decay__
+cosmic entropy__
+heat death__
+deep freeze__
+acid rain__
+toxic smog__
+radiotoxic fallout__
+methane burst__
+anoxic event__
+impact winter__
+nuclear winter__
+volcanic winter__
+magnetic pole reversal__
+biodiveristy crisis__
+ecophagy__
+marine pollutant__
+insect apocalypse__
+fungal pandemic__
+botanical scourge__
+alien spores__
+microbial evolution__
+prion plague__
+parasitic infestation__
+cryptid scourge__
+celestial fire__
+purgatorial flames__
+colour out of space__
+antimatter explosion__
+strange matter__
+degenerate matter__
+naked singularity__
+quantum singularity__
+chronosynclastic infundibulum__
+reality failure__
+existential crisis__
+eschatonic singularity__
+omnicidal maniac__
+entropic cascade__
+chaos wave__
+forbidden knowledge__
+eldritch abomination__
+gibbering mouther__
+lich__
+mind flayer__
+beholder__
+aboleth__
+demogorgon__
+tarrasque__
+umbral blot__
+unliving__
+phyrexian plague__
+slivers__
+nephalim__
+planeswalker__
+scion__
+maelstrom__
+ravnica__
+fallen empires__
+time spiral__
+dark contingency__
+null moon__
+null spore__
+shadowmoor__
+perpetual night__
+worldwake__
+new phyrexia__
+xenosphere__
+phyrexian spread__
+stellar umbra__
+cosmic blaze__
+cosmic fissure__
+celestial convergence__
+land battle__
+infantry battle__
+tank battle__
+siege__
+trench warfare__
+guerrilla warfare__
+ambush__
+field battle__
+artillery duel__
+cavalry charge__
+urban warfare__
+mountain warfare__
+desert warfare__
+jungle warfare__
+border skirmish__
+mechanized warfare__
+asymmetric warfare__
+battalion engagement__
+bunker assault__
+river crossing battle__
+infiltration operation__
+forest warfare__
+arctic conflict__
+desert raid__
+jungle ambush__
+covert infiltration__
+counterinsurgency operation__
+scorched earth battle__
+urban insurgency__
+siege breaking operation__
+border skirmish__
+mountain pass defense__
+minefield assault__
+urban blockade__
+sniper duel__
+highway ambush__
+village defense__
+underground warfare__
+amphibious landing operation__
+night assault__
+coup d'état__
+sea battle__
+naval battle__
+ship duel__
+submarine warfare__
+amphibious assault__
+blockade__
+convoy battle__
+naval skirmish__
+sea raid__
+fleet engagement__
+maritime blockade__
+carrier strike__
+naval bombardment__
+coastal defense battle__
+submarine patrol__
+mine warfare__
+anti-piracy operation__
+sea escort operation__
+naval exercise__
+riverine warfare__
+port raid__
+naval bombing run__
+coastal patrol__
+littoral combat__
+oceanic maneuvers__
+iceberg warfare__
+submarine hunt__
+anti-submarine warfare__
+torpedo run__
+naval minefield clearing__
+surprise attack__
+port blockade__
+fishing boat skirmish__
+covert underwater operation__
+naval evacuation__
+island hopping__
+sea mine deployment__
+naval decoy operation__
+sonar ambush__
+landing craft assault__
+naval wargaming exercise__
+air battle__
+aerial battle__
+dogfight__
+bombing raid__
+air strike__
+aerial interception__
+air patrol engagement__
+air supremacy fight__
+strategic bombing__
+air-to-ground attack__
+helicopter assault__
+drone strike__
+airborne operation__
+fighter sweep__
+air defense battle__
+close air support__
+reconnaissance mission__
+combat air patrol__
+aerial reconnaissance__
+air mobility operation__
+search and rescue operation__
+electronic warfare__
+stealth operation__
+vertical takeoff assault__
+high altitude engagement__
+low-level bombing run__
+formation flying__
+drone swarm attack__
+mid-air refueling operation__
+close air support escort__
+scramble operation__
+night vision operation__
+airborne assault landing__
+meteorological warfare__
+anti-radar mission__
+high-speed interception__
+paratrooper drop__
+high-g maneuvers__
+stratospheric combat__
+airborne reconnaissance__
+supersonic dogfight__
+cyber battle__
+cyber warfare__
+hacking attack__
+denial-of-service attack__
+cyber espionage__
+phishing attack__
+malware infiltration__
+data breach__
+cyber skirmish__
+information warfare__
+cyber defense operation__
+ransomware attack__
+botnet assault__
+credential stuffing__
+spyware deployment__
+cyber sabotage__
+social engineering attack__
+digital espionage__
+network penetration__
+security breach__
+cyber surveillance__
+phantom network operation__
+ai warfare__
+quantum encryption battle__
+deep web confrontation__
+darknet infiltration__
+blockchain warfare__
+cryptocurrency manipulation__
+cybernetic sabotage__
+social media manipulation__
+algorithmic warfare__
+digital currency heist__
+virtual reality assault__
+cybernetic espionage__
+biohacking conflict__
+augmented reality skirmish__
+internet of things breach__
+cloud computing clash__
+cybernetic defense grid__
+neural network battle__
+cybernetic black market war__
+space battle__
+orbital combat__
+space skirmish__
+satellite interception__
+asteroid engagement__
+space fleet battle__
+orbital bombardment__
+space patrol engagement__
+extraterrestrial encounter__
+interplanetary battle__
+zero-g combat__
+space station assault__
+cosmic conflict__
+deep space encounter__
+planetary defense__
+lunar skirmish__
+asteroid mining conflict__
+space colony uprising__
+martian battle__
+galactic warfare__
+stellar engagement__
+gas giant skirmish__
+neutron star encounter__
+black hole engagement__
+pulsar standoff__
+nebula conflict zone__
+orbital fleet battle__
+exoplanetary assault__
+deep space ambush__
+gravity well skirmish__
+asteroid belt battle__
+solar flare encounter__
+interstellar dust cloud conflict__
+planetary rings skirmish__
+hyperspace interdiction__
+wormhole ambush__
+quasar standoff__
+gamma ray burst encounter__
+cosmic radiation battle__
+alien spacecraft encounter__
+space-time anomaly confrontation__
+close-quarter battle__
+street fight__
+bar brawl__
+gang war__
+riot__
+close-quarter combat__
+urban skirmish__
+hand-to-hand combat__
+martial arts duel__
+back alley fight__
+fistfight__
+knife fight__
+mob violence__
+street riot__
+clash of protesters__
+prison riot__
+public disturbance__
+melee combat__
+neighborhood feud__
+civil unrest__
+street brawl__
+minor damage__
+scratch__
+dent__
+nick__
+chip__
+crack__
+scrape__
+abrasion__
+scuff__
+tear__
+snag__
+discoloration__
+staining__
+blemish__
+marring__
+marking__
+spotting__
+corrosion__
+oxidation__
+weathering__
+aging__
+fading__
+wearing__
+wearing away__
+worn out__
+moderate damage__
+break__
+fracture__
+rupture__
+tear__
+rip__
+puncture__
+perforation__
+split__
+crater__
+crease__
+bend__
+warp__
+distortion__
+disfigurement__
+mangling__
+deformation__
+misshapen__
+crooked__
+lopsided__
+asymmetrical__
+impairment__
+malfunction__
+glitch__
+error__
+defect__
+irregularity__
+severe damage__
+shatter__
+smash__
+crush__
+demolish__
+pulverize__
+fragment__
+splinter__
+disintegrate__
+dismantle__
+annihilate__
+obliterate__
+devastate__
+destroy__
+ruination__
+wreckage__
+rubble__
+debris__
+collapse__
+catastrophic failure__
+complete destruction__
+irreparable damage__
+energy blast__
+laser beam__
+explosion__
+muzzle flash__
+particle trail__
+tracer streak__
+thermal glow__
+energy blast__
+laser beam__
+explosion__
+muzzle flash__
+particle trail__
+tracer streak__
+thermal glow__
+plasma burst__
+fireball__
+shockwave__
+electromagnetic pulse__
+spark shower__
+smoke cloud__
+incendiary burst__
+flashbang__
+radiant flare__
+ember drift__
+lightning strike__
+ion beam__
+arc flash__
+napalm wave__
+photon blast__
+pyroclastic surge__
+chromatic flash__
+kinetic pulse__
+radiant pulse__
+luminescent trail__
+radiant surge__
+blinding ray__
+volcanic eruption__
+comet tail__
+vapor trail__
+streaking comet__
+heat wave__
+fiery arc__
+radiant cascade__
+light burst__
+spark flare__
+radiant eruption__
+luminous burst__
+thermal pulse__
+photon surge__
+radiant trail__
+glimmer ray__
+blazing beam__
+dazzle burst__
+energy stream__
+light cascade__
+glowing arc__
+scintillant streak__
+coruscating beam__
+bright pulse__
+nova burst__
+luminous wave__
+flare trail__
+spark streak__
+thermal flash__
+glistening pulse__
+shimmering trail__
+blazing streak__
+luminous ray__
+illuminating pulse__
+radiant spark__
+incandescent burst__
+energy ripple__
+spark trail__
+radiant stream__
+smoke plume__
+dust cloud__
+dirt spray__
+mud splash__
+water splash__
+bullet impact__
+ricochet spark__
+shrapnel burst__
+debris cloud__
+shock dust__
+flame burst__
+gunpowder flash__
+ember spark__
+impact puff__
+heat haze__
+steam jet__
+shell casing ejection__
+sand scatter__
+gravel spray__
+blast wave__
+cartridge ejection__
+ricochet trail__
+spark scatter__
+blast flare__
+grit blast__
+water mist__
+smoke wisp__
+explosion debris__
+concussion wave__
+impact scatter__
+impact crater__
+flame jet__
+ash cloud__
+shock spark__
+scorch mark__
+heat ripple__
+rubble scatter__
+blazing ember__
+soot plume__
+gunfire spark__
+barrel smoke__
+explosion flash__
+propellant trail__
+impact dust__
+bullet whiz__
+fragmentation burst__
+ricochet flash__
+blast debris__
+ignition flare__
+flame tongue__
+firestorm glow__
+impact shimmer__
+fragment spark__
+kinetic scatter__
+flame surge__
+blistering flash__
+thermal flicker__
+fire streak__
+radiant ember__
+detonation glow__
+muzzle smoke__
+fireball flash__
+hot debris__
+incendiary flash__
+burning trail__
+impact spray__
+radiant flicker__
+blast flicker__
+pyro burst__
+shattered shrapnel__
+ember cloud__
+glowing shards__
+smoke tendrils__
+dust swirl__
+bullet burst__
+incendiary spark__
+rapid flash__
+ballistic trace__
+detonation spark__
+ember drift__
+pulverized dust__
+radiant blaze__
+spark burst__
+vapor flash__
+fiery streak__
+fragment flash__
+gunfire blaze__
+ignition spark__
+flaring ember__
+flame flash__
+tire smoke__
+mud splat__
+gravel kickup__
+skid mark__
+engine backfire__
+exhaust plume__
+tire burnout__
+road dust__
+mud trail__
+wheel spray__
+ground shockwave__
+dirt cloud__
+oil slick__
+radiator steam__
+brake light glare__
+vehicle flare__
+suspension bounce__
+track marks__
+road debris__
+tail light glow__
+chassis spark__
+overheat smoke__
+impact dent__
+underbody flash__
+radiator hiss__
+exhaust flame__
+headlight beam__
+wheel skid__
+fuel spill__
+gravel spray__
+engine glow__
+axle spark__
+brake dust__
+tire shred__
+mud flare__
+rim flash__
+hubcap glint__
+fender spark__
+overturn dust__
+shock absorption__
+gravel scatter__
+headlight glint__
+radiator drip__
+suspension creak__
+mud splash__
+skid smoke__
+chassis dust__
+axle drip__
+road ripple__
+engine pulse__
+exhaust pop__
+wheel sizzle__
+tailpipe spark__
+windshield glare__
+mud spray__
+headlamp flicker__
+bumper dent__
+tire squirm__
+radiator burst__
+ground ripple__
+jet stream__
+wingtip vortices__
+afterburner glow__
+vapor cone__
+contrail__
+aerial burst__
+propeller wash__
+flare burst__
+exhaust plume__
+wing glint__
+engine smoke__
+aileron flutter__
+rocket trail__
+rotor wash__
+cloud penetration__
+turbulence wake__
+heat haze__
+canopy reflection__
+fuselage glint__
+missile trail__
+bomb burst__
+chaff dispersion__
+jet wash__
+airburst flash__
+altitude dust__
+airfoil flash__
+exhaust flame__
+shock collar__
+sky bloom__
+rotor spark__
+airframe shimmer__
+vertical burst__
+sonic boom__
+parachute deployment__
+heat distortion__
+air ripple__
+wing flash__
+propeller glint__
+rudder spark__
+missile exhaust__
+airburst flare__
+jet exhaust__
+contrail burst__
+aerial spark__
+navigation light glow__
+wing streak__
+radar echo__
+turbulence spark__
+heat signature__
+aerial ripple__
+propeller spark__
+wingtip glare__
+engine flare__
+helicopter downdraft__
+fuselage flash__
+canopy glare__
+supersonic shockwave__
+high-altitude trail__
+air-to-air flare__
+cockpit reflection__
+flight path ripple__
+thrust glare__
+missile flash__
+ejection smoke__
+engine vapor__
+tail fin spark__
+midair burst__
+aerodynamic flicker__
+horizon glare__
+flight trail__
+wake trail__
+bow wave__
+propeller wash__
+spray plume__
+water displacement__
+wake ripple__
+foam crest__
+hull splash__
+sea spray__
+submarine periscope ripple__
+torpedo trail__
+surface foam__
+rudder wake__
+depth charge burst__
+water plume__
+wave crest__
+anchor splash__
+stern wave__
+hull wake__
+buoyancy ripple__
+hydroplane spray__
+surf break__
+keel line__
+bilge discharge__
+oil slick glare__
+ship roll wake__
+underwater bubble trail__
+bow spray__
+wave surge__
+rudder flutter__
+torpedo wake__
+subsurface ripple__
+bow splash__
+stern spray__
+hull reflection__
+eddying current__
+water jet__
+turbulent wake__
+sonar ping glare__
+foam streak__
+rocket plume__
+booster separation__
+thruster glow__
+solar panel glint__
+orbital debris__
+reentry trail__
+spacecraft reorientation__
+docking maneuver__
+satellite flare__
+earthshine__
+solar array deployment__
+micrometeoroid impact__
+ion engine glare__
+solar reflection__
+orbital maneuver__
+antenna deployment__
+space debris cloud__
+rocket stage separation__
+satellite drift__
+reaction wheel spin__
+solar sail deployment__
+thruster burn__
+orbital insertion__
+sun glint__
+stellar occultation__
+plasma trail__
+docking flash__
+stellar flare__
+orbital adjustment__
+radar cross section__
+atmospheric entry glow__
+umbilical release__
+satellite flare__
+translational thrust__
+orbital decay__
+spacecraft rotation__
+solar array rotation__
+gravitational lensing__
+ion thrust glare__
+spacecraft roll__
+reaction blast plume__
+starlight reflection__
+celestial occultation__
+space station glint__
+orbital sunset__
+orbital sunrise__
+spacecraft spin__
+lunar transit__
+spacecraft tumble__
+solar panel rotation__
+asteroid impact flash__
+satellite drift__
+earthshine glare__
+satellite deployment__
+star tracker flash__
+lunar eclipse__
+solar eclipse__
+spacecraft roll__
+spacecraft yaw__
+spacecraft pitch__
+lunar reflection__
+solar flare reflection__
+orbital plane change__
+spacecraft translation__
+lunar surface glint__
+spacecraft dither__
+spacecraft thrust vectoring__
+lunar regolith scatter__
+solar probe maneuver__
+solar wind interaction__
+lunar dust plume__
+gunshot wound__
+bullet hole__
+bullet holes__
+burn marks__
+blast craters__
+metal debris__
+ash piles__
+skid marks__
+shrapnel scars__
+oil stains__
+rust patches__
+dents__
+scratches__
+cracks__
+fractures__
+splinters__
+chips__
+scorch marks__
+soot deposits__
+melted spots__
+warped metal__
+shattered glass__
+punctures__
+tears__
+rips__
+gouges__
+abrasions__
+water damage__
+mold spots__
+rot patches__
+corrosion__
+erosion marks__
+potholes__
+frost damage__
+hail dents__
+lightning scars__
+wind-blown debris__
+flood lines__
+mud splatters__
+graffiti__
+paint chips__
+stains__
+discoloration__
+fading__
+peeling paint__
+grease marks__
+tire tracks__
+impact craters__
+collision dents__
+bent frames__
+broken hinges__
+smashed headlights__
+crumpled fenders__
+acid burns__
+chemical spills__
+radiation marks__
+biohazard residue__
+blood stains__
+slash marks__
+bullet ricochets__
+shockwave ripples__
+grenade fragments__
+missile impact sites__
+bomb scorches__
+arson blackening__
+earthquake cracks__
+landslide scars__
+tornado debris trails__
+hurricane wreckage__
+tsunami remnants__
+vandalism cuts__
+drill holes__
+saw marks__
+hammer dents__
+axe gashes__
+crowbar pries__
+blowtorch marks__
+abrasion__
+blemish__
+blister__
+bloodstain__
+burn mark__
+char mark__
+chip__
+crack__
+crater__
+crease__
+cut__
+dent__
+ding__
+discoloration__
+distortion__
+duct tape__
+fracture__
+frayed edge__
+graffiti__
+gouge__
+hole__
+impact crater__
+indentation__
+ink stain__
+laceration__
+leak__
+mar__
+mildew__
+mold__
+nick__
+oil stain__
+puncture__
+rip__
+rupture__
+rust spot__
+scab__
+scald mark__
+scorch mark__
+scuff__
+seam split__
+shatter__
+shattered glass__
+smudge__
+snap__
+soiling__
+splash of oil__
+splinter__
+split__
+spot__
+stain__
+stress mark__
+tarnish__
+tear__
+water damage__
+watermark__
+wear__
+wound__
+ash residue__
+bent corner__
+blood smear__
+boil mark__
+bullet hole__
+burn hole__
+chafing__
+charring__
+chemical burn__
+chip mark__
+claw mark__
+compression mark__
+corrosion__
+crackle__
+crumple__
+curdling__
+curd mark__
+cut mark__
+deformation__
+degradation__
+depression__
+dilapidation__
+disfiguration__
+disintegration__
+drape tear__
+dried blood__
+drip mark__
+dust layer__
+efflorescence__
+erosion__
+etching__
+exposed wire__
+fade__
+fissure__
+fragment__
+fray__
+frostbite mark__
+gash__
+graze__
+grind mark__
+grime__
+hairline crack__
+heat mark__
+hinge crack__
+impact dent__
+ink blot__
+lacquer chip__
+liquid spill__
+mark__
+mildew spot__
+nibble mark__
+nodule__
+notch__
+oil smear__
+paint chip__
+paint crack__
+patch__
+perforation__
+pit__
+plaster crack__
+pockmark__
+powder residue__
+pressure mark__
+pucker__
+pull__
+puncture mark__
+scald__
+score__
+scratch__
+scrunch__
+scrape__
+scrim__
+seam gap__
+shard__
+shear mark__
+singe mark__
+slit__
+smolder mark__
+soil__
+speck__
+speckle__
+splatter__
+spray mark__
+streak__
+stretch mark__
+stress crack__
+strike mark__
+taint__
+tatter__
+tarnish spot__
+tatter__
+tear mark__
+tinge__
+tooth mark__
+twist__
+warp__
+weathering__
+web crack__
+wear mark__
+whack mark__
+wrench mark__
+acid burn__
+air bubble__
+algae growth__
+bent edge__
+blotch__
+buckle__
+bulge__
+burst__
+canker__
+cavity__
+chafe__
+chasm__
+chip off__
+clump__
+cold crack__
+compaction mark__
+compression fracture__
+crinkle__
+crumple mark__
+crust__
+damage mark__
+defect__
+deflation__
+dimple__
+disfigurement__
+douse mark__
+dust coating__
+dust mark__
+efflorescent bloom__
+encroachment__
+fading__
+flake__
+flaw__
+flaw mark__
+flimsy spot__
+fluctuation mark__
+fracture line__
+fragmentation__
+frost crack__
+fuzz__
+gnarled mark__
+gouge mark__
+graze mark__
+grind__
+hairline fracture__
+heat crack__
+hinge tear__
+hole puncture__
+ink mark__
+irregularity__
+jagged edge__
+lint__
+mar mark__
+mash__
+microcrack__
+mold stain__
+mottle__
+muck__
+mud splash__
+murk__
+nick mark__
+oil leak__
+oil mark__
+overlap tear__
+oxidation mark__
+patch mark__
+peel__
+peeling paint__
+pinch mark__
+pit mark__
+plaster flake__
+pocket__
+powder mark__
+pressure dent__
+prick__
+pull mark__
+pulp__
+punch__
+puncture hole__
+ragged edge__
+rasp mark__
+resin stain__
+ripple__
+rip mark__
+rust patch__
+sand mark__
+saw mark__
+scratch mark__
+scrub mark__
+shatter mark__
+shear__
+sheer crack__
+shiver mark__
+shrink mark__
+shred__
+shred mark__
+singe__
+slit mark__
+smear__
+smudge mark__
+snap mark__
+soil mark__
+speck mark__
+splice__
+split mark__
+spray__
+squash mark__
+stain mark__
+stress line__
+stretch__
+strike__
+strip__
+stubble__
+sunder__
+sunder mark__
+surface crack__
+swell__
+tarnish mark__
+tarnish streak__
+tear streak__
+tear trace__
+temperature crack__
+thread pull__
+thump mark__
+thunder crack__
+tooth nick__
+torn edge__
+torn fiber__
+torn seam__
+torn thread__
+trace__
+tug mark__
+twist mark__
+underlay crack__
+uneven edge__
+vein__
+warp mark__
+warp streak__
+water blotch__
+water mark__
+weather crack__
+weld mark__
+whip mark__
+wire nick__
+wobble mark__
+wrinkle__
+wrinkle mark__
+claw scratches__
+bite marks__
+gnaw marks__
+trampled areas__
+scuff marks__
+scrape marks__
+charred remains__
+smoldering ruins__
+demolition rubble__
+debris fields__
+wreckage sites__
+impact zones__
+blast radii__
+shattered stonework__
+collapsed structures__
+toppled monuments__
+buckled pavement__
+sinkholes__
+subsidence cracks__
+crumbling masonry__
+eroded surfaces__
+tarnished metals__
+faded colors__
+worn treads__
+frayed ropes__
+snapped cables__
+broken chains__
+severed lines__
+ruptured pipes__
+leaking fluids__
+contamination zones__
+toxic spills__
+radioactive hotspots__
+biochemical residues__
+viral infections__
+fungal growths__
+termite damage__
+rodent gnawing__
+insect borings__
+parasite infestations__
+weed overgrowth__
+algal blooms__
+lichen growth__
+moss spread__
+barnacle encrustations__
+oxidation pitting__
+galvanic corrosion__
+crevice corrosion__
+microbial corrosion__
+fungal rot__
+mold stains__
+bacterial colonies__
+slime trails__
+spider webs__
+cocoon casings__
+guano puddles__
+feather debris__
+egg splatter__
+plant galls__
+algal blooms__
+rust fungus__
+scattered fur tufts__
+matted hair clumps__
+discarded carapaces__
+shed exoskeletons__
+small gnaw marks__
+large claw gashes__
+ragged bite wounds__
+oozing sap trails__
+withered leaves__
+dried leaf litter__
+decomposing detritus__
+rotting vegetation__
+putrid odors__
+fetid miasmas__
+viscous secretions__
+sticky residues__
+crusty encrustations__
+hardened resins__
+crystallized minerals__
+calcified deposits__
+petrified remains__
+desiccated husks__
+hollowed out rinds__
+pulpy masses__
+gelatinous blobs__
+visceral stains__
+rancid staining__
+decaying matter__
+feculent matter__
+organic wastes__
+putrescent buildups__
+noxious effluvia__
+malodorous vapors__
+septic reeks__
+rotten stenches__
+fibrous tangles__
+stringy mats__
+gossamer strands__
+spore dispersions__
+fungal blooms__
+mycelial networks__
+microbial patinas__
+bacterial films__
+algal scums__
+lichen crusts__
+bryophyte coverings__
+necromass accumulations__
+humic buildups__
+compost heaps__
+duff layers__
+loamy extrusions__
+peaty deposits__
+sargassum driftlines__
+beached wrack__
+decaying seaweed__
+washed up detritus__
+tidal debris fields__
+stranded marine life__
+desiccated carcasses__
+mummified remains__
+leathery husks__
+ossified skeletons__
+denuded bones__
+discarded molts__
+vacant shells__
+empty exuviae__
+abandoned nests__
+derelict hives__
+vacated burrows__
+dilapidated colonies__
+devastated ecosystems__
+rust patches__
+corrosion pitting__
+oxidation scales__
+flaking paint__
+chipped enamel__
+worn treads__
+frayed belts__
+warped panels__
+dented casings__
+stressed welds__
+cracked seams__
+split seals__
+punctured tanks__
+ruptured hydraulics__
+leaking lubricants__
+spilled solvents__
+chemical residues__
+radioactive contamination__
+radiation burns__
+melted components__
+scorched surfaces__
+thermal scarring__
+slagged metal__
+vitrified debris__
+impact fractures__
+sheared fasteners__
+snapped cables__
+severed piping__
+torn insulation__
+frayed wiring__
+stripped threads__
+cross-threaded fittings__
+galled cylinders__
+scored pistons__
+scuffed bearings__
+chewed gears__
+crystallized grease__
+sludge buildup__
+coagulated oils__
+sedimented tanks__
+encrusted plating__
+worn erosion__
+abrasive scoring__
+cavitation pitting__
+impingement damage__
+deformed shapes__
+buckled structures__
+crumpled frameworks__
+twisted girders__
+mangled railings__
+snapped joints__
+failed welds__
+cracked castings__
+fractured forgings__
+sheared fasteners__
+stripped threads__
+pulled rivets__
+detached panels__
+shredded insulation__
+embedded shrapnel__
+blast fragmentation__
+ballistic pitting__
+overpressure damage__
+concussive deformation__
+explosive spalling__
+shattered masonry__
+pulverized concrete__
+crushed rubble__
+demolition debris__
+toppled structures__
+collapsed buildings__
+crumbling infrastructure__
+breached containment__
+hazardous spills__
+toxic leakage__
+noxious emissions__
+radioactive plumes__
+reactor breaches__
+meltdown residues__
+electrical arcing__
+burned insulation__
+melted wiring__
+fused components__
+charred circuitry__
+plasma scoring__
+power surges__
+voltage spikes__
+short circuits__
+electrostatic discharges__
+electromagnetic pulses__
+system overloads__
+logic faults__
+program crashes__
+data corruption__
+network intrusions__
+malware infections__
+hacking damage__
+phishing exploits__
+ransomware attacks__
+industrial sabotage__
+machinery failures__
+bearing seizures__
+gear stripping__
+shaft misalignment__
+coupling failures__
+loose mountings__
+vibration damage__
+resonance fractures__
+fatigue cracking__
+stress corrosion__
+temperature excursions__
+thermal shocks__
+creep deformation__
+vacuum damage__
+outgassing residue__
+overspray accumulation__
+coating delamination__
+galvanic corrosion__
+crevice corrosion__
+intergranular attacks__
+microbiologically induced corrosion__
+erosion-corrosion damage__
+flow-assisted corrosion__
+impingement attack__
+cavitation erosion__
+liquid droplet impingement__
+solid particle erosion__
+fretting damage__
+galling deterioration__
+adhesive wear__
+abrasive wear__
+gouging scratches__
+machining grooves__
+grinding marks__
+cutting scores__
+stamping defects__
+forming cracks__
+blanking shears__
+punching burrs__
+blanking slivers__
+scribing scratches__
+engraving marks__
+etching patterns__
+laser ablation__
+plasma cutting__
+water jet cutting__
+electric discharge machining__
+flame cutting__
+thermal lancing__
+plasma cut gashes__
+laser ablation pits__
+water jet erosion__
+oxy-fuel gouges__
+thermite slag__
+explosive shears__
+ballistic perforations__
+shrapnel pockmarks__
+overpressure deformations__
+impact craters__
+collision fractures__
+dropped object dents__
+falling debris damage__
+crane crush zones__
+forklift impact sites__
+loading accidents__
+transit damage__
+rough handling marks__
+improper storage effects__
+long-term weathering__
+uv degradation__
+thermal cycling fatigue__
+freeze-thaw damage__
+wet-dry cycling__
+atmospheric corrosion__
+chemical attack__
+acid erosion__
+caustic exposures__
+alkaline damage__
+solvent interactions__
+paint strippers__
+degreaser residues__
+weld spatter__
+arc strikes__
+slag inclusions__
+undercutting__
+lack of fusion__
+porosity defects__
+weld cracking__
+heat affected zones__
+grinding burns__
+polishing grooves__
+buffing haze__
+sandblasting pitting__
+shot peening dimples__
+bead blasting roughness__
+grit blasting profiles__
+waterjet cutting trails__
+hydrodemolition scars__
+thermic lance gouges__
+stray current corrosion__
+dissimilar metal corrosion__
+dealloying corrosion__
+dezincification damage__
+knife-line attack__
+filiform corrosion__
+exfoliation corrosion__
+stress-assisted corrosion__
+hydrogen embrittlement__
+mercury embrittlement__
+liquid metal embrittlement__
+molten salt corrosion__
+hot corrosion attack__
+sulfidation corrosion__
+skid marks__
+tire tracks__
+burned rubber__
+collision impacts__
+crumpled bodies__
+shattered glass__
+broken headlights__
+deployed airbags__
+bent frames__
+wrinkled panels__
+caved-in roofs__
+accordioned sections__
+t-bone dents__
+sideswipe scrapes__
+rear-end crumpling__
+underride damage__
+rollover casualties__
+pothole fractures__
+curb scrapes__
+parking dings__
+door dents__
+hatchback dents__
+quarter panel creases__
+bumper scuffs__
+grille cracks__
+windshield chips__
+wiper scratches__
+paint scratches__
+clear coat peeling__
+road rash__
+truck dock scratches__
+loading scratches__
+tow hitch gouges__
+trailer hitch scuffs__
+pinstripe scratches__
+flipped vehicles__
+crushed chassis__
+tangled wreckage__
+scattered debris fields__
+embedded shrapnel__
+blast craters__
+sheared lampposts__
+toppled traffic signals__
+buckled guardrails__
+ripped road barriers__
+caved-in overpasses__
+collapsed bridges__
+derailed train cars__
+twisted railway tracks__
+jackknifed semi-trucks__
+overturned tractor-trailers__
+ruptured fuel tanks__
+burnt-out vehicle husks__
+charred interiors__
+melted dashboards__
+warped framework__
+tornado-tossed vehicles__
+hurricane debris__
+storm surge wreckage__
+flood-submerged cars__
+water damage stains__
+muddy sediment layers__
+sinkhole craters__
+earthquake cracks__
+shaken loose parts__
+structural twisting__
+military vehicle impacts__
+armor-piercing damage__
+ballistic penetrations__
+explosive residues__
+crater ejecta patterns__
+overpressure deformations__
+shrapnel pockmarks__
+fragmentation scars__
+incendiary scorching__
+chemical agent residues__
+riot debris__
+looting aftermath__
+vandalism damage__
+sledgehammer impacts__
+crowbar pry marks__
+angle grinder gouges__
+catalytic converter thefts__
+battery terminal corrosion__
+abandoned vehicles__
+derelict transit__
+environmental overgrowth__
+nature reclamation__
+insect infestations__
+rodent nests__
+bird guano accumulation__
+fungal rot takeover__
+salvage yard stacking__
+wrecking yard impacts__
+demolition derby remains__
+chop shop evidence__
+scorch marks__
+char patterns__
+ash deposits__
+smoke stains__
+melted surfaces__
+warped metal__
+cracked glass__
+burned debris__
+arc scoring__
+arcing pits__
+electrical burns__
+insulation charring__
+fused components__
+power surge damage__
+esp burns__
+freeze fractures__
+ice buildup__
+frost heaving__
+cryogenic embrittlement__
+condensation corrosion__
+heat discoloration__
+oxidation scaling__
+thermal deformation__
+stress cracks__
+temper embrittlement__
+soil/mud staining__
+mineral deposits__
+crystallization damage__
+concrete spalling__
+masonry crumbling__
+erosion scoring__
+airborne particulate__
+aeolian deposits__
+wind abrasion patterns__
+leading edge pitting__
+rust pitting__
+galvanic corrosion__
+dissimilar metal corrosion__
+fretting damage__
+galling deterioration__
+blistered paint__
+carbonized surfaces__
+flame licking patterns__
+scorched insulation__
+burnt electrical wiring__
+fiberglass melting__
+plastic distortion__
+fuel residues__
+plasma etching__
+discharge tracks__
+lightning attachments__
+dielectric breakdowns__
+electromagnet scoring__
+magnetic field fringing__
+frost wedging__
+ice lens formation__
+regelation restrictions__
+cryopumping effects__
+rime ice accretion__
+ablation plumes__
+case hardening__
+spheroidization__
+grain growth patterns__
+intermetallic spalling__
+molten drip patterns__
+slag accumulations__
+sedimentary deposits__
+avalanche erosion__
+landslide destruction__
+sinkhole subsidence__
+mudslide overburden__
+fault ruptures__
+sandblast scoring__
+leading edge erosion__
+surface pitting__
+deflected streaking__
+downdraft scour marks__
+snow drifting patterns__
+dezincification attack__
+dealloying corrosion__
+liquid metal embrittlement__
+mercury contamination__
+knife-line corrosion__
+exfoliation corrosion__
+mental scorching__
+psionic burns__
+thought erosion__
+mindfire scars__
+telekinetic impacts__
+biomorphic distortions__
+hypnotic fracturing__
+domination fissures__
+id ruptures__
+ego fragmentation__
+psyche shards__
+astral lacerations__
+ectoplasmic residues__
+phantasmal etchings__
+spectral corrosion__
+psychotronic pitting__
+noetic ablations__
+entropic decay__
+metaphysical disintegration__
+reality destabilization__
+dimensional bleeding__
+planar breaches__
+cosmic interference__
+quantum destabilization__
+probability erosion__
+potential scouring__
+chronal disruption__
+temporal distortions__
+retrocausal scarring__
+paradox fissures__
+existential rifts__
+bullet strikes__
+gunshot residues__
+shrapnel pockmarks__
+fragmentation scars__
+blast craters__
+overpressure ripples__
+shaped charge jets__
+kinetic penetrators__
+depleted uranium impacts__
+heat warhead residues__
+thermobaric scorching__
+fuel-air explosive damage__
+cluster munitions footprints__
+landmine aftermaths__
+ied remnants__
+booby trap marks__
+tripwire scoring__
+grenade shrapnel__
+rocket backblast__
+missile fragmentation__
+cannon shot pitting__
+autocannon impacts__
+tracer burn patterns__
+illumination flare residue__
+smoke grenade staining__
+chaff cloud scoring__
+radar burn streaks__
+laser pitting__
+directed energy scarring__
+microwave damage__
+emp disruption__
+cyber attack artifacts__
+network infiltration__
+data corruption__
+drone munitions strikes__
+plasma rifle burns__
+particle beam lacerations__
+railgun perforations__
+coilgun craters__
+gauss rifle impacts__
+emp pulse arcing__
+ion weapon pitting__
+disruption field distortions__
+sonic weapon shockwaves__
+infrasonic tremor damage__
+nanodisruptor corrosion__
+nanite deconstructed areas__
+replicator overgrowth__
+bioweapon festering__
+mutagenic contamination__
+radioactive hotspots__
+neutron particle strikes__
+antimatter annihilation craters__
+zero-point energy disruption__
+tachyon weapon rifts__
+chroniton destabilization__
+entropic decay zones__
+reality anchoring failures__
+akashic pattern corruption__
+wetware infection lesions__
+viral intrusion damage__
+malware data scrambling__
+cryptographic data rot__
+cyberbrain hacking trauma__
+neural disruption echoes__
+drip patterns__
+overspray buildup__
+paint stripper shadows__
+roller textures__
+brush strokes__
+airbrush misting__
+stencil bleeding__
+splatter patterns__
+coagulated pools__
+dried smears__
+handprints__
+arterial spray__
+serum stains__
+hemoglobin crusts__
+slick sheens__
+hydrocarbon rainbows__
+emulsion slicks__
+sludge buildups__
+grease streaks__
+fuel stains__
+sticky residues__
+dried pulp bits__
+fermentation odors__
+mold blooms__
+sugar crystallization__
+acid etching__
+caustic burns__
+solvent damage__
+dye staining__
+ink blotting__
+resin pooling__
+adhesive drippings__
+sap bleeding__
+sealant oozing__
+molten spills__
+slag splatters__
+mercury beading__
+radiological seepages__
+toxic leachates__
+atomic blast craters__
+radiation scorching__
+thermal pulse searing__
+electromagnetic pulse__
+fallout dusting__
+trinitite glassification__
+nuclear shadowing__
+atomized debris__
+residual radiation zones__
+mushroom cloud dispersal__
+radioactive contamination__
+fission product residues__
+spent fuel accumulations__
+criticality excursions__
+coolant leak staining__
+control rod degradation__
+neutron activation__
+decay product buildup__
+radon gas exposure__
+uranium hexafluoride leaks__
+blister agent burns__
+mustard gas lesions__
+chlorine gas irritation__
+phosgene lung damage__
+sarin nerve poisoning__
+vx residual sweating__
+hydrogen cyanide asphyxiation__
+phosgene oxime corrosion__
+lewisite burn scarring__
+sulfur mustard blistering__
+fire-related damages__
+ash residue__
+burn mark__
+char mark__
+fire scorch__
+flame blister__
+heat crack__
+heat damage__
+scald mark__
+singe mark__
+soot mark__
+electricity-related damages__
+arc burn__
+electrical burn__
+electrical scorch__
+electric shock mark__
+electrocution mark__
+lightning burn__
+power surge mark__
+short circuit scorch__
+spark burn__
+static discharge mark__
+ice-related damages__
+frost crack__
+frostbite mark__
+freeze fracture__
+ice crystal mark__
+ice damage__
+icicle puncture__
+permafrost crack__
+rime mark__
+snow damage__
+thaw crack__
+heat-related damages__
+heat blister__
+heat deformation__
+heat mark__
+heat stain__
+high-temperature warp__
+melting mark__
+overheat mark__
+radiant heat mark__
+scorch mark__
+thermal crack__
+cold-related damages__
+cold crack__
+cold fracture__
+cold mark__
+frost damage__
+ice mark__
+low-temperature warp__
+polar crack__
+refrigeration burn__
+subzero crack__
+winter crack__
+earth-related damages__
+clay crack__
+dirt mark__
+earth fissure__
+erosion mark__
+ground impact__
+landslide scar__
+mud stain__
+rock chip__
+soil mark__
+stone scratch__
+wind-related damages__
+air erosion__
+breeze abrasion__
+cyclone damage__
+gale mark__
+hurricane scratch__
+sandblast mark__
+tornado damage__
+wind abrasion__
+wind burn__
+wind erosion__
+metal-related damages__
+alloy fatigue__
+corrosion mark__
+iron dent__
+metal chip__
+metal fatigue__
+metal gouge__
+oxidation spot__
+rust mark__
+steel scratch__
+tarnish streak__
+aura burn__
+brainwave disruption mark__
+cerebral hemorrhage__
+clairvoyant imprint__
+confusion residue__
+cranial fracture__
+dream scar__
+empathic imprint__
+energy drain mark__
+hallucination trace__
+illusion fragment__
+kinetic force impact__
+levitation mark__
+mental assault mark__
+mind blast scar__
+mind control residue__
+mind crush mark__
+neural burn__
+neural disruption__
+paranoia mark__
+phantasm residue__
+psionic burn__
+psionic fracture__
+psychic backlash__
+psychic burn__
+psychic disruption__
+psychic feedback mark__
+psychic fracture__
+psychic imprint__
+psychic residue__
+psychokinetic crack__
+psychokinetic mark__
+psychokinetic scar__
+psychometric imprint__
+shadow scar__
+spirit scratch__
+telekinetic bruise__
+telekinetic impact__
+telekinetic mark__
+telepathic burn__
+telepathic scar__
+thought wound__
+vision disruption mark__
+augmentation failure__
+bioelectric burn__
+biohack scar__
+black market implant scar__
+circuit scorch__
+cybernetic malfunction__
+data corruption mark__
+digital fracture__
+electric pulse burn__
+energy field scorch__
+hacking trace__
+implant rejection mark__
+laser burn__
+neural interface scar__
+optical flash burn__
+overclocking mark__
+plasma scorch__
+power surge scar__
+prosthetic malfunction__
+reprogramming mark__
+sensory overload mark__
+signal interference mark__
+subdermal implant scar__
+synthetic skin tear__
+tech breach mark__
+tech degradation__
+tech scar__
+terminal scorch__
+virus residue__
+vr immersion damage__
+heatwave__
+drought__
+famine__
+flood__
+pandemic__
+nuclear accident__
+tornado__
+hurricane__
+cyclone__
+typhoon__
+twister__
+whirlwind__
+earthquake__
+tremor__
+seismic activity__
+meteor strike__
+asteroid impact__
+comet strike__
+armageddon__
+doomsday__
+apocalypse__
+extinction event__
+mass extinction__
+cataclysm__
+firestorm__
+wildfire__
+bush fire__
+forest fire__
+conflagration__
+lightning storm__
+thunderstorm__
+hail storm__
+ice storm__
+blizzard__
+snowstorm__
+avalanche__
+landslide__
+mudslide__
+rockslide__
+sinkhole__
+tsunami__
+tidal wave__
+volcanic eruption__
+volcanic ash__
+lava flow__
+pyroclastic flow__
+lahar__
+explosion__
+blast__
+ion storm__
+superstorm__
+derecho__
+drought__
+famine__
+starvation__
+malnutrition__
+heatwave__
+heat dome__
+cold wave__
+deep freeze__
+flood__
+deluge__
+inundation__
+flash flood__
+monsoon__
+cloudburst__
+dam failure__
+levee breach__
+pandemic__
+epidemic__
+outbreak__
+biological disaster__
+nuclear accident__
+radiation leak__
+meltdown__
+oil spill__
+hazardous materials__
+industrial accident__
+structural failure__
+bridge collapse__
+building collapse__
+sinkhole__
+erosion__
+desertification__
+solar flare__
+tornado__
+earthquake__
+meteor strike__
+armageddon__
+extinction event__
+firestorm__
+volcanic eruption__
+lightning storm__
+explosion__
+blizzard__
+hurricane__
+tsunami__
+flood__
+landslide__
+avalanche__
+wildfire__
+drought__
+cyclone__
+typhoon__
+sandstorm__
+hailstorm__
+heatwave__
+ice storm__
+mudslide__
+severe thunderstorm__
+storm surge__
+nuclear disaster__
+radiation leak__
+chemical spill__
+pandemic__
+plague__
+famine__
+sinkhole__
+solar flare__
+supernova__
+gamma ray burst__
+dust storm__
+meteorological drought__
+flash flood__
+glacial burst__
+lahar__
+limnic eruption__
+maelstrom__
+megatsunami__
+paleoflood__
+rogue wave__
+seaquake__
+submarine earthquake__
+tornado outbreak__
+weather bomb__
+windstorm__
+winter storm__
+superstorm__
+derecho__
+microburst__
+downburst__
+polar vortex__
+firenado__
+fire whirl__
+geomagnetic storm__
+haboob__
+squall line__
+cloudburst__
+tropical cyclone__
+extraterrestrial impact__
+black swan event__
+cascading disaster__
+compound event__
+complex humanitarian emergency__
+crisis__
+cataclysm__
+calamity__
+disaster__
+catastrophe__
+apocalypse__
+holocaust__
+annihilation__
+ruination__
+armageddon__
+destruction__
+collapse__
+devastation__
+epidemic__
+collapse__
+conflagration__
+upheaval__
+meltdown__
+inundation__
+washout__
+breakdown__
+disintegration__
+pandemonium__
+chaos__
+unraveling__
+upheaval__
+disruption__
+turmoil__
+trauma__
+emergency__
+critical incident__
+incident__
+accident__
+setback__
+crisis__
+blow__
+scourge__
+wreck__
+havoc__
+hell__
+trouble__
+suffering__
+affliction__
+hardship__
+misfortune__
+woe__
+pain__
+distress__
+grief__
+misery__
+adversity__
+sorrow__
+hardship__
+struggle__
+ordeal__
+gamma ray burst__
+supernova__
+black hole__
+rogue planet__
+alien invasion__
+rage virus__
+nanite swarm__
+grey goo__
+technological singularity__
+robotic uprising__
+cybernetic revolt__
+computer virus__
+electromagnetic pulse__
+coronal mass ejection__
+magnetar__
+quasar__
+wormhole__
+dimensional rift__
+space-time anomaly__
+planetkiller__
+death star__
+doomsday machine__
+dyson sphere__
+planet cracker__
+stellar collision__
+hypernova__
+big rip__
+false vacuum decay__
+cosmic entropy__
+heat death__
+deep freeze__
+acid rain__
+toxic smog__
+radiotoxic fallout__
+methane burst__
+anoxic event__
+impact winter__
+nuclear winter__
+volcanic winter__
+magnetic pole reversal__
+biodiveristy crisis__
+ecophagy__
+marine pollutant__
+insect apocalypse__
+fungal pandemic__
+botanical scourge__
+alien spores__
+microbial evolution__
+prion plague__
+parasitic infestation__
+cryptid scourge__
+celestial fire__
+purgatorial flames__
+colour out of space__
+antimatter explosion__
+strange matter__
+degenerate matter__
+naked singularity__
+quantum singularity__
+chronosynclastic infundibulum__
+reality failure__
+existential crisis__
+eschatonic singularity__
+omnicidal maniac__
+entropic cascade__
+chaos wave__
+forbidden knowledge__
+eldritch abomination__
+gibbering mouther__
+lich__
+mind flayer__
+beholder__
+aboleth__
+demogorgon__
+tarrasque__
+umbral blot__
+unliving__
+phyrexian plague__
+slivers__
+nephalim__
+planeswalker__
+scion__
+maelstrom__
+ravnica__
+fallen empires__
+time spiral__
+dark contingency__
+null moon__
+null spore__
+shadowmoor__
+perpetual night__
+worldwake__
+new phyrexia__
+xenosphere__
+phyrexian spread__
+stellar umbra__
+cosmic blaze__
+cosmic fissure__
+celestial convergence__
+land battle__
+infantry battle__
+tank battle__
+siege__
+trench warfare__
+guerrilla warfare__
+ambush__
+field battle__
+artillery duel__
+cavalry charge__
+urban warfare__
+mountain warfare__
+desert warfare__
+jungle warfare__
+border skirmish__
+mechanized warfare__
+asymmetric warfare__
+battalion engagement__
+bunker assault__
+river crossing battle__
+infiltration operation__
+forest warfare__
+arctic conflict__
+desert raid__
+jungle ambush__
+covert infiltration__
+counterinsurgency operation__
+scorched earth battle__
+urban insurgency__
+siege breaking operation__
+border skirmish__
+mountain pass defense__
+minefield assault__
+urban blockade__
+sniper duel__
+highway ambush__
+village defense__
+underground warfare__
+amphibious landing operation__
+night assault__
+coup d'état__
+sea battle__
+naval battle__
+ship duel__
+submarine warfare__
+amphibious assault__
+blockade__
+convoy battle__
+naval skirmish__
+sea raid__
+fleet engagement__
+maritime blockade__
+carrier strike__
+naval bombardment__
+coastal defense battle__
+submarine patrol__
+mine warfare__
+anti-piracy operation__
+sea escort operation__
+naval exercise__
+riverine warfare__
+port raid__
+naval bombing run__
+coastal patrol__
+littoral combat__
+oceanic maneuvers__
+iceberg warfare__
+submarine hunt__
+anti-submarine warfare__
+torpedo run__
+naval minefield clearing__
+surprise attack__
+port blockade__
+fishing boat skirmish__
+covert underwater operation__
+naval evacuation__
+island hopping__
+sea mine deployment__
+naval decoy operation__
+sonar ambush__
+landing craft assault__
+naval wargaming exercise__
+air battle__
+aerial battle__
+dogfight__
+bombing raid__
+air strike__
+aerial interception__
+air patrol engagement__
+air supremacy fight__
+strategic bombing__
+air-to-ground attack__
+helicopter assault__
+drone strike__
+airborne operation__
+fighter sweep__
+air defense battle__
+close air support__
+reconnaissance mission__
+combat air patrol__
+aerial reconnaissance__
+air mobility operation__
+search and rescue operation__
+electronic warfare__
+stealth operation__
+vertical takeoff assault__
+high altitude engagement__
+low-level bombing run__
+formation flying__
+drone swarm attack__
+mid-air refueling operation__
+close air support escort__
+scramble operation__
+night vision operation__
+airborne assault landing__
+meteorological warfare__
+anti-radar mission__
+high-speed interception__
+paratrooper drop__
+high-g maneuvers__
+stratospheric combat__
+airborne reconnaissance__
+supersonic dogfight__
+cyber battle__
+cyber warfare__
+hacking attack__
+denial-of-service attack__
+cyber espionage__
+phishing attack__
+malware infiltration__
+data breach__
+cyber skirmish__
+information warfare__
+cyber defense operation__
+ransomware attack__
+botnet assault__
+credential stuffing__
+spyware deployment__
+cyber sabotage__
+social engineering attack__
+digital espionage__
+network penetration__
+security breach__
+cyber surveillance__
+phantom network operation__
+ai warfare__
+quantum encryption battle__
+deep web confrontation__
+darknet infiltration__
+blockchain warfare__
+cryptocurrency manipulation__
+cybernetic sabotage__
+social media manipulation__
+algorithmic warfare__
+digital currency heist__
+virtual reality assault__
+cybernetic espionage__
+biohacking conflict__
+augmented reality skirmish__
+internet of things breach__
+cloud computing clash__
+cybernetic defense grid__
+neural network battle__
+cybernetic black market war__
+space battle__
+orbital combat__
+space skirmish__
+satellite interception__
+asteroid engagement__
+space fleet battle__
+orbital bombardment__
+space patrol engagement__
+extraterrestrial encounter__
+interplanetary battle__
+zero-g combat__
+space station assault__
+cosmic conflict__
+deep space encounter__
+planetary defense__
+lunar skirmish__
+asteroid mining conflict__
+space colony uprising__
+martian battle__
+galactic warfare__
+stellar engagement__
+gas giant skirmish__
+neutron star encounter__
+black hole engagement__
+pulsar standoff__
+nebula conflict zone__
+orbital fleet battle__
+exoplanetary assault__
+deep space ambush__
+gravity well skirmish__
+asteroid belt battle__
+solar flare encounter__
+interstellar dust cloud conflict__
+planetary rings skirmish__
+hyperspace interdiction__
+wormhole ambush__
+quasar standoff__
+gamma ray burst encounter__
+cosmic radiation battle__
+alien spacecraft encounter__
+space-time anomaly confrontation__
+close-quarter battle__
+street fight__
+bar brawl__
+gang war__
+riot__
+close-quarter combat__
+urban skirmish__
+hand-to-hand combat__
+martial arts duel__
+back alley fight__
+fistfight__
+knife fight__
+mob violence__
+street riot__
+clash of protesters__
+prison riot__
+public disturbance__
+melee combat__
+neighborhood feud__
+civil unrest__
+street brawl__

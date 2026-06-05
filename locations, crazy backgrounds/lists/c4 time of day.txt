@@ -1,0 +1,12 @@
+, day time,__
+, night time,__
+, dusk time,__
+, evening time,__
+, early day time,__
+, early night time,__
+, early dusk time,__
+, early evening time,__
+, late day time,__
+, late night time,__
+, late dusk time,__
+, late evening time,__

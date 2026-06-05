@@ -1,0 +1,11 @@
+sharp camera focus,__
+soft camera focus,__
+selective camera focus,__
+shallow depth of field camera focus,__
+deep depth of field camera focus,__
+rack camera focus,__
+focus pull camera focus,__
+out of camera focus,__
+focus on foreground camera focus,__
+focus on background camera focus,__
+macro camera focus,__

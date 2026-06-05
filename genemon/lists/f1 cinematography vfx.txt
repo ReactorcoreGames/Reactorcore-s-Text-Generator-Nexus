@@ -1,0 +1,127 @@
+, color grading effect__
+, exposure adjustment effect__
+, contrast enhancement effect__
+, hue shift effect__
+, saturation boost effect__
+, tinting effect__
+, desaturation effect__
+, high dynamic range effect__
+, gaussian blur effect__
+, sharpen effect__
+, edge detection effect__
+, noise reduction effect__
+, grain effect__
+, posterization effect__
+, cartoon effect__
+, mosaic filter effect__
+, displacement mapping effect__
+, warp transformation effect__
+, twirl distortion effect__
+, wave deformation effect__
+, color halftoning effect__
+, pixelation effect__
+, tile mosaic effect__
+, radial blur effect__
+, fisheye lens effect__
+, embossing effect__
+, texturize effect__
+, denoise effect__
+, de-interlacing effect__
+, dithering effect__
+, solarization effect__
+, infrared effect__
+, lomo effect__
+, cross processing effect__
+, soft focus effect__
+, soft glow effect__
+, orton effect__
+, sabattier effect__
+, double exposure effect__
+, photomontage effect__
+, lensbaby effect__
+, bokeh effect__
+, light painting effect__
+, ghosting effect__
+, panning effect__
+, zoom blur effect__
+, motion streak effect__
+, light trails effect__
+, slow shutter speed effect__
+, starburst effect__
+, chromatic aberration effect__
+, vignette effect__
+, bloom effect__
+, depth of field effect__
+, motion blur effect__
+, lens flare effect__
+, light leak effect__
+, color grading effect__
+, exposure adjustment effect__
+, contrast enhancement effect__
+, hue shift effect__
+, saturation boost effect__
+, tinting effect__
+, desaturation effect__
+, high dynamic range (hdr) effect__
+, gaussian blur effect__
+, sharpen effect__
+, edge detection effect__
+, noise reduction effect__
+, grain effect__
+, posterization effect__
+, cartoon effect__
+, mosaic filter effect__
+, displacement mapping effect__
+, warp transformation effect__
+, twirl distortion effect__
+, wave deformation effect__
+, color halftoning effect__
+, pixelation effect__
+, tile mosaic effect__
+, radial blur effect__
+, fisheye lens effect__
+, embossing effect__
+, texturize effect__
+, denoise effect__
+, de-interlacing effect__
+, dithering effect__
+, flare overlay effect__
+, light wrap effect__
+, optical flares effect__
+, light ray effects__
+, glare effects__
+, diffraction gratings effect__
+, moire patterns effect__
+, depth map generation effect__
+, parallax effect__
+, bump map creation effect__
+, turbulence effect__
+, fractal noise generation effect__
+, particle system generation effect__
+, caustics simulation effect__
+, refraction effects__
+, reflection mapping effect__
+, environment mapping effect__
+, fresnel effects__
+, specular highlights effect__
+, anisotropic specularity effect__
+, ambient occlusion effect__
+, global illumination effect__
+, subsurface scattering effect__
+, ray tracing effect__
+, photon mapping effect__
+, radiosity effect__
+, path tracing effect__
+, bidirectional reflectance distribution function (brdf) effect__
+, cook-torrance model effect__
+, oren-nayar model effect__
+, blinn-phong model effect__
+, lambertian model effect__
+, fresnel equations effect__
+, snell's law effect__
+, beer's law effect__
+, hosek-wilkie model effect__
+, schlick's approximation effect__
+, phong shading effect__
+, gouraud shading effect__
+, flat shading effect__

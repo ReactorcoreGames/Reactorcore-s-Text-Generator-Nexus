@@ -1,0 +1,39 @@
+natural light lighting,__
+artificial light lighting,__
+backlighting lighting,__
+silhouette lighting,__
+spotlight lighting,__
+key light lighting,__
+fill light lighting,__
+rim lighting,__
+hard light lighting,__
+soft light lighting,__
+diffused light lighting,__
+ambient light lighting,__
+colored lighting,__
+chiaroscuro lighting,__
+dramatic lighting,__
+high-key lighting,__
+low-key lighting,__
+side lighting lighting,__
+bounce lighting lighting,__
+practical lighting lighting,__
+butterfly lighting lighting,__
+top lighting lighting,__
+bottom lighting lighting,__
+edge lighting lighting,__
+motivated lighting lighting,__
+flood lighting lighting,__
+fluorescent lighting lighting,__
+tungsten lighting lighting,__
+daylight lighting lighting,__
+LED lighting lighting,__
+stage lighting lighting,__
+spotlight-on-subject lighting,__
+hard bounce lighting lighting,__
+soft bounce lighting lighting,__
+mood lighting lighting,__
+halo lighting lighting,__
+kicker light lighting,__
+cross lighting lighting,__
+mixed lighting lighting,__

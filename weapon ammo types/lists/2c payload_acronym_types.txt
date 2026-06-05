@@ -1,0 +1,792 @@
+"emp" - electromagnetic pulse ammunition__
+"ap" - armor-piercing ammunition__
+"he" - high-explosive ammunition__
+"heat" - high-explosive anti-tank ammunition__
+"apcr" - armor-piercing composite rigid ammunition__
+"apfsds" - armor-piercing fin-stabilized discarding sabot ammunition__
+"apds" - armor-piercing discarding sabot ammunition__
+"hesh" - high-explosive squash head ammunition__
+"hep" - high-explosive plastic ammunition__
+"sap" - semi-armor-piercing ammunition__
+"saphe" - semi-armor-piercing high-explosive ammunition__
+"he-frag" - high-explosive fragmentation ammunition__
+"tpt" - target practice tracer ammunition__
+"wp" - white phosphorus round ammunition__
+"dp" - dual-purpose round ammunition__
+"fsp" - fragmentation sleeve projectile ammunition__
+"aphe" - armor-piercing high-explosive ammunition__
+"sabot" - sabot round ammunition__
+"fsapds" - fin-stabilized armor-piercing discarding sabot ammunition__
+"mpat" - multi-purpose anti-tank ammunition__
+"hedp" - high-explosive dual-purpose ammunition__
+"api" - armor-piercing incendiary ammunition__
+"slap" - saboted light armor penetrator ammunition__
+"fap" - frangible armor-piercing ammunition__
+"icl" - improved conventional load ammunition__
+"tp" - target practice ammunition__
+"tp-t" - target practice tracer ammunition__
+"rp" - red phosphorus ammunition__
+"illum" - illuminating ammunition__
+"smk" - smoke ammunition__
+"apcbc" - armor-piercing capped ballistic cap ammunition__
+"apcnr" - armor-piercing composite non-rigid ammunition__
+"aphecbc" - armor-piercing high-explosive capped ballistic cap ammunition__
+"apse" - armor-piercing special effect ammunition__
+"apib" - armor-piercing incendiary ballistic cap ammunition__
+"apc" - armor-piercing capped ammunition__
+"ap-hc" - armor-piercing hard core ammunition__
+"apdsfs" - armor-piercing discarding sabot fin-stabilized ammunition__
+"apfsds-t" - armor-piercing fin-stabilized discarding sabot-tracer ammunition__
+"apbc" - armor-piercing ballistic cap ammunition__
+"cap" - controlled-action penetrator ammunition__
+"dfr" - direct fire rocket ammunition__
+"heaa" - high-explosive anti-aircraft ammunition__
+"hebb" - high-explosive base bleed ammunition__
+"hebt" - high-explosive bomb type ammunition__
+"hedp-t" - high-explosive dual-purpose-tracer ammunition__
+"hei" - high-explosive incendiary ammunition__
+"heiap" - high-explosive incendiary armor-piercing ammunition__
+"heisap" - high-explosive incendiary semi-armor-piercing ammunition__
+"hel" - high-explosive low-drag ammunition__
+"hemg" - high-explosive medium-range ammunition__
+"hen" - high-explosive naval ammunition__
+"hep-t" - high-explosive plastic-tracer ammunition__
+"het" - high-explosive tracer ammunition__
+"hvap" - high-velocity armor-piercing ammunition__
+"hvapds" - high-velocity armor-piercing discarding sabot ammunition__
+"hvapds-t" - high-velocity armor-piercing discarding sabot-tracer ammunition__
+"hvap-t" - high-velocity armor-piercing-tracer ammunition__
+"hvhe" - high-velocity high-explosive ammunition__
+"hv-sap" - high-velocity semi-armor-piercing ammunition__
+"hvp" - hypervelocity projectile ammunition__
+"icap" - improved conventional armor-piercing ammunition__
+"mtp" - multi-target penetrator ammunition__
+"pgu" - projectile, gun unit ammunition__
+"rap" - rocket-assisted projectile ammunition__
+"rrlp" - reduced range low penetration ammunition__
+"sapbc" - semi-armor-piercing ballistic cap ammunition__
+"saphei" - semi-armor-piercing high-explosive incendiary ammunition__
+"sapheit" - semi-armor-piercing high-explosive incendiary tracer ammunition__
+"sapt" - semi-armor-piercing-tracer ammunition__
+"she" - super high-explosive ammunition__
+"shvap" - super high-velocity armor-piercing ammunition__
+"sp" - spall projectile ammunition__
+"tbx" - target practice bomb, explosive ammunition__
+"tpds" - target practice discarding sabot ammunition__
+"tpfsds" - target practice fin-stabilized discarding sabot ammunition__
+"tphe" - target practice high-explosive ammunition__
+"tpr" - target practice reduced range ammunition__
+"tprr" - target practice reduced range tracer ammunition__
+"tprp" - target practice rocket projectile ammunition__
+"trp" - target rocket projectile ammunition__
+"empx" - electromagnetic pulse extreme ammunition__
+"nap" - nano armor-piercing ammunition__
+"hes" - high-explosive shrapnel ammunition__
+"vrap" - viral armor-piercing ammunition__
+"neb" - nano-explosive burst ammunition__
+"cemp" - contained electromagnetic pulse ammunition__
+"apln" - armor-piercing laser-enhanced ammunition__
+"hex" - high-explosive plasma ammunition__
+"sphe" - smart plasma high-explosive ammunition__
+"hsap" - hyper-speed armor-piercing ammunition__
+"bleap" - bio-luminescent armor-piercing ammunition__
+"phi" - pulse high-impact ammunition__
+"vemp" - variable electromagnetic pulse ammunition__
+"hpa" - high-penetration acid ammunition__
+"frag-n" - fragmentation nano ammunition__
+"dsp" - directed sonic projectile ammunition__
+"syp" - synthetic yield penetrator ammunition__
+"apgn" - armor-piercing gauss needle ammunition__
+"xhe" - experimental high-explosive ammunition__
+"hne" - hyper-nano explosive ammunition__
+"apst" - armor-piercing smart tracer ammunition__
+"elap" - electro-luminescent armor-piercing ammunition__
+"hche" - hyper-concussive high-explosive ammunition__
+"ngp" - nano-guided penetrator ammunition__
+"aphv" - armor-piercing hyper-velocity ammunition__
+"bex" - bio-explosive ammunition__
+"mppe" - multi-purpose plasma explosive ammunition__
+"hds" - high-disruption shrapnel ammunition__
+"lrap" - light refracting armor-piercing ammunition__
+"apbt" - armor-piercing burst tracer ammunition__
+"csp" - cybernetic spike projectile ammunition__
+"mep" - magnetic explosive penetrator ammunition__
+"hcp" - hyper-conductive projectile ammunition__
+"vax" - viral attack explosive ammunition__
+"htap" - high-tension armor-piercing ammunition__
+"gap" - gauss armor-piercing ammunition__
+"pcp" - plasma core penetrator ammunition__
+"hlx" - hyper-luminous explosive ammunition__
+"eft" - electromagnetic flux tracer ammunition__
+"sapn" - self-adjusting penetrating nano ammunition__
+"psp" - plasma shock projectile ammunition__
+"neap" - nano-electro armor-piercing ammunition__
+"chv" - cryogenic hyper-velocity ammunition__
+"lapx" - laser-assisted plasma explosive ammunition__
+"bhex" - bio-hybrid explosive ammunition__
+"eapc" - electromagnetic armor-piercing charge ammunition__
+"nrg" - neutron radiance grenade ammunition__
+"nve" - nano viral explosive ammunition__
+"gsp" - gauss spike projectile ammunition__
+"prt" - pulsar resonance tracer ammunition__
+"xap" - xenon armor-piercing ammunition__
+"sche" - sonic concussive high-explosive ammunition__
+"tne" - thermo-nuclear explosive ammunition__
+"rhe" - radiant high-explosive ammunition__
+"pcap" - plasma-core armor-piercing ammunition__
+"amp" - anti-matter projectile ammunition__
+"hnp" - hyper-nano penetrator ammunition__
+"cpap" - cryo-plasma armor-piercing ammunition__
+"phe" - phased high-explosive ammunition__
+"seap" - smart explosive armor-piercing ammunition__
+"bap" - burst armor-piercing ammunition__
+"qep" - quantum explosive penetrator ammunition__
+"lnt" - luminous nano tracer ammunition__
+"stap" - stealth armor-piercing ammunition__
+"phex" - photon high-explosive ammunition__
+"zpap" - zero-point armor-piercing ammunition__
+"mpl" - magnetic pulse lance ammunition__
+"crp" - cybernetic railgun projectile ammunition__
+"avp" - anti-vehicle plasma ammunition__
+"xsp" - explosive spike projectile ammunition__
+"nrap" - neutron-radioactive armor-piercing ammunition__
+"hvax" - high-velocity acidic explosive ammunition__
+"ghe" - graviton high-explosive ammunition__
+"dpp" - directed plasma projectile ammunition__
+"fapex" - fragmenting armor-piercing explosive ammunition__
+"xcep" - xenon-charged electromagnetic pulse ammunition__
+"hlap" - hyper-light armor-piercing ammunition__
+"deap" - disruptor energy armor-piercing ammunition__
+"nph" - nano-piercing hollowpoint ammunition__
+"vxp" - variable explosive penetrator ammunition__
+"lpae" - light pulse armor-explosive ammunition__
+"bhp" - biometric homing projectile ammunition__
+"cspx" - cybernetic spike explosive ammunition__
+"vsp" - vortex shock projectile ammunition__
+"xvr" - xenon vapor round ammunition__
+"nepc" - nano-electric pulse charge ammunition__
+"gsap" - graviton-sonic armor-piercing ammunition__
+"hfr" - high-frequency resonator ammunition__
+"nca" - nano-cluster armor-piercing ammunition__
+"cpex" - cryo-plasma explosive ammunition__
+"mehe" - magnetic-electro high-explosive ammunition__
+"nlp" - neural lance projectile ammunition__
+"rne" - radiant nano-explosive ammunition__
+"ampx" - anti-matter pulse explosive ammunition__
+"vge" - viral-gauss explosive ammunition__
+"scep" - sonic-cryo electromagnetic pulse ammunition__
+"dbap" - dual-burst armor-piercing ammunition__
+"qnx" - quantum-neutron explosive ammunition__
+"hpr" - hyper-plasma round ammunition__
+"she" - stealth high-explosive ammunition__
+"nxap" - neutron-xenon armor-piercing ammunition__
+"lmap" - laser-magnet armor-piercing ammunition__
+"hfap" - high-frequency armor-piercing ammunition__
+"sthe" - sub-thermal high-explosive ammunition__
+"cep" - cryo-electro projectile ammunition__
+"gph" - gauss-piercing hollowpoint ammunition__
+"tsp" - tethered shock projectile ammunition__
+"asap" - adaptive smart armor-piercing ammunition__
+"ple" - plasma-luminous explosive ammunition__
+"psep" - pulse-shock electromagnetic pulse ammunition__
+"dche" - directed concussive high-explosive ammunition__
+"vapx" - viral-plasma explosive ammunition__
+"xnap" - xenon-nano armor-piercing ammunition__
+"dsep" - dual-stage electromagnetic pulse ammunition__
+"zhe" - zero-g high-explosive ammunition__
+"mrap" - multi-range armor-piercing ammunition__
+"fle" - fragmenting luminous explosive ammunition__
+"apdx" - armor-piercing disruptor explosive ammunition__
+"clap" - cryo-light armor-piercing ammunition__
+"hcpx" - hyper-conductive plasma explosive ammunition__
+"jmr" - jammer round ammunition__
+"ecmp" - electronic countermeasure projectile ammunition__
+"hlp" - holographic lure projectile ammunition__
+"trkr" - tracker round ammunition__
+"trnq" - tranquilizer dart ammunition__
+"frz" - freeze capsule ammunition__
+"sckr" - shock round ammunition__
+"pgp" - poison gas projectile ammunition__
+"lts" - liquid toxin splash ammunition__
+"nmr" - noise maker round ammunition__
+"demp" - directed emp ammunition__
+"snpr" - snare projectile ammunition__
+"mic" - micro tracker ammunition__
+"flsh" - flashbang round ammunition__
+"stgr" - stinger projectile ammunition__
+"drn" - drone deployment round ammunition__
+"dpr" - disruptor pulse round ammunition__
+"irp" - infrared projectile ammunition__
+"scnt" - scent marker ammunition__
+"lzr" - laser marker ammunition__
+"bndr" - binder round ammunition__
+"entg" - entangler shot ammunition__
+"csmp" - chaff smoke projectile ammunition__
+"acd" - acidic capsule ammunition__
+"ghrm" - gharial round ammunition__
+"foam" - sticky foam round ammunition__
+"vrgl" - viral gel ammunition__
+"ecrd" - electrocord projectile ammunition__
+"snt" - silent tracker ammunition__
+"frgm" - fragmenting microbe ammunition__
+"hypo" - hypodermic needle round ammunition__
+"cem" - chemical emission ammunition__
+"cln" - cloak nullifier ammunition__
+"vrp" - vapor round ammunition__
+"stck" - sticky foam round ammunition__
+"nmn" - neurotoxin micro-needle ammunition__
+"espr" - explosive shrapnel projectile ammunition__
+"hnt" - hunter-killer nano ammunition__
+"ecl" - electric cloud ammunition__
+"hmd" - homing dart ammunition__
+"acsp" - acoustic suppression projectile ammunition__
+"gsgr" - gas grenade shot ammunition__
+"frsp" - freezing spray ammunition__
+"netr" - net round ammunition__
+"lmn" - luminator round ammunition__
+"anst" - anesthetic round ammunition__
+"etrp" - entrapment projectile ammunition__
+"drpr" - droplet round ammunition__
+"lqdi" - liquid dispersal shot ammunition__
+"pms" - pulse mass stunner ammunition__
+"sbgr" - sonic blast grenade ammunition__
+"mclr" - molecular breaker ammunition__
+"pgr" - proximity gas round ammunition__
+"cspr" - camouflage spray projectile ammunition__
+"vst" - vaporized sleep toxin ammunition__
+"dst" - disorientation round ammunition__
+"phg" - pheromone grenade ammunition__
+"scln" - shield cleanser ammunition__
+"nmp" - nano mist projectile ammunition__
+"gndr" - grinder round  ammunition__
+"hfri" - high-friction round ammunition__
+"bsp" - bio-sample projectile ammunition__
+"vpr" - vaporization round ammunition__
+"hsp" - hypersonic projectile ammunition__
+"clmp" - cling mine projectile ammunition__
+"nnt" - nanobot tracker ammunition__
+"blnd" - blinder round ammunition__
+"scrm" - screamer round ammunition__
+"fgr" - firestarter gel round ammunition__
+"pst" - pulse stunner ammunition__
+"thrp" - thermite projectile ammunition__
+"hfrg" - high-frequency grenade ammunition__
+"smk" - smoke round ammunition__
+"dlt" - dazzler projectile ammunition__
+"glom" - glowing marker ammunition__
+"shk" - shockwave projectile ammunition__
+"neut" - neural neutralizer ammunition__
+"blst" - blast wave ammunition__
+"imob" - immobilizer round ammunition__
+"fld" - fluid dispersal round ammunition__
+"stlth" - stealth round ammunition__
+"armd" - armored penetrator ammunition__
+"rcn" - recon dart ammunition__
+"vxn" - vexen round ammunition__
+"dsrt" - disruptor dart ammunition__
+"ent" - entangler ammunition__
+"frpr" - fragmenting propellant ammunition__
+"vrfl" - vortex flare ammunition__
+"ltgr" - lethal gas round ammunition__
+"hptx" - hypnotic toxin ammunition__
+"dcrd" - decoy round ammunition__
+"infr" - infrared flare ammunition__
+"stmp" - stimulant dart ammunition__
+"cbr" - carbon rounds ammunition__
+"irl" - irradiated luminator ammunition__
+"spst" - spike stunner ammunition__
+"evp" - evaporation round ammunition__
+"mgpr" - magnetic pulse round ammunition__
+"chfl" - chemical flare ammunition__
+"stgr" - stasis grenade ammunition__
+"rtgr" - retarder gel round ammunition__
+"trst" - tracer stream ammunition__
+"dchm" - decontaminator round ammunition__
+"lrp" - light reflector projectile ammunition__
+"ntrl" - neutralizer capsule ammunition__
+"icsp" - incendiary spike ammunition__
+"prgx" - proximity explosive ammunition__
+"motr" - motion tracker ammunition__
+"stxm" - sleep toxin micro-dart ammunition__
+"flgr" - flash gel round ammunition__
+"dsbl" - disabler ammunition__
+"sgn" - signal round ammunition__
+"clnt" - coolant spray ammunition__
+"ngrc" - neural grenade ammunition__
+"ssp" - supersonic projectile ammunition__
+"strg" - stinger gel ammunition__
+"xtgr" - extinguisher round ammunition__
+"flxr" - flex restraint round ammunition__
+"mxnt" - maximum neutralizer ammunition__
+"brtn" - burst toxin ammunition__
+"chrp" - cryo high-retention projectile ammunition__
+"mdsr" - med spray round ammunition__
+"trgn" - trigger round ammunition__
+"deto" - detonator round ammunition__
+"prll" - paralysis dart ammunition__
+"stsh" - static shock ammunition__
+"mimc" - mimic decoy round ammunition__
+"aer" - aerosol dispersal ammunition__
+"sbrn" - subsonic burst round ammunition__
+"trcl" - tracking cluster ammunition__
+"cnf" - confusion round ammunition__
+"spps" - suppression round ammunition__
+"gstr" - gas tracker ammunition__
+"acgr" - acoustic grenade ammunition__
+"ftgr" - foaming toxin grenade ammunition__
+"nctl" - nano cloak ammunition__
+"bstr" - booster round ammunition__
+"emsn" - emission round ammunition__
+"sigj" - signal jammer ammunition__
+"pgrn" - propagation grenade ammunition__
+"emst" - electromagnetic stunner ammunition__
+"hnd" - handheld deployable ammunition__
+"vtbl" - variable target burst ammunition__
+"dclr" - decloaker round ammunition__
+"sntl" - sentinel dart ammunition__
+"fstr" - fast tracker ammunition__
+"rpls" - repulsor round ammunition__
+"lcgr" - light curtain grenade ammunition__
+"csgr" - cluster gas round ammunition__
+"chpr" - chemical penetrator ammunition__
+"spgr" - spore grenade ammunition__
+"vnmt" - venomous dart ammunition__
+"nmrr" - nanomachine repair round ammunition__
+"prxm" - proximity mine ammunition__
+"ntlx" - nerve toxin ammunition__
+"spdt" - speed enhancer dart ammunition__
+"xtgl" - extinguisher gel ammunition__
+"rspr" - respirator round ammunition__
+"mlsr" - molten slug round ammunition__
+"chfl" - chaff flare ammunition__
+"tflr" - taser flare ammunition__
+"ecrl" - electric rail round ammunition__
+"tmrc" - timer capsule ammunition__
+"irfx" - infrared explosive ammunition__
+"cntg" - contagion round ammunition__
+"rprr" - repeater round ammunition__
+"sbdr" - saboteur dart ammunition__
+"crmx" - ceramic shrapnel ammunition__
+"stpr" - stasis projectile ammunition__
+"spbx" - spike bomb explosive ammunition__
+"hdrp" - hardened projectile ammunition__
+"lngm" - long-range gas ammunition__
+"flxg" - flex gel ammunition__
+"mdtr" - med tracker ammunition__
+"splr" - spoiler disruption round ammunition__
+"lstr" - lethal stinger ammunition__
+"ntpl" - nano-plasma ammunition__
+"dsfl" - dispersal flare ammunition__
+"cmnc" - command node capsule ammunition__
+"rdsr" - radar suppression ammunition__
+"scfl" - scatter flare ammunition__
+"dstn" - destabilizer round ammunition__
+"gnmp" - gas nematocyst projectile ammunition__
+"mrlz" - micro laser ammunition__
+"xnrd" - xenon radiation ammunition__
+"tptl" - triple target load ammunition__
+"nke" - nuclear explosive ammunition__
+"blkh" - black hole generator ammunition__
+"vtxb" - vortex bomb ammunition__
+"fab" - fuel-air bomb ammunition__
+"lstm" - lightning storm projectile ammunition__
+"amt" - antimatter torpedo ammunition__
+"cyb" - citybuster ammunition__
+"sgrb" - singularity bomb ammunition__
+"sphr" - spherical devastator ammunition__
+"pmbb" - plasma burst bomb ammunition__
+"grvt" - gravity well ammunition__
+"flsm" - flash storm ammunition__
+"qntm" - quantum disruptor ammunition__
+"hrrc" - harmonic resonance cannon ammunition__
+"trmb" - tremor bomb ammunition__
+"dsrg" - disintegration ray ammunition__
+"ulnb" - ultranova bomb ammunition__
+"eltx" - electromagnetic lightning ammunition__
+"phtn" - photon emitter ammunition__
+"stel" - stellar pulse ammunition__
+"mgrd" - megaradiator ammunition__
+"nxrl" - neutron x-ray laser ammunition__
+"antm" - antimatter missile ammunition__
+"orbm" - orbital bombardment ammunition__
+"ctlc" - cataclysmic charge ammunition__
+"plsm" - plasma storm ammunition__
+"fshr" - fissure round ammunition__
+"hbyd" - hyper-baryon disruptor ammunition__
+"vlcr" - volcanic eruption ammunition__
+"strg" - star crusher ammunition__
+"mscn" - mass scanner ammunition__
+"phnx" - phoenix bomb ammunition__
+"xrfl" - x-ray flare ammunition__
+"infr" - inferno bomb ammunition__
+"bstr" - blaster array ammunition__
+"ctp" - catapult projectile ammunition__
+"prfx" - perfect storm generator ammunition__
+"plbl" - pulsar blast ammunition__
+"nbmb" - nebula bomb ammunition__
+"cmtp" - comet impact projectile ammunition__
+"spcl" - supernova capsule ammunition__
+"vltr" - volatile reactor ammunition__
+"dsr" - destructor ray ammunition__
+"nrgx" - energy collapse ammunition__
+"tsph" - temporal sphere ammunition__
+"ulst" - ultralightning strike ammunition__
+"drgn" - dragonfire bomb ammunition__
+"qcrk" - quark cracker ammunition__
+"gntx" - gigaton explosive ammunition__
+"hllb" - hellfire blast ammunition__
+"snp" - singularity pulse ammunition__
+"tnnr" - tunneler round ammunition__
+"avlk" - avalanche bomb ammunition__
+"nrx" - neutron radiation explosion ammunition__
+"mxvl" - max velocity impact ammunition__
+"srnd" - surrounding devastator ammunition__
+"grsr" - graviton surge ammunition__
+"fstb" - fusion storm bomb ammunition__
+"irsn" - ironsun burst ammunition__
+"lzrb" - laser bombardment ammunition__
+"tchb" - technoholocaust bomb ammunition__
+"btfr" - battlefield terraformer ammunition__
+"gdrg" - gamma disruptor grenade ammunition__
+"sxpl" - stellar explosion ammunition__
+"hrry" - hyper-reality ripple ammunition__
+"msmr" - meson missile ammunition__
+"ntcr" - nanite cascade ammunition__
+"splx" - spacetime flux ammunition__
+"drnx" - dark energy nexus ammunition__
+"bmbt" - bombardment torpedo ammunition__
+"fryb" - firestorm bomb ammunition__
+"mrgt" - matter regenerator ammunition__
+"pstr" - positron storm ammunition__
+"hntx" - helionatrix explosive ammunition__
+"stnt" - starlight annihilator ammunition__
+"pssm" - pulsar smash ammunition__
+"mnstr" - moonshatterer ammunition__
+"gncr" - galaxy nuke ammunition__
+"tspx" - timespace explosive ammunition__
+"crct" - core reactor cataclysm ammunition__
+"nbln" - nebulon bomb ammunition__
+"flmr" - flamemeteor ammunition__
+"msnd" - megasonic detonator ammunition__
+"stgr" - starshatterer ammunition__
+"dimx" - dimensional breach ammunition__
+"prmx" - primordial explosive ammunition__
+"pntx" - planetary nexus ammunition__
+"glxb" - galactic bomb ammunition__
+"rcrs" - reconstructor ray ammunition__
+"vprx" - vaporizer explosive ammunition__
+"blkx" - blacklight bomb ammunition__
+"htxb" - hypernova bomb ammunition__
+"sntl" - sentinel launcher ammunition__
+"qndr" - quasar disruptor ammunition__
+"sdbm" - subatomic disassembler ammunition__
+"ntnm" - neutronium missile ammunition__
+"gmbl" - graviton bomb ammunition__
+"vrgx" - vertex grenade ammunition__
+"sphl" - spiral explosive ammunition__
+"nxrl" - nexus railgun ammunition__
+"grmn" - gravity manipulation round ammunition__
+"mgnt" - magneto round ammunition__
+"inrt" - inertia disruptor ammunition__
+"crbt" - coriolis burst ammunition__
+"gflt" - gyro flare ammunition__
+"sprn" - spindrift round ammunition__
+"frct" - friction spike ammunition__
+"grnt" - graviton net ammunition__
+"tqbx" - torque burst ammunition__
+"mrbl" - marbleizing projectile ammunition__
+"inrc" - inertia concentrator ammunition__
+"grsx" - graviton shock ammunition__
+"lgrn" - leviton grenade ammunition__
+"trsn" - torsion round ammunition__
+"mmpx" - momentum explosive ammunition__
+"dlfx" - deflector round ammunition__
+"elst" - elastomer round ammunition__
+"hvrx" - hover spike ammunition__
+"grdx" - gradient explosive ammunition__
+"strn" - strain round ammunition__
+"flxg" - flex gel projectile ammunition__
+"vtrl" - vortex recoil round ammunition__
+"spnr" - spinner round ammunition__
+"spfx" - spire flex ammunition__
+"impt" - impact modulator ammunition__
+"prlx" - parallax dart ammunition__
+"tnsp" - tensor pulse ammunition__
+"ggln" - graviton glue ammunition__
+"mxtp" - mixture torpedo ammunition__
+"cstr" - constrictor round ammunition__
+"cpst" - capacitor spike ammunition__
+"trpr" - tripper round ammunition__
+"inrc" - inertial crusher ammunition__
+"grst" - gravity stunner ammunition__
+"dsnt" - descent modulator ammunition__
+"trmn" - turbulence round ammunition__
+"eltn" - electromotive dart ammunition__
+"grfn" - graviton funnel ammunition__
+"spln" - spiral newton ammunition__
+"cmbx" - combustion flex ammunition__
+"trvx" - transverse projectile ammunition__
+"pstx" - piston explosive ammunition__
+"vrsc" - viscous round ammunition__
+"blsr" - blistering round ammunition__
+"mstr" - mass distribution ammunition__
+"prlx" - perplexer round ammunition__
+"vtrx" - vortex splitter ammunition__
+"mbst" - microburst ammunition__
+"invl" - involute round ammunition__
+"frcn" - friction converter ammunition__
+"scrx" - scourge round ammunition__
+"trcn" - trajectory constrictor ammunition__
+"gprx" - gravity proximity ammunition__
+"stfx" - strain flex ammunition__
+"nrds" - nucleus round ammunition__
+"fltr" - flutter dart ammunition__
+"mnvr" - maneuver round ammunition__
+"cspr" - cusp projector ammunition__
+"grbl" - graviball ammunition__
+"trgd" - trigger dart ammunition__
+"mpfl" - multi-phase flechette ammunition__
+"exsr" - exospheric round ammunition__
+"gfxr" - graviflexor ammunition__
+"elct" - electrocushion ammunition__
+"fcln" - facet line ammunition__
+"fmrx" - fermion round ammunition__
+"hblr" - hubble round ammunition__
+"prfx" - paraflex projectile ammunition__
+"mtrx" - matrix explosive ammunition__
+"plsx" - pulsar flux ammunition__
+"grpn" - graviton penetrator ammunition__
+"trfx" - triflex round ammunition__
+"sphr" - sphere impactor ammunition__
+"fnlt" - final torque ammunition__
+"mflx" - magnetic flux ammunition__
+"ngrd" - neogravitic dart ammunition__
+"bldn" - boulden round ammunition__
+"hlcn" - helicon round ammunition__
+"prsc" - prismatic round ammunition__
+"flnx" - fulminax ammunition__
+"spnl" - spindle round ammunition__
+"tqsn" - torque snare ammunition__
+"mbrn" - microbar round ammunition__
+"cphl" - cephal projector ammunition__
+"grvt" - gravitron dart ammunition__
+"spnr" - spin resonator ammunition__
+"dstx" - distortion explosive ammunition__
+"plcn" - polar constrictor ammunition__
+"mntr" - minotaur round ammunition__
+"hrbx" - harbinger round ammunition__
+"clcn" - cyclone round ammunition__
+"fltr" - fluctuator dart ammunition__
+"prcl" - particle dart ammunition__
+"gtrx" - gyrotronic round ammunition__
+"mrfx" - morphic explosive ammunition__
+"thrn" - throne dart ammunition__
+"sprt" - spirit round ammunition__
+"vctr" - vector round ammunition__
+"cnvr" - convergent projectile ammunition__
+"flxn" - fluxion dart ammunition__
+"oxd" - oxidizer round ammunition__
+"acd" - acidic capsule ammunition__
+"bas" - basic dart ammunition__
+"cmb" - combustion round ammunition__
+"cryo" - cryogenic dart ammunition__
+"frmn" - fermenator projectile ammunition__
+"slvn" - solvent round ammunition__
+"alcn" - alkaline capsule ammunition__
+"rdx" - redox dart ammunition__
+"prcl" - perchlorate round ammunition__
+"clrn" - chlorine gas capsule ammunition__
+"flc" - fluoride capsule ammunition__
+"oxgn" - oxygen burst ammunition__
+"prmn" - pyrophoric munitions ammunition__
+"hydr" - hydrolysis round ammunition__
+"carb" - carboxylator round ammunition__
+"ntro" - nitro round ammunition__
+"srfx" - surfactant dart ammunition__
+"pcrd" - peroxide round ammunition__
+"amnx" - ammonia capsule ammunition__
+"carb" - carbonic dart ammunition__
+"phsp" - phosphorus projectile ammunition__
+"chlr" - chloroform capsule ammunition__
+"slph" - sulphuric burst ammunition__
+"estr" - ester round ammunition__
+"amin" - amino dart ammunition__
+"adns" - adenosine capsule ammunition__
+"cata" - catalyst round ammunition__
+"inh" - inhibitor dart ammunition__
+"cblm" - cobalamin projectile ammunition__
+"nitr" - nitrile capsule ammunition__
+"pero" - peroxide dart ammunition__
+"sfrx" - sulfurex round ammunition__
+"enzy" - enzyme dart ammunition__
+"phtl" - phthalate round ammunition__
+"mtcn" - metacrylate capsule ammunition__
+"orgn" - organic dart ammunition__
+"insn" - insulin projectile ammunition__
+"acyl" - acyl dart ammunition__
+"ctns" - cetane capsule ammunition__
+"adpt" - adaptogen round ammunition__
+"rnts" - reactive nitrogen species ammunition__
+"hydn" - hydronium round ammunition__
+"carb" - carbide projectile ammunition__
+"ethr" - ether dart ammunition__
+"ptsc" - photosensitive capsule ammunition__
+"slsh" - salicylic round ammunition__
+"crls" - carbolic acid dart ammunition__
+"bthl" - butyl capsule ammunition__
+"dmth" - dimethyl round ammunition__
+"alky" - alkylator dart ammunition__
+"enhc" - enhancer capsule ammunition__
+"bflm" - buffer alkaline mixture ammunition__
+"chm" - chemonator round ammunition__
+"thmr" - thermite round ammunition__
+"nclr" - neutrino clusters ammunition__
+"frnf" - furanofuran projectile ammunition__
+"alcn" - alkanide dart ammunition__
+"bzn" - benzene capsule ammunition__
+"rscl" - resorcinol round ammunition__
+"sthr" - strychnine dart ammunition__
+"mpdn" - methanopterin capsule ammunition__
+"epxy" - epoxy dart ammunition__
+"phtn" - phosphatase projectile ammunition__
+"ptro" - petroleum round ammunition__
+"xyln" - xylene dart ammunition__
+"metl" - metalloid capsule ammunition__
+"crbn" - carbonite dart ammunition__
+"hmbr" - hemoglobin round ammunition__
+"pxdt" - phenoxydiacetate ammunition__
+"dscl" - desiccant capsule ammunition__
+"cmnt" - cementite dart ammunition__
+"thcn" - thiocyanate round ammunition__
+"lysd" - lysogenic dart ammunition__
+"prst" - prostatic capsule ammunition__
+"scnt" - silica nitrate round ammunition__
+"alde" - aldehyde dart ammunition__
+"hlgc" - halogen capsule ammunition__
+"cyan" - cyanide dart ammunition__
+"prcl" - perchlorate round ammunition__
+"oxdc" - oxidative catalyst ammunition__
+"hcyn" - hydrocyanic capsule ammunition__
+"cycl" - cyclohexane round ammunition__
+"alch" - alcohol dart ammunition__
+"flvn" - flavonoid capsule ammunition__
+"bchm" - biochemical round ammunition__
+"nphn" - naphthalene dart ammunition__
+"plmr" - polymer projectile ammunition__
+"intr" - intercalator capsule ammunition__
+"bcry" - biocrystal dart ammunition__
+"thyd" - thiohydroxy round ammunition__
+"ethn" - ethanol dart ammunition__
+"fasn" - fatty acid capsule ammunition__
+"plcn" - polycarbon round ammunition__
+"cstr" - constrictor dart ammunition__
+"mlkd" - malachite capsule ammunition__
+"splr" - splice round ammunition__
+"cnmn" - contaminant dart ammunition__
+"hmgn" - hemoglobin capsule ammunition__
+"pbcl" - pseudobact capsule ammunition__
+"ew" - electronic warfare round ammunition__
+"ecm" - electronic counter measure round ammunition__
+"eccm" - electronic counter-counter measure round ammunition__
+"jam" - jammer round ammunition__
+"flrb" - fireball bullet ammunition__
+"icbr" - ice barrage round ammunition__
+"ltnr" - lightning bolt ammunition__
+"shld" - shield spell round ammunition__
+"tlmk" - telekinesis round ammunition__
+"htch" - healing touch ammunition__
+"frzb" - freeze blast ammunition__
+"blnk" - blink shot ammunition__
+"tele" - teleportation round ammunition__
+"invs" - invisibility round ammunition__
+"arcb" - arcane blast round ammunition__
+"mgcl" - magic missile round ammunition__
+"entg" - entangle round ammunition__
+"sptr" - spectral shot ammunition__
+"elms" - elemental sphere round ammunition__
+"mind" - mind control dart ammunition__
+"cmtp" - comet strike blast ammunition__
+"dstb" - dispel bullet ammunition__
+"flms" - flame strike blast ammunition__
+"trnr" - transformation round ammunition__
+"wthr" - weather control shot ammunition__
+"clrc" - clairvoyance round ammunition__
+"drkb" - dark bolt round ammunition__
+"hlbr" - holy burst round ammunition__
+"grms" - grimoire spell ammunition__
+"chrn" - chronosphere round ammunition__
+"gntb" - giant's strength bullet ammunition__
+"phnx" - phoenix flame ammunition__
+"sumn" - summoning shot ammunition__
+"cmpn" - comprehend languages burst ammunition__
+"msmr" - miasma round ammunition__
+"stht" - stone to flesh bullet ammunition__
+"lght" - light beam round ammunition__
+"shdw" - shadow walk round ammunition__
+"vamp" - vampiric touch round ammunition__
+"drds" - dragon's breath round ammunition__
+"mntl" - mental domination round ammunition__
+"phss" - phase shift round ammunition__
+"spck" - spectral knife round ammunition__
+"smnr" - summoner's call round ammunition__
+"frgs" - firestorm grenade round ammunition__
+"arcn" - arcane nova round ammunition__
+"blss" - blessed bullet ammunition__
+"frym" - fairy mist round ammunition__
+"grvm" - gravity manipulation round ammunition__
+"alch" - alchemist's fire round ammunition__
+"clnt" - clone round ammunition__
+"drds" - druid's call shot ammunition__
+"tmpp" - temporal paradox round ammunition__
+"elmn" - elemental fury round ammunition__
+"wthb" - witch bolt ammunition__
+"snwr" - snowstorm round ammunition__
+"glmr" - glamour bullet ammunition__
+"hrmn" - harmonize round ammunition__
+"trsr" - transmute stone round ammunition__
+"wrtp" - warp shot ammunition__
+"dmnc" - demonic burst shot ammunition__
+"sptn" - spartan's rage ammunition__
+"bstn" - beast nature blast ammunition__
+"trnc" - trance shot ammunition__
+"glph" - glyph bullet ammunition__
+"sntm" - sanctum round ammunition__
+"chrb" - charbolt round ammunition__
+"abyr" - abyssal burst ammunition__
+"snrb" - sinister bolt ammunition__
+"angl" - angelic wrath shot ammunition__
+"gnst" - ghostly visage blast ammunition__
+"plgt" - plague bolt ammunition__
+"hzrd" - hazardous shot ammunition__
+"mncl" - mana circle shot ammunition__
+"lcky" - lucky shot ammunition__
+"ench" - enchantress' kiss round ammunition__
+"frcg" - force cage bullet ammunition__
+"smpr" - smite projectile ammunition__
+"trck" - trickster's round ammunition__
+"sprl" - spiral magic round ammunition__
+"insn" - insanity dart ammunition__
+"myst" - mystical blast ammunition__
+"astr" - astral projection shot ammunition__
+"rfgn" - reforge bullet ammunition__
+"sprd" - spirit dart ammunition__
+"psnc" - psionic shot ammunition__
+"eldr" - eldritch blast ammunition__
+"tmbm" - tombstone round ammunition__
+"hrrc" - horrific visage blast ammunition__
+"ptfy" - petrify dart ammunition__
+"sprz" - sparkle ray bullet ammunition__
+"sths" - synthesis round ammunition__
+"cnjr" - conjure flame blast ammunition__
+"mstr" - monster summon shot ammunition__
+"rdnc" - radiance dart ammunition__
+"rspr" - respite bullet ammunition__
+"fgrn" - forgotten round ammunition__
+"cstr" - castor's bolt round ammunition__
+"lvtr" - levitation round ammunition__
+"mscl" - muscle burst round ammunition__
+"stlr" - stellar blast round ammunition__
+"sltp" - slumber dart ammunition__
+"frgc" - forge cannon round ammunition__
+"infc" - inferno capsule round ammunition__
+"lvrn" - lover's arrow shot ammunition__

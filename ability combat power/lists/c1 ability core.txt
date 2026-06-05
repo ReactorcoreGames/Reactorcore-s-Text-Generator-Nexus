@@ -1,0 +1,6057 @@
+attack__
+rampage__
+assault__
+invasion__
+stampede__
+devastation__
+destruction__
+catastrophe__
+annihilation__
+havoc__
+chaos__
+terror__
+slaughter__
+carnage__
+massacre__
+onslaught__
+siege__
+plunder__
+pillage__
+ravage__
+overrun__
+swarm__
+infestation__
+corruption__
+menace__
+menacing__
+dread__
+fear__
+horror__
+panic__
+frenzy__
+uprising__
+rebellion__
+insurrection__
+subjugation__
+oppression__
+doom__
+calamity__
+wreckage__
+demolition__
+collapse__
+obliteration__
+ruin__
+subversion__
+extermination__
+eradication__
+extinction__
+decimation__
+despoilment__
+desecration__
+degradation__
+deformation__
+mutiny__
+revolt__
+incursion__
+aggression__
+hostility__
+encroachment__
+violation__
+intrusion__
+breach__
+breakthrough__
+tyranny__
+torture__
+affliction__
+agony__
+suffering__
+pain__
+grief__
+strife__
+conflict__
+combat__
+battle__
+war__
+warfare__
+skirmish__
+duel__
+fight__
+clash__
+fistfight__
+riot__
+melee__
+brawl__
+fisticuffs__
+encounter__
+engagement__
+confrontation__
+fracas__
+altercation__
+quarrel__
+dispute__
+scuffle__
+scrimmage__
+scrap__
+tussle__
+set-to__
+engulf__
+overpower__
+subdue__
+squelch__
+suppress__
+eliminate__
+neutralize__
+terminate__
+execute__
+butcher__
+dispatch__
+maim__
+injure__
+wound__
+hurt__
+impale__
+stab__
+slash__
+slice__
+eviscerate__
+disembowel__
+gore__
+crush__
+smash__
+bash__
+bludgeon__
+pulverize__
+pummel__
+strike__
+hit__
+beat__
+pound__
+thrash__
+lash__
+whip__
+flog__
+kick__
+punch__
+choke__
+strangle__
+suffocate__
+drown__
+burn__
+incinerate__
+scorch__
+fry__
+roast__
+blaze__
+ignite__
+explode__
+detonate__
+blast__
+shatter__
+fragment__
+splinter__
+disintegrate__
+annihilate__
+eradicate__
+exterminate__
+abolish__
+destroy__
+wreck__
+sunder__
+tear__
+rip__
+shred__
+mangle__
+mutilate__
+disfigure__
+deface__
+deform__
+mar__
+scar__
+incapacitate__
+cripple__
+debilitate__
+disable__
+immobilize__
+paralyze__
+freeze__
+petrify__
+terrify__
+horrify__
+scare__
+frighten__
+unnerve__
+startle__
+shock__
+astonish__
+astound__
+stun__
+bewilder__
+confuse__
+puzzle__
+perplex__
+baffle__
+mystify__
+confound__
+overwhelm__
+overcome__
+inundate__
+swamp__
+deluge__
+flood__
+engorge__
+submerge__
+subvert__
+undermine__
+sabotage__
+ransack__
+loot__
+sack__
+raid__
+devour__
+consume__
+gorge__
+gobble__
+ingest__
+absorb__
+assimilate__
+upheaval__
+cataclysm__
+apocalypse__
+oblivion__
+armageddon__
+rage__
+mayhem__
+ravaging__
+scourge__
+blight__
+offensive__
+crusade__
+holy war__
+jihad__
+pogrom__
+purge__
+ethnic cleansing__
+genocide__
+holocaust__
+depopulation__
+human sacrifice__
+ritualistic killing__
+death cult__
+cult of destruction__
+doomsday cult__
+nihilistic fervor__
+cosmic horror__
+existential dread__
+deicide__
+regicide__
+parricide__
+fratricide__
+filicide__
+matricide__
+patricide__
+infanticide__
+xenocide__
+biocide__
+ecocide__
+omnicide__
+terracide__
+profanation__
+defilement__
+blasphemy__
+sacrilege__
+abomination__
+miasma__
+contamination__
+toxification__
+venom__
+bane__
+torment__
+anguish__
+tribulation__
+pestilence__
+plague__
+pandemic__
+contagion__
+viroid__
+zymosis__
+feculence__
+foulness__
+squalor__
+putrescence__
+nidus__
+purgation__
+thundering__
+stampeding__
+trampling__
+marauding__
+pillaging__
+plundering__
+ransacking__
+razing__
+immolation__
+conflagration__
+inferno__
+scratch__
+dent__
+nick__
+chip__
+crack__
+scrape__
+abrasion__
+scuff__
+snag__
+discoloration__
+staining__
+blemish__
+marring__
+marking__
+spotting__
+corrosion__
+oxidation__
+weathering__
+aging__
+fading__
+wearing__
+wearing away__
+worn out__
+break__
+fracture__
+rupture__
+puncture__
+perforation__
+split__
+crater__
+crease__
+bend__
+warp__
+distortion__
+disfigurement__
+mangling__
+misshapen__
+crooked__
+lopsided__
+asymmetrical__
+impairment__
+malfunction__
+glitch__
+error__
+defect__
+irregularity__
+demolish__
+dismantle__
+obliterate__
+devastate__
+ruination__
+rubble__
+debris__
+catastrophic failure__
+complete destruction__
+irreparable damage__
+unsalvageable__
+beyond repair__
+unusable__
+unserviceable__
+defunct__
+inoperable__
+nonfunctional__
+unworkable__
+energy blast__
+laser beam__
+explosion__
+muzzle flash__
+particle trail__
+tracer streak__
+thermal glow__
+plasma burst__
+fireball__
+shockwave__
+electromagnetic pulse__
+spark shower__
+smoke cloud__
+incendiary burst__
+flashbang__
+radiant flare__
+ember drift__
+lightning strike__
+ion beam__
+arc flash__
+napalm wave__
+photon blast__
+pyroclastic surge__
+chromatic flash__
+kinetic pulse__
+radiant pulse__
+luminescent trail__
+radiant surge__
+blinding ray__
+volcanic eruption__
+comet tail__
+vapor trail__
+streaking comet__
+heat wave__
+fiery arc__
+radiant cascade__
+light burst__
+spark flare__
+radiant eruption__
+luminous burst__
+thermal pulse__
+photon surge__
+radiant trail__
+glimmer ray__
+blazing beam__
+dazzle burst__
+energy stream__
+light cascade__
+glowing arc__
+scintillant streak__
+coruscating beam__
+bright pulse__
+nova burst__
+luminous wave__
+flare trail__
+spark streak__
+thermal flash__
+glistening pulse__
+shimmering trail__
+blazing streak__
+luminous ray__
+illuminating pulse__
+radiant spark__
+incandescent burst__
+energy ripple__
+spark trail__
+radiant stream__
+smoke plume__
+dust cloud__
+dirt spray__
+mud splash__
+water splash__
+bullet impact__
+ricochet spark__
+shrapnel burst__
+debris cloud__
+shock dust__
+flame burst__
+gunpowder flash__
+ember spark__
+impact puff__
+heat haze__
+steam jet__
+shell casing ejection__
+sand scatter__
+gravel spray__
+blast wave__
+cartridge ejection__
+ricochet trail__
+spark scatter__
+blast flare__
+grit blast__
+water mist__
+smoke wisp__
+explosion debris__
+concussion wave__
+impact scatter__
+impact crater__
+flame jet__
+ash cloud__
+shock spark__
+scorch mark__
+heat ripple__
+rubble scatter__
+blazing ember__
+soot plume__
+gunfire spark__
+barrel smoke__
+explosion flash__
+propellant trail__
+impact dust__
+bullet whiz__
+fragmentation burst__
+ricochet flash__
+blast debris__
+ignition flare__
+flame tongue__
+firestorm glow__
+impact shimmer__
+fragment spark__
+kinetic scatter__
+flame surge__
+blistering flash__
+thermal flicker__
+fire streak__
+radiant ember__
+detonation glow__
+muzzle smoke__
+fireball flash__
+hot debris__
+incendiary flash__
+burning trail__
+impact spray__
+radiant flicker__
+blast flicker__
+pyro burst__
+shattered shrapnel__
+ember cloud__
+glowing shards__
+smoke tendrils__
+dust swirl__
+bullet burst__
+incendiary spark__
+rapid flash__
+ballistic trace__
+detonation spark__
+pulverized dust__
+radiant blaze__
+spark burst__
+vapor flash__
+fiery streak__
+fragment flash__
+gunfire blaze__
+ignition spark__
+flaring ember__
+flame flash__
+tire smoke__
+mud splat__
+gravel kickup__
+skid mark__
+engine backfire__
+exhaust plume__
+tire burnout__
+road dust__
+mud trail__
+wheel spray__
+ground shockwave__
+dirt cloud__
+oil slick__
+radiator steam__
+brake light glare__
+vehicle flare__
+suspension bounce__
+track marks__
+road debris__
+tail light glow__
+chassis spark__
+overheat smoke__
+impact dent__
+underbody flash__
+radiator hiss__
+exhaust flame__
+headlight beam__
+wheel skid__
+fuel spill__
+engine glow__
+axle spark__
+brake dust__
+tire shred__
+mud flare__
+rim flash__
+hubcap glint__
+fender spark__
+overturn dust__
+shock absorption__
+gravel scatter__
+headlight glint__
+radiator drip__
+suspension creak__
+skid smoke__
+chassis dust__
+axle drip__
+road ripple__
+engine pulse__
+exhaust pop__
+wheel sizzle__
+tailpipe spark__
+windshield glare__
+mud spray__
+headlamp flicker__
+bumper dent__
+tire squirm__
+radiator burst__
+ground ripple__
+jet stream__
+wingtip vortices__
+afterburner glow__
+vapor cone__
+contrail__
+aerial burst__
+propeller wash__
+flare burst__
+wing glint__
+engine smoke__
+aileron flutter__
+rocket trail__
+rotor wash__
+cloud penetration__
+turbulence wake__
+canopy reflection__
+fuselage glint__
+missile trail__
+bomb burst__
+chaff dispersion__
+jet wash__
+airburst flash__
+altitude dust__
+airfoil flash__
+shock collar__
+sky bloom__
+rotor spark__
+airframe shimmer__
+vertical burst__
+sonic boom__
+parachute deployment__
+heat distortion__
+air ripple__
+wing flash__
+propeller glint__
+rudder spark__
+missile exhaust__
+airburst flare__
+jet exhaust__
+contrail burst__
+aerial spark__
+navigation light glow__
+wing streak__
+radar echo__
+turbulence spark__
+heat signature__
+aerial ripple__
+propeller spark__
+wingtip glare__
+engine flare__
+helicopter downdraft__
+fuselage flash__
+canopy glare__
+supersonic shockwave__
+high-altitude trail__
+air-to-air flare__
+cockpit reflection__
+flight path ripple__
+thrust glare__
+missile flash__
+ejection smoke__
+engine vapor__
+tail fin spark__
+midair burst__
+aerodynamic flicker__
+horizon glare__
+flight trail__
+wake trail__
+bow wave__
+spray plume__
+water displacement__
+wake ripple__
+foam crest__
+hull splash__
+sea spray__
+submarine periscope ripple__
+torpedo trail__
+surface foam__
+rudder wake__
+depth charge burst__
+water plume__
+wave crest__
+anchor splash__
+stern wave__
+hull wake__
+buoyancy ripple__
+hydroplane spray__
+surf break__
+keel line__
+bilge discharge__
+oil slick glare__
+ship roll wake__
+underwater bubble trail__
+bow spray__
+wave surge__
+rudder flutter__
+torpedo wake__
+subsurface ripple__
+bow splash__
+stern spray__
+hull reflection__
+eddying current__
+water jet__
+turbulent wake__
+sonar ping glare__
+foam streak__
+rocket plume__
+booster separation__
+thruster glow__
+solar panel glint__
+orbital debris__
+reentry trail__
+spacecraft reorientation__
+docking maneuver__
+satellite flare__
+earthshine__
+solar array deployment__
+micrometeoroid impact__
+ion engine glare__
+solar reflection__
+orbital maneuver__
+antenna deployment__
+space debris cloud__
+rocket stage separation__
+satellite drift__
+reaction wheel spin__
+solar sail deployment__
+thruster burn__
+orbital insertion__
+sun glint__
+stellar occultation__
+plasma trail__
+docking flash__
+stellar flare__
+orbital adjustment__
+radar cross section__
+atmospheric entry glow__
+umbilical release__
+translational thrust__
+orbital decay__
+spacecraft rotation__
+solar array rotation__
+gravitational lensing__
+ion thrust glare__
+spacecraft roll__
+reaction blast plume__
+starlight reflection__
+celestial occultation__
+space station glint__
+orbital sunset__
+orbital sunrise__
+spacecraft spin__
+lunar transit__
+spacecraft tumble__
+solar panel rotation__
+asteroid impact flash__
+earthshine glare__
+satellite deployment__
+star tracker flash__
+lunar eclipse__
+solar eclipse__
+spacecraft yaw__
+spacecraft pitch__
+lunar reflection__
+solar flare reflection__
+orbital plane change__
+spacecraft translation__
+lunar surface glint__
+spacecraft dither__
+spacecraft thrust vectoring__
+lunar regolith scatter__
+solar probe maneuver__
+solar wind interaction__
+lunar dust plume__
+gunshot wound__
+bullet hole__
+bullet holes__
+burn marks__
+blast craters__
+metal debris__
+ash piles__
+skid marks__
+shrapnel scars__
+oil stains__
+rust patches__
+dents__
+scratches__
+cracks__
+fractures__
+splinters__
+chips__
+scorch marks__
+soot deposits__
+melted spots__
+warped metal__
+shattered glass__
+punctures__
+tears__
+rips__
+gouges__
+abrasions__
+water damage__
+mold spots__
+rot patches__
+erosion marks__
+potholes__
+frost damage__
+hail dents__
+lightning scars__
+wind-blown debris__
+flood lines__
+mud splatters__
+graffiti__
+paint chips__
+stains__
+peeling paint__
+grease marks__
+tire tracks__
+impact craters__
+collision dents__
+bent frames__
+broken hinges__
+smashed headlights__
+crumpled fenders__
+acid burns__
+chemical spills__
+radiation marks__
+biohazard residue__
+blood stains__
+slash marks__
+bullet ricochets__
+shockwave ripples__
+grenade fragments__
+missile impact sites__
+bomb scorches__
+arson blackening__
+earthquake cracks__
+landslide scars__
+tornado debris trails__
+hurricane wreckage__
+tsunami remnants__
+vandalism cuts__
+drill holes__
+saw marks__
+hammer dents__
+axe gashes__
+crowbar pries__
+blowtorch marks__
+blister__
+bloodstain__
+burn mark__
+char mark__
+cut__
+ding__
+duct tape__
+frayed edge__
+gouge__
+hole__
+indentation__
+ink stain__
+laceration__
+leak__
+mildew__
+mold__
+oil stain__
+rust spot__
+scab__
+scald mark__
+seam split__
+smudge__
+snap__
+soiling__
+splash of oil__
+spot__
+stain__
+stress mark__
+tarnish__
+watermark__
+wear__
+ash residue__
+bent corner__
+blood smear__
+boil mark__
+burn hole__
+chafing__
+charring__
+chemical burn__
+chip mark__
+claw mark__
+compression mark__
+crackle__
+crumple__
+curdling__
+curd mark__
+cut mark__
+depression__
+dilapidation__
+disfiguration__
+disintegration__
+drape tear__
+dried blood__
+drip mark__
+dust layer__
+efflorescence__
+erosion__
+etching__
+exposed wire__
+fade__
+fissure__
+fray__
+frostbite mark__
+gash__
+graze__
+grind mark__
+grime__
+hairline crack__
+heat mark__
+hinge crack__
+ink blot__
+lacquer chip__
+liquid spill__
+mark__
+mildew spot__
+nibble mark__
+nodule__
+notch__
+oil smear__
+paint chip__
+paint crack__
+patch__
+pit__
+plaster crack__
+pockmark__
+powder residue__
+pressure mark__
+pucker__
+pull__
+puncture mark__
+scald__
+score__
+scrunch__
+scrim__
+seam gap__
+shard__
+shear mark__
+singe mark__
+slit__
+smolder mark__
+soil__
+speck__
+speckle__
+splatter__
+spray mark__
+streak__
+stretch mark__
+stress crack__
+strike mark__
+taint__
+tatter__
+tarnish spot__
+tear mark__
+tinge__
+tooth mark__
+twist__
+web crack__
+wear mark__
+whack mark__
+wrench mark__
+acid burn__
+air bubble__
+algae growth__
+bent edge__
+blotch__
+buckle__
+bulge__
+burst__
+canker__
+cavity__
+chafe__
+chasm__
+chip off__
+clump__
+cold crack__
+compaction mark__
+compression fracture__
+crinkle__
+crumple mark__
+crust__
+damage mark__
+deflation__
+dimple__
+douse mark__
+dust coating__
+dust mark__
+efflorescent bloom__
+flake__
+flaw__
+flaw mark__
+flimsy spot__
+fluctuation mark__
+fracture line__
+fragmentation__
+frost crack__
+fuzz__
+gnarled mark__
+gouge mark__
+graze mark__
+grind__
+hairline fracture__
+heat crack__
+hinge tear__
+hole puncture__
+ink mark__
+jagged edge__
+lint__
+mar mark__
+mash__
+microcrack__
+mold stain__
+mottle__
+muck__
+murk__
+nick mark__
+oil leak__
+oil mark__
+overlap tear__
+oxidation mark__
+patch mark__
+peel__
+pinch mark__
+pit mark__
+plaster flake__
+pocket__
+powder mark__
+pressure dent__
+prick__
+pull mark__
+pulp__
+puncture hole__
+ragged edge__
+rasp mark__
+resin stain__
+ripple__
+rip mark__
+rust patch__
+sand mark__
+saw mark__
+scratch mark__
+scrub mark__
+shatter mark__
+shear__
+sheer crack__
+shiver mark__
+shrink mark__
+shred mark__
+singe__
+slit mark__
+smear__
+smudge mark__
+snap mark__
+soil mark__
+speck mark__
+splice__
+split mark__
+spray__
+squash mark__
+stain mark__
+stress line__
+stretch__
+strip__
+stubble__
+sunder mark__
+surface crack__
+swell__
+tarnish mark__
+tarnish streak__
+tear streak__
+tear trace__
+temperature crack__
+thread pull__
+thump mark__
+thunder crack__
+tooth nick__
+torn edge__
+torn fiber__
+torn seam__
+torn thread__
+trace__
+tug mark__
+twist mark__
+underlay crack__
+uneven edge__
+vein__
+warp mark__
+warp streak__
+water blotch__
+water mark__
+weather crack__
+weld mark__
+whip mark__
+wire nick__
+wobble mark__
+wrinkle__
+wrinkle mark__
+claw scratches__
+bite marks__
+gnaw marks__
+trampled areas__
+scuff marks__
+scrape marks__
+charred remains__
+smoldering ruins__
+demolition rubble__
+debris fields__
+wreckage sites__
+impact zones__
+blast radii__
+shattered stonework__
+collapsed structures__
+toppled monuments__
+buckled pavement__
+sinkholes__
+subsidence cracks__
+crumbling masonry__
+eroded surfaces__
+tarnished metals__
+faded colors__
+worn treads__
+frayed ropes__
+snapped cables__
+broken chains__
+severed lines__
+ruptured pipes__
+leaking fluids__
+contamination zones__
+toxic spills__
+radioactive hotspots__
+biochemical residues__
+viral infections__
+fungal growths__
+termite damage__
+rodent gnawing__
+insect borings__
+parasite infestations__
+weed overgrowth__
+algal blooms__
+lichen growth__
+moss spread__
+barnacle encrustations__
+oxidation pitting__
+galvanic corrosion__
+crevice corrosion__
+microbial corrosion__
+fungal rot__
+mold stains__
+bacterial colonies__
+slime trails__
+spider webs__
+cocoon casings__
+guano puddles__
+feather debris__
+egg splatter__
+plant galls__
+rust fungus__
+scattered fur tufts__
+matted hair clumps__
+discarded carapaces__
+shed exoskeletons__
+small gnaw marks__
+large claw gashes__
+ragged bite wounds__
+oozing sap trails__
+withered leaves__
+dried leaf litter__
+decomposing detritus__
+rotting vegetation__
+putrid odors__
+fetid miasmas__
+viscous secretions__
+sticky residues__
+crusty encrustations__
+hardened resins__
+crystallized minerals__
+calcified deposits__
+petrified remains__
+desiccated husks__
+hollowed out rinds__
+pulpy masses__
+gelatinous blobs__
+visceral stains__
+rancid staining__
+decaying matter__
+feculent matter__
+organic wastes__
+putrescent buildups__
+noxious effluvia__
+malodorous vapors__
+septic reeks__
+rotten stenches__
+fibrous tangles__
+stringy mats__
+gossamer strands__
+spore dispersions__
+fungal blooms__
+mycelial networks__
+microbial patinas__
+bacterial films__
+algal scums__
+lichen crusts__
+bryophyte coverings__
+necromass accumulations__
+humic buildups__
+compost heaps__
+duff layers__
+loamy extrusions__
+peaty deposits__
+sargassum driftlines__
+beached wrack__
+decaying seaweed__
+washed up detritus__
+tidal debris fields__
+stranded marine life__
+desiccated carcasses__
+mummified remains__
+leathery husks__
+ossified skeletons__
+denuded bones__
+discarded molts__
+vacant shells__
+empty exuviae__
+abandoned nests__
+derelict hives__
+vacated burrows__
+dilapidated colonies__
+devastated ecosystems__
+corrosion pitting__
+oxidation scales__
+flaking paint__
+chipped enamel__
+frayed belts__
+warped panels__
+dented casings__
+stressed welds__
+cracked seams__
+split seals__
+punctured tanks__
+ruptured hydraulics__
+leaking lubricants__
+spilled solvents__
+chemical residues__
+radioactive contamination__
+radiation burns__
+melted components__
+scorched surfaces__
+thermal scarring__
+slagged metal__
+vitrified debris__
+impact fractures__
+sheared fasteners__
+severed piping__
+torn insulation__
+frayed wiring__
+stripped threads__
+cross-threaded fittings__
+galled cylinders__
+scored pistons__
+scuffed bearings__
+chewed gears__
+crystallized grease__
+sludge buildup__
+coagulated oils__
+sedimented tanks__
+encrusted plating__
+worn erosion__
+abrasive scoring__
+cavitation pitting__
+impingement damage__
+deformed shapes__
+buckled structures__
+crumpled frameworks__
+twisted girders__
+mangled railings__
+snapped joints__
+failed welds__
+cracked castings__
+fractured forgings__
+pulled rivets__
+detached panels__
+shredded insulation__
+embedded shrapnel__
+blast fragmentation__
+ballistic pitting__
+overpressure damage__
+concussive deformation__
+explosive spalling__
+shattered masonry__
+pulverized concrete__
+crushed rubble__
+demolition debris__
+toppled structures__
+collapsed buildings__
+crumbling infrastructure__
+breached containment__
+hazardous spills__
+toxic leakage__
+noxious emissions__
+radioactive plumes__
+reactor breaches__
+meltdown residues__
+electrical arcing__
+burned insulation__
+melted wiring__
+fused components__
+charred circuitry__
+plasma scoring__
+power surges__
+voltage spikes__
+short circuits__
+electrostatic discharges__
+electromagnetic pulses__
+system overloads__
+logic faults__
+program crashes__
+data corruption__
+network intrusions__
+malware infections__
+hacking damage__
+phishing exploits__
+ransomware attacks__
+industrial sabotage__
+machinery failures__
+bearing seizures__
+gear stripping__
+shaft misalignment__
+coupling failures__
+loose mountings__
+vibration damage__
+resonance fractures__
+fatigue cracking__
+stress corrosion__
+temperature excursions__
+thermal shocks__
+creep deformation__
+vacuum damage__
+outgassing residue__
+overspray accumulation__
+coating delamination__
+intergranular attacks__
+microbiologically induced corrosion__
+erosion-corrosion damage__
+flow-assisted corrosion__
+impingement attack__
+cavitation erosion__
+liquid droplet impingement__
+solid particle erosion__
+fretting damage__
+galling deterioration__
+adhesive wear__
+abrasive wear__
+gouging scratches__
+machining grooves__
+grinding marks__
+cutting scores__
+stamping defects__
+forming cracks__
+blanking shears__
+punching burrs__
+blanking slivers__
+scribing scratches__
+engraving marks__
+etching patterns__
+laser ablation__
+plasma cutting__
+water jet cutting__
+electric discharge machining__
+flame cutting__
+thermal lancing__
+plasma cut gashes__
+laser ablation pits__
+water jet erosion__
+oxy-fuel gouges__
+thermite slag__
+explosive shears__
+ballistic perforations__
+shrapnel pockmarks__
+overpressure deformations__
+collision fractures__
+dropped object dents__
+falling debris damage__
+crane crush zones__
+forklift impact sites__
+loading accidents__
+transit damage__
+rough handling marks__
+improper storage effects__
+long-term weathering__
+uv degradation__
+thermal cycling fatigue__
+freeze-thaw damage__
+wet-dry cycling__
+atmospheric corrosion__
+chemical attack__
+acid erosion__
+caustic exposures__
+alkaline damage__
+solvent interactions__
+paint strippers__
+degreaser residues__
+weld spatter__
+arc strikes__
+slag inclusions__
+undercutting__
+lack of fusion__
+porosity defects__
+weld cracking__
+heat affected zones__
+grinding burns__
+polishing grooves__
+buffing haze__
+sandblasting pitting__
+shot peening dimples__
+bead blasting roughness__
+grit blasting profiles__
+waterjet cutting trails__
+hydrodemolition scars__
+thermic lance gouges__
+stray current corrosion__
+dissimilar metal corrosion__
+dealloying corrosion__
+dezincification damage__
+knife-line attack__
+filiform corrosion__
+exfoliation corrosion__
+stress-assisted corrosion__
+hydrogen embrittlement__
+mercury embrittlement__
+liquid metal embrittlement__
+molten salt corrosion__
+hot corrosion attack__
+sulfidation corrosion__
+burned rubber__
+collision impacts__
+crumpled bodies__
+broken headlights__
+deployed airbags__
+wrinkled panels__
+caved-in roofs__
+accordioned sections__
+t-bone dents__
+sideswipe scrapes__
+rear-end crumpling__
+underride damage__
+rollover casualties__
+pothole fractures__
+curb scrapes__
+parking dings__
+door dents__
+hatchback dents__
+quarter panel creases__
+bumper scuffs__
+grille cracks__
+windshield chips__
+wiper scratches__
+paint scratches__
+clear coat peeling__
+road rash__
+truck dock scratches__
+loading scratches__
+tow hitch gouges__
+trailer hitch scuffs__
+pinstripe scratches__
+flipped vehicles__
+crushed chassis__
+tangled wreckage__
+scattered debris fields__
+sheared lampposts__
+toppled traffic signals__
+buckled guardrails__
+ripped road barriers__
+caved-in overpasses__
+collapsed bridges__
+derailed train cars__
+twisted railway tracks__
+jackknifed semi-trucks__
+overturned tractor-trailers__
+ruptured fuel tanks__
+burnt-out vehicle husks__
+charred interiors__
+melted dashboards__
+warped framework__
+tornado-tossed vehicles__
+hurricane debris__
+storm surge wreckage__
+flood-submerged cars__
+water damage stains__
+muddy sediment layers__
+sinkhole craters__
+shaken loose parts__
+structural twisting__
+military vehicle impacts__
+armor-piercing damage__
+ballistic penetrations__
+explosive residues__
+crater ejecta patterns__
+fragmentation scars__
+incendiary scorching__
+chemical agent residues__
+riot debris__
+looting aftermath__
+vandalism damage__
+sledgehammer impacts__
+crowbar pry marks__
+angle grinder gouges__
+catalytic converter thefts__
+battery terminal corrosion__
+abandoned vehicles__
+derelict transit__
+environmental overgrowth__
+nature reclamation__
+insect infestations__
+rodent nests__
+bird guano accumulation__
+fungal rot takeover__
+salvage yard stacking__
+wrecking yard impacts__
+demolition derby remains__
+chop shop evidence__
+char patterns__
+ash deposits__
+smoke stains__
+melted surfaces__
+cracked glass__
+burned debris__
+arc scoring__
+arcing pits__
+electrical burns__
+insulation charring__
+power surge damage__
+esp burns__
+freeze fractures__
+ice buildup__
+frost heaving__
+cryogenic embrittlement__
+condensation corrosion__
+heat discoloration__
+oxidation scaling__
+thermal deformation__
+stress cracks__
+temper embrittlement__
+soil/mud staining__
+mineral deposits__
+crystallization damage__
+concrete spalling__
+masonry crumbling__
+erosion scoring__
+airborne particulate__
+aeolian deposits__
+wind abrasion patterns__
+leading edge pitting__
+rust pitting__
+blistered paint__
+carbonized surfaces__
+flame licking patterns__
+scorched insulation__
+burnt electrical wiring__
+fiberglass melting__
+plastic distortion__
+fuel residues__
+plasma etching__
+discharge tracks__
+lightning attachments__
+dielectric breakdowns__
+electromagnet scoring__
+magnetic field fringing__
+frost wedging__
+ice lens formation__
+regelation restrictions__
+cryopumping effects__
+rime ice accretion__
+ablation plumes__
+case hardening__
+spheroidization__
+grain growth patterns__
+intermetallic spalling__
+molten drip patterns__
+slag accumulations__
+sedimentary deposits__
+avalanche erosion__
+landslide destruction__
+sinkhole subsidence__
+mudslide overburden__
+fault ruptures__
+sandblast scoring__
+leading edge erosion__
+surface pitting__
+deflected streaking__
+downdraft scour marks__
+snow drifting patterns__
+dezincification attack__
+mercury contamination__
+knife-line corrosion__
+mental scorching__
+psionic burns__
+thought erosion__
+mindfire scars__
+telekinetic impacts__
+biomorphic distortions__
+hypnotic fracturing__
+domination fissures__
+id ruptures__
+ego fragmentation__
+psyche shards__
+astral lacerations__
+ectoplasmic residues__
+phantasmal etchings__
+spectral corrosion__
+psychotronic pitting__
+noetic ablations__
+entropic decay__
+metaphysical disintegration__
+reality destabilization__
+dimensional bleeding__
+planar breaches__
+cosmic interference__
+quantum destabilization__
+probability erosion__
+potential scouring__
+chronal disruption__
+temporal distortions__
+retrocausal scarring__
+paradox fissures__
+existential rifts__
+bullet strikes__
+gunshot residues__
+overpressure ripples__
+shaped charge jets__
+kinetic penetrators__
+depleted uranium impacts__
+heat warhead residues__
+thermobaric scorching__
+fuel-air explosive damage__
+cluster munitions footprints__
+landmine aftermaths__
+ied remnants__
+booby trap marks__
+tripwire scoring__
+grenade shrapnel__
+rocket backblast__
+missile fragmentation__
+cannon shot pitting__
+autocannon impacts__
+tracer burn patterns__
+illumination flare residue__
+smoke grenade staining__
+chaff cloud scoring__
+radar burn streaks__
+laser pitting__
+directed energy scarring__
+microwave damage__
+emp disruption__
+cyber attack artifacts__
+network infiltration__
+drone munitions strikes__
+plasma rifle burns__
+particle beam lacerations__
+railgun perforations__
+coilgun craters__
+gauss rifle impacts__
+emp pulse arcing__
+ion weapon pitting__
+disruption field distortions__
+sonic weapon shockwaves__
+infrasonic tremor damage__
+nanodisruptor corrosion__
+nanite deconstructed areas__
+replicator overgrowth__
+bioweapon festering__
+mutagenic contamination__
+neutron particle strikes__
+antimatter annihilation craters__
+zero-point energy disruption__
+tachyon weapon rifts__
+chroniton destabilization__
+entropic decay zones__
+reality anchoring failures__
+akashic pattern corruption__
+wetware infection lesions__
+viral intrusion damage__
+malware data scrambling__
+cryptographic data rot__
+cyberbrain hacking trauma__
+neural disruption echoes__
+drip patterns__
+overspray buildup__
+paint stripper shadows__
+roller textures__
+brush strokes__
+airbrush misting__
+stencil bleeding__
+splatter patterns__
+coagulated pools__
+dried smears__
+handprints__
+arterial spray__
+serum stains__
+hemoglobin crusts__
+slick sheens__
+hydrocarbon rainbows__
+emulsion slicks__
+sludge buildups__
+grease streaks__
+fuel stains__
+dried pulp bits__
+fermentation odors__
+mold blooms__
+sugar crystallization__
+acid etching__
+caustic burns__
+solvent damage__
+dye staining__
+ink blotting__
+resin pooling__
+adhesive drippings__
+sap bleeding__
+sealant oozing__
+molten spills__
+slag splatters__
+mercury beading__
+radiological seepages__
+toxic leachates__
+atomic blast craters__
+radiation scorching__
+thermal pulse searing__
+fallout dusting__
+trinitite glassification__
+nuclear shadowing__
+atomized debris__
+residual radiation zones__
+mushroom cloud dispersal__
+fission product residues__
+spent fuel accumulations__
+criticality excursions__
+coolant leak staining__
+control rod degradation__
+neutron activation__
+decay product buildup__
+radon gas exposure__
+uranium hexafluoride leaks__
+blister agent burns__
+mustard gas lesions__
+chlorine gas irritation__
+phosgene lung damage__
+sarin nerve poisoning__
+vx residual sweating__
+hydrogen cyanide asphyxiation__
+phosgene oxime corrosion__
+lewisite burn scarring__
+sulfur mustard blistering__
+fire-related damages__
+fire scorch__
+flame blister__
+heat damage__
+soot mark__
+electricity-related damages__
+arc burn__
+electrical burn__
+electrical scorch__
+electric shock mark__
+electrocution mark__
+lightning burn__
+power surge mark__
+short circuit scorch__
+spark burn__
+static discharge mark__
+ice-related damages__
+freeze fracture__
+ice crystal mark__
+ice damage__
+icicle puncture__
+permafrost crack__
+rime mark__
+snow damage__
+thaw crack__
+heat-related damages__
+heat blister__
+heat deformation__
+heat stain__
+high-temperature warp__
+melting mark__
+overheat mark__
+radiant heat mark__
+thermal crack__
+cold-related damages__
+cold fracture__
+cold mark__
+ice mark__
+low-temperature warp__
+polar crack__
+refrigeration burn__
+subzero crack__
+winter crack__
+earth-related damages__
+clay crack__
+dirt mark__
+earth fissure__
+erosion mark__
+ground impact__
+landslide scar__
+mud stain__
+rock chip__
+stone scratch__
+wind-related damages__
+air erosion__
+breeze abrasion__
+cyclone damage__
+gale mark__
+hurricane scratch__
+sandblast mark__
+tornado damage__
+wind abrasion__
+wind burn__
+wind erosion__
+metal-related damages__
+alloy fatigue__
+corrosion mark__
+iron dent__
+metal chip__
+metal fatigue__
+metal gouge__
+oxidation spot__
+rust mark__
+steel scratch__
+aura burn__
+brainwave disruption mark__
+cerebral hemorrhage__
+clairvoyant imprint__
+confusion residue__
+cranial fracture__
+dream scar__
+empathic imprint__
+energy drain mark__
+hallucination trace__
+illusion fragment__
+kinetic force impact__
+levitation mark__
+mental assault mark__
+mind blast scar__
+mind control residue__
+mind crush mark__
+neural burn__
+neural disruption__
+paranoia mark__
+phantasm residue__
+psionic burn__
+psionic fracture__
+psychic backlash__
+psychic burn__
+psychic disruption__
+psychic feedback mark__
+psychic fracture__
+psychic imprint__
+psychic residue__
+psychokinetic crack__
+psychokinetic mark__
+psychokinetic scar__
+psychometric imprint__
+shadow scar__
+spirit scratch__
+telekinetic bruise__
+telekinetic impact__
+telekinetic mark__
+telepathic burn__
+telepathic scar__
+thought wound__
+vision disruption mark__
+augmentation failure__
+bioelectric burn__
+biohack scar__
+black market implant scar__
+circuit scorch__
+cybernetic malfunction__
+data corruption mark__
+digital fracture__
+electric pulse burn__
+energy field scorch__
+hacking trace__
+implant rejection mark__
+laser burn__
+neural interface scar__
+optical flash burn__
+overclocking mark__
+plasma scorch__
+power surge scar__
+prosthetic malfunction__
+reprogramming mark__
+sensory overload mark__
+signal interference mark__
+subdermal implant scar__
+synthetic skin tear__
+tech breach mark__
+tech degradation__
+tech scar__
+terminal scorch__
+virus residue__
+vr immersion damage__
+wrist__
+hip__
+foot__
+forearm__
+hand__
+shoulder__
+chest__
+back__
+head__
+neck__
+thigh__
+knee__
+shin__
+ankle__
+elbow__
+finger__
+palm__
+toe__
+spine__
+calf__
+upper arm__
+lower arm__
+abdomen__
+upper leg__
+lower leg__
+heatwave__
+drought__
+famine__
+nuclear accident__
+tornado__
+hurricane__
+cyclone__
+typhoon__
+twister__
+whirlwind__
+earthquake__
+tremor__
+seismic activity__
+meteor strike__
+asteroid impact__
+comet strike__
+doomsday__
+extinction event__
+mass extinction__
+firestorm__
+wildfire__
+bush fire__
+forest fire__
+lightning storm__
+thunderstorm__
+hail storm__
+ice storm__
+blizzard__
+snowstorm__
+avalanche__
+landslide__
+mudslide__
+rockslide__
+sinkhole__
+tsunami__
+tidal wave__
+volcanic ash__
+lava flow__
+pyroclastic flow__
+lahar__
+ion storm__
+superstorm__
+derecho__
+starvation__
+malnutrition__
+heat dome__
+cold wave__
+deep freeze__
+inundation__
+flash flood__
+monsoon__
+cloudburst__
+dam failure__
+levee breach__
+epidemic__
+outbreak__
+biological disaster__
+radiation leak__
+meltdown__
+oil spill__
+hazardous materials__
+industrial accident__
+structural failure__
+bridge collapse__
+building collapse__
+desertification__
+solar flare__
+sandstorm__
+hailstorm__
+severe thunderstorm__
+storm surge__
+nuclear disaster__
+chemical spill__
+supernova__
+gamma ray burst__
+dust storm__
+meteorological drought__
+glacial burst__
+limnic eruption__
+maelstrom__
+megatsunami__
+paleoflood__
+rogue wave__
+seaquake__
+submarine earthquake__
+tornado outbreak__
+weather bomb__
+windstorm__
+winter storm__
+microburst__
+downburst__
+polar vortex__
+firenado__
+fire whirl__
+geomagnetic storm__
+haboob__
+squall line__
+tropical cyclone__
+extraterrestrial impact__
+black swan event__
+cascading disaster__
+compound event__
+complex humanitarian emergency__
+crisis__
+disaster__
+washout__
+breakdown__
+pandemonium__
+unraveling__
+disruption__
+turmoil__
+trauma__
+emergency__
+critical incident__
+incident__
+accident__
+setback__
+blow__
+hell__
+trouble__
+hardship__
+misfortune__
+woe__
+distress__
+misery__
+adversity__
+sorrow__
+struggle__
+ordeal__
+black hole__
+rogue planet__
+alien invasion__
+rage virus__
+nanite swarm__
+grey goo__
+technological singularity__
+robotic uprising__
+cybernetic revolt__
+computer virus__
+electromagnetic pulse (emp)__
+coronal mass ejection__
+magnetar__
+quasar__
+wormhole__
+dimensional rift__
+space-time anomaly__
+planetkiller__
+death star__
+doomsday machine__
+dyson sphere__
+planet cracker__
+stellar collision__
+hypernova__
+big rip__
+false vacuum decay__
+cosmic entropy__
+heat death__
+acid rain__
+toxic smog__
+radiotoxic fallout__
+methane burst__
+anoxic event__
+impact winter__
+nuclear winter__
+volcanic winter__
+magnetic pole reversal__
+biodiveristy crisis__
+ecophagy__
+marine pollutant__
+insect apocalypse__
+fungal pandemic__
+botanical scourge__
+alien spores__
+microbial evolution__
+prion plague__
+parasitic infestation__
+cryptid scourge__
+celestial fire__
+purgatorial flames__
+colour out of space__
+antimatter explosion__
+strange matter__
+degenerate matter__
+naked singularity__
+quantum singularity__
+chronosynclastic infundibulum__
+reality failure__
+existential crisis__
+eschatonic singularity__
+omnicidal maniac__
+entropic cascade__
+chaos wave__
+forbidden knowledge__
+eldritch abomination__
+gibbering mouther__
+lich__
+mind flayer__
+beholder__
+aboleth__
+demogorgon__
+tarrasque__
+umbral blot__
+unliving__
+phyrexian plague__
+slivers__
+nephalim__
+planeswalker__
+scion__
+ravnica__
+fallen empires__
+time spiral__
+dark contingency__
+null moon__
+null spore__
+shadowmoor__
+perpetual night__
+worldwake__
+new phyrexia__
+xenosphere__
+phyrexian spread__
+stellar umbra__
+cosmic blaze__
+cosmic fissure__
+celestial convergence__
+antennae__
+tentacles__
+whiskers__
+mandibles__
+pincers__
+fangs__
+tusks__
+proboscis__
+snout__
+muzzle__
+beak__
+bill__
+crest__
+comb__
+wattle__
+spur__
+caruncle__
+casque__
+crown__
+coronet__
+plumes__
+aigrettes__
+elongated ears__
+tufted ears__
+pointed ears__
+long ears__
+drawn ears__
+extended ears__
+stretched ears__
+pendulous ears__
+drooping ears__
+flapping ears__
+hanging ears__
+lanky ears__
+prolonged ears__
+oversized ears__
+trailing ears__
+erectile ears__
+rabbit ears__
+donkey ears__
+hound ears__
+furred ears__
+plumed ears__
+tasseled ears__
+eared tufts__
+feathered ears__
+bristled ears__
+hairy ears__
+shaggy ears__
+lynx ears__
+bobcat ears__
+caracal ears__
+eared brushes__
+sharp ears__
+spiked ears__
+tapered ears__
+angular ears__
+tipped ears__
+acuter ears__
+fennec ears__
+fox ears__
+elf ears__
+cat ears__
+alert ears__
+pricked ears__
+perked ears__
+upright ears__
+keen ears__
+vulpine ears__
+eared points__
+triangular ears__
+spire ears__
+attentive ears__
+elevated ears__
+dragon ears__
+penis ears__
+vagina ears__
+frills__
+ruffs__
+cowls__
+waddles__
+wens__
+knobs__
+calcars__
+barbels__
+cirri__
+palps__
+chelicerae__
+pedipalps__
+antlers__
+horns__
+spines__
+scales__
+feathers__
+gills__
+eyestalks__
+glands__
+tubes__
+lures__
+sacs__
+quills__
+plates__
+shields__
+helmets__
+masks__
+visors__
+veils__
+bristles__
+tendrils__
+projections__
+ridges__
+growths__
+buds__
+protuberances__
+appendages__
+nodules__
+filaments__
+papillae__
+excrescences__
+spinules__
+crestlets__
+patches__
+membranes__
+gorgonians__
+circuli__
+blades__
+antheridia__
+clubbed antennae__
+lamellae__
+knurls__
+nubs__
+blisters__
+pustules__
+sprouts__
+flaps__
+flanges__
+jab punch__
+cross punch__
+hook punch__
+uppercut punch__
+overhand punch__
+backfist punch__
+hammerfist punch__
+superman punch__
+front kick__
+roundhouse kick__
+side kick__
+back kick__
+spinning back kick__
+axe kick__
+hook kick__
+crescent kick__
+push kick__
+heel kick__
+jump kick__
+knee strike__
+shin kick__
+low kick__
+high kick__
+body kick__
+horizontal elbow strike__
+vertical elbow strike__
+spinning elbow strike__
+downward elbow strike__
+upward elbow strike__
+clinch knee strike__
+jumping knee strike__
+side knee strike__
+front knee strike__
+double leg takedown grapple__
+single leg takedown grapple__
+body lock grapple__
+clinch grapple__
+collar tie grapple__
+underhook grapple__
+overhook grapple__
+arm drag grapple__
+rear naked choke grapple__
+guillotine choke grapple__
+triangle choke grapple__
+arm triangle choke grapple__
+kimura grapple__
+armbar grapple__
+omoplata grapple__
+ankle lock grapple__
+kneebar grapple__
+heel hook grapple__
+toe hold__
+hip throw__
+shoulder throw__
+leg sweep throw__
+scissor throw__
+fireman's carry throw__
+suplex throw__
+belly-to-belly suplex__
+belly-to-back suplex__
+head and arm throw__
+toss throw__
+trip throw__
+sacrifice throw__
+full nelson hold__
+half nelson hold__
+bear hug hold__
+chicken wing hold__
+crucifix hold__
+side control hold__
+mount hold__
+guard hold__
+north-south position hold__
+back mount hold__
+high block__
+low block__
+inside block__
+outside block__
+parry block__
+shield block__
+check block__
+deflection block__
+forearm block__
+elbow block__
+palm strike__
+knife hand strike__
+ridge hand strike__
+chop__
+backhand strike__
+forearm strike__
+headbutt__
+spear hand strike__
+tiger claw strike__
+backhand slap__
+open hand slap__
+body blow__
+power blow__
+power hit__
+quick hit__
+inside leg sweep__
+outside leg sweep__
+flying knee__
+flying elbow__
+dropkick__
+jump kick aerial attack__
+superman punch aerial attack__
+flying knee aerial attack__
+flying elbow aerial attack__
+dropkick aerial attack__
+jumping roundhouse kick__
+jumping side kick__
+jumping front kick__
+jumping back kick__
+jumping hook kick__
+jumping axe kick__
+jumping knee__
+jumping punch__
+jumping elbow__
+arm pull__
+leg pull__
+body pull__
+shove push__
+shoulder push__
+body push__
+wrestling double leg takedown__
+wrestling single leg takedown__
+wrestling sprawl__
+wrestling pin__
+wrestling cradle__
+wrestling bridge__
+wrestling reversal__
+wrestling escape__
+mandible__
+talon__
+fang__
+horn__
+tusk__
+quill__
+barb__
+pincer__
+claw__
+nail__
+ovipositor__
+tentacle__
+stinger__
+chela__
+carapace__
+rostrum__
+palp__
+pedipalp__
+flagellum__
+cephalic tentacle__
+siphon__
+radula__
+operculum__
+tube feet__
+antler__
+horn sheath__
+ivory tusk__
+trunk__
+jaws__
+gape__
+maw__
+gullet__
+throat__
+rictus__
+talons__
+harpoon-like appendages__
+lance-like mouthparts__
+rasping tongues__
+serrated jaws__
+shearing mandibles__
+ripping beaks__
+tearing claws__
+slashing tails__
+crushing pincers__
+impaling tusks__
+goring horns__
+disemboweling antlers__
+pharyngeal jaws__
+gnathobases__
+maxillipeds__
+retractable fangs__
+foldable stingers__
+expandable jaws__
+extensible tongues__
+protrusible venom ducts__
+autotomizable tails__
+ejectable spines__
+detachable quills__
+shedding dermal ossifications__
+sloughing keratinous structures__
+poison__
+toxin__
+nematocyst__
+neurotoxin__
+cytotoxin__
+hemotoxin__
+necrotoxin__
+myotoxin__
+cardiotoxin__
+ion channel toxin__
+enzymatic venom__
+coagulant__
+anticoagulant__
+cytolytic toxin__
+paralytic venom__
+envenomated hair__
+toxic secretion__
+toxic spray__
+virulent fluid__
+potent phytotoxin__
+venomous compound__
+paralytic secretion__
+neurotoxic saliva__
+hemorrhagic toxin__
+necrotic venom__
+dermonecrotic poison__
+cytotoxic venom__
+hepatotoxin__
+nephrotoxin__
+myonecrotic toxin__
+neuroparalytic toxin__
+acetylcholinesterase inhibitor__
+phospholipase a2 toxin__
+proteolytic venom component__
+procoagulant__
+platelet aggregator__
+ink__
+slime__
+irritant secretion__
+noxious spray__
+adhesive glue__
+repellent odor__
+chitinase__
+venom enzyme__
+digestive enzyme__
+proteolytic enzyme__
+lipolytic enzyme__
+silk__
+spider silk__
+gossamer__
+byssus__
+bee wax__
+ant acid__
+formic acid__
+propolis__
+honeydew__
+ant resin__
+spider web adhesive__
+paper pulp__
+fungal biomass__
+ant fungus__
+termite fungus__
+ambergris__
+castor__
+castoreum__
+hyraceum__
+musk__
+urushiol__
+phoratoxin__
+batrachotoxin__
+epibatidine__
+maitotoxin__
+palytoxin__
+tetrodotoxin__
+ciguatoxin__
+gonyautoxins__
+yessotoxins__
+cyanogenic glycosides__
+cardiac glycosides__
+bufadienolides__
+ouabain__
+calcicludine__
+plutonium__
+deltamethrin__
+allomone__
+kairomone__
+antimicrobial peptides__
+lectin__
+pheromone__
+bombykol__
+seducin__
+solenopsin__
+venom allergen__
+chitosan__
+quercetin__
+allantoin__
+bufotenine__
+serotonin__
+histamine__
+melittin__
+apamin__
+charybdotoxin__
+dracula toxin__
+crotamine__
+phospholipase b__
+hyaluronidase__
+l-amino acid oxidase__
+prophenoloxidase activators__
+quinone tanning__
+prussic acid__
+nicotine__
+strychnine__
+pyrrolizidine alkaloids__
+grayanotoxins__
+lolitrems__
+pleuromutilin__
+terpenoids__
+furanosesquiterpenes__
+biogenic amines__
+siderophores__
+azaspiracids__
+pinnatoxins__
+okadaic acid__
+ryanodine__
+imperacin__
+lingzhine__
+torreyanic acid__
+hypnotic displays__
+mimicry__
+camouflage__
+warning coloration__
+startling eyespots__
+repellent odors__
+irritant secretions__
+noxious sprays__
+adhesive glues__
+entangling silks__
+bioluminescent lures__
+sonic weapons__
+eversible oral appendages__
+aggressive posturing__
+threat displays__
+intimidating behaviors__
+bluff charges__
+distraction displays__
+startle patterns__
+motion dazzle camouflage__
+disruptive coloration__
+flash signatures__
+aposematic signals__
+pursuit deterrence signals__
+deflection behaviors__
+defenses against bat echolocation__
+clearing mazes with airborne molecules__
+stridulation__
+vibration signaling__
+percussive communication__
+ossified skin__
+bony plates__
+dermal armor__
+skeletal spikes__
+bony knobs__
+crystalline spikes__
+flint knapping edge__
+stone teeth__
+biting mouth__
+gnawing incisors__
+grinding molars__
+crushing jaws__
+suction cup mouth__
+serrated tongue__
+fleshy lure__
+chitinous edge__
+keratinous ridge__
+sclerotized plates__
+abdominal flaps__
+wing spikes__
+wing barbs__
+wing claws__
+wing scythes__
+wing blades__
+leg spikes__
+foot claws__
+foot spades__
+foot blades__
+elbow spikes__
+knee spikes__
+ankle spurs__
+tail spikes__
+tail clubs__
+tail blades__
+tail flails__
+caudal fins__
+thoracic spines__
+anal spines__
+prehensile tail__
+whip tail__
+razor tail__
+bony tail plates__
+arm spikes__
+wrist blades__
+forearm claws__
+humerus barbs__
+shoulder blades__
+clavicle spikes__
+cervical spikes__
+nuchal spikes__
+brow spikes__
+cheek spikes__
+labiomandibular spikes__
+cranial crest__
+frill spikes__
+occipital spikes__
+nasal horn__
+maxillary spikes__
+teeth plates__
+tooth prongs__
+lingual teeth__
+pharyngeal teeth__
+dermal denticles__
+eversible proboscis__
+hypodermic teeth__
+conical teeth__
+heterodont teeth__
+homodont teeth__
+placoid scales__
+ganoid scales__
+cycloid scales__
+ctenoid scales__
+scutes__
+osteoderms__
+spiked pads__
+bony protrusions__
+cartilaginous plates__
+osseous nodules__
+bony fringes__
+mace tail__
+serrated edge__
+chisel teeth__
+flensing teeth__
+piercing teeth__
+lacerating teeth__
+stripping teeth__
+grinding plates__
+filtering plates__
+filter feathers__
+venomous fangs__
+envenomated spines__
+toxic hair__
+poisoned quills__
+irritant hairs__
+stinging hair__
+noxious secretion__
+corrosive acid__
+blinding fluid__
+repellent spray__
+sticky resin__
+entangling glue__
+paralyzing web__
+constricting silk__
+digestive acids__
+pre-digestive enzymes__
+coagulating saliva__
+anticoagulant saliva__
+hemolytic venom__
+myolytic venom__
+envenomating tentacles__
+toxic mucus__
+bioluminescent poison__
+sonic shriek__
+infrasonic rumble__
+ultrasonic blast__
+seismic stomp__
+sudden flash__
+disorienting pattern__
+startle display__
+aggressive sound__
+mimicking sound__
+alarm call__
+distress cry__
+rattling scales__
+buzzing wings__
+clicking mandibles__
+whistling breath__
+throbbing gills__
+echolocation__
+electroreception__
+magnetoreception__
+infrared vision__
+ultraviolet vision__
+polarized vision__
+chemical sense__
+barbed tongue__
+suction disks__
+adhesive pads__
+muscular constriction__
+venomous droplets__
+spit venom__
+projectile spines__
+ejecting barbs__
+pneumatic launchers__
+propelled quills__
+shedding spikes__
+detaching claws__
+regenerating appendages__
+autotomized limbs__
+fungal spores__
+parasitic larvae__
+nematode infestation__
+bacterial infection__
+viral pathogens__
+mycelial growth__
+fermented waste__
+putrid scents__
+ferocious roar__
+intimidating stance__
+mock charge__
+deceptive movement__
+baiting display__
+luring behavior__
+hypnotic gaze__
+disruptive camouflage__
+mimetic patterning__
+countershading__
+dazzle camouflage__
+flash coloration__
+warning colors__
+cryptic behavior__
+burrowing claws__
+digging spades__
+rock-breaking beak__
+wood-boring mandibles__
+chitinase secretions__
+keratinase enzymes__
+proteolytic fluids__
+lipolytic sprays__
+mycolytic agents__
+fibrous stroma__
+calcified shell__
+exoskeletal plates__
+dermal ossification__
+scorching breath__
+freezing breath__
+electric discharge__
+electrocution__
+magnetic pulse__
+kinetic energy blast__
+bioplasma burst__
+radioactive emission__
+sonic burst__
+gravity well__
+temporal distortion__
+psychic influence__
+telekinetic force__
+dimensional shift__
+boots__
+bracelets__
+knuckles__
+wings__
+fin__
+tail__
+tails__
+helmet__
+gloves__
+visor__
+armor plating__
+gauntlets__
+belt__
+backplate__
+shoulder pads__
+greaves__
+leggings__
+chest plate__
+forearm guards__
+elbow guards__
+shield__
+mask__
+eyewear__
+exoskeleton__
+pack__
+suit__
+module__
+vest__
+neck armor__
+chest armor__
+back armor__
+armored gloves__
+forearm armor__
+thigh armor__
+knee pads__
+shin guards__
+combat boots__
+utility pouches__
+body suit__
+battle skirt__
+upper arm armor__
+groin guard__
+calf armor__
+visor__
+gorget__
+pauldrons__
+shoulder armor__
+spaulders__
+bevor__
+neck and chin protection__
+cuirass__
+plackart__
+lower front torso protection__
+faulds__
+tassets__
+vambrace__
+forearm protection__
+bracers__
+lower arm armor__
+rerebrace__
+couter__
+elbow protection__
+cuisses__
+poleyns__
+knee armor__
+shin protection__
+sabatons__
+aventail__
+chainmail neck protection__
+hauberk__
+chainmail shirt__
+gambeson__
+under armor__
+arming doublet__
+coif__
+chainmail hood__
+besagews__
+codpiece__
+groin protection__
+kneecap armor__
+knee protection__
+gardbrace__
+fan-plate__
+hand protection__
+toe cap armor__
+gussets__
+lames armor__
+overlapping armor plates__
+armor for joints__
+skirt of tasses__
+brigandine__
+tuille__
+thigh protection__
+culet__
+jack chains armor__
+plumage__
+enarmes__
+guige__
+buttock armor__
+microgravity survival gear__
+zero-g mobility suit__
+magnetic boots__
+vacuum-rated helmet__
+tethered utility belt__
+magnetic tool pouch__
+gyroscopic stabilization harness__
+pressurized oxygen pack__
+microthruster backpack__
+vacuum-compatible gloves__
+inertial navigation system__
+zero-g tactical vest__
+magnetic attachment points__
+vacuum-sealed first aid kit__
+pressure-regulated hydration system__
+tethered communication device__
+microgravity safety tether__
+magnetic holster system__
+vacuum-compatible armor plates__
+gyro-stabilized helmet__
+zero-g rescue harness__
+pressurized tool belt__
+vacuum-rated thermal blanket__
+tethered ammunition pouch__
+inertial damping boots__
+zero-g load bearing equipment__
+vacuum-sealed medical kit__
+microgravity navigation wristband__
+magnetic equipment clips__
+gyro-stabilized knee pads__
+pressurized hydration bladder__
+vacuum-compatible flashlight__
+magnetic patch panel__
+zero-g tactical backpack__
+vacuum-sealed communication gear__
+inertia-controlled tool grip__
+pressurized nutrition pack__
+gyroscopic load distribution__
+vacuum-compatible utility knife__
+tethered data pad__
+microgravity climbing gear__
+magnetic combat gloves__
+vacuum-rated protective goggles__
+pressurized equipment pouch__
+inertial control harness__
+zero-g deployment bag__
+vacuum-sealed tactical watch__
+magnetic weapon retention system__
+gyro-stabilized exoskeleton__
+pressurized tactical helmet__
+zero-g body armor__
+microgravity tactical gear__
+zero-g smart mobility suit__
+electro-magnetic boots with smart control__
+vacuum-rated smart helmet__
+tethered utility belt with ai management__
+magnetic tool pouch with smart sorting__
+gyroscopic stabilization smart harness__
+pressurized oxygen pack with smart regulation__
+microthruster backpack with ai navigation__
+vacuum-compatible smart gloves__
+inertial navigation system with ai enhancement__
+zero-g tactical vest with adaptive fit__
+smart magnetic attachment points__
+vacuum-sealed smart first aid kit__
+pressure-regulated smart hydration system__
+tethered communication device with ai integration__
+microgravity safety tether with smart reel__
+magnetic holster system with smart release__
+vacuum-compatible armor plates with nano-coating__
+gyro-stabilized smart helmet__
+zero-g rescue harness with ai assistance__
+pressurized smart tool belt__
+vacuum-rated thermal smart blanket__
+tethered ammunition pouch with smart feed__
+inertial damping smart boots__
+zero-g load bearing smart equipment__
+vacuum-sealed smart medical kit__
+microgravity navigation wristband with ai support__
+magnetic equipment clips with smart retention__
+gyro-stabilized smart knee pads__
+pressurized smart hydration bladder__
+vacuum-compatible smart flashlight__
+magnetic patch panel with smart organization__
+zero-g tactical smart backpack__
+vacuum-sealed communication gear with ai enhancement__
+inertia-controlled smart tool grip__
+pressurized smart nutrition pack__
+gyroscopic load distribution smart system__
+vacuum-compatible smart utility knife__
+tethered data pad with smart interface__
+microgravity climbing gear with smart control__
+magnetic combat smart gloves__
+vacuum-rated protective smart goggles__
+pressurized smart equipment pouch__
+inertial control smart harness__
+zero-g deployment smart bag__
+vacuum-sealed tactical smart watch__
+magnetic weapon retention system with ai assist__
+gyro-stabilized smart exoskeleton__
+pressurized tactical smart helmet__
+zero-g smart body armor__
+ai-enhanced zero-g mobility suit__
+smart magnetic boot anchors__
+augmented reality zero-g combat visor__
+bio-sensor enhanced pressure suit__
+smart reactive armor plates__
+ai-controlled thermal regulation suit__
+zero-g multi-tool with ai integration__
+wearable smart environmental scanner__
+holographic communication device__
+ai-optimized life support pack__
+smart neurofeedback helmet__
+vacuum-compatible smart health monitor__
+ai-enhanced tactical display__
+smart adaptive camouflage system__
+electromagnetic stabilization harness__
+ai-controlled drone deployment system__
+smart material suit with temperature regulation__
+microgravity-specific augmented reality interface__
+smart tether system with ai management__
+ai-powered inertia dampening suit__
+hacker-operator gear__
+neural interface gear__
+mind-melding gear__
+neural uplink implant__
+cognitive enhancement chip__
+neural interface helmet__
+cybernetic brain-computer interface__
+augmented reality neural visor__
+mind-link data jack__
+neural sync suit__
+ai-assisted cognitive processor__
+holo-interface implant__
+direct neural interface__
+cybernetic memory augment__
+neural command uplink__
+brainwave frequency modulator__
+neural data port__
+cognitive stream interface__
+neural link gloves__
+synaptic interface band__
+neurofeedback loop device__
+mind-interface neural net__
+neural input-output module__
+synaptic booster implant__
+cybernetic neural sync node__
+neural data tap__
+neuro-haptic interface__
+neural interface wristband__
+remote hacking tool__
+portable hacking deck__
+multi-tool cyber gauntlet__
+holo-keyboard interface__
+wireless signal interceptor__
+cyber-deck with ar display__
+remote hacking drone__
+ai-enhanced hacking console__
+cybernetic hacking glove__
+portable encryption breaker__
+smartphone-linked hacking tool__
+holo-interface hacking pad__
+wireless data sniffer__
+portable code injector__
+quantum decryption device__
+remote system override tool__
+tactical hacking visor__
+field decryption kit__
+wireless exploit kit__
+adaptive signal jammer__
+holo-projection interface tool__
+micro data tap__
+portable ai assistant for hacking__
+wireless network disruptor__
+holographic data manipulator__
+compact quantum computer__
+ai-powered network analyzer__
+wireless data relay node__
+field holo-terminal__
+adaptive network interface__
+micro holo-projector__
+portable server access point__
+wireless code cracker__
+quantum cryptography breaker__
+adaptive cyber tool kit__
+holo-interface wrist pad__
+nano-drone hacking assistant__
+portable emp generator__
+ai-enhanced code analyzer__
+compact signal booster__
+wearable holo-console__
+quantum hacking interface__
+smart data intercept device__
+field ai hacking assistant__
+wireless cyber penetrator__
+adaptive decryption software__
+holo-field display__
+portable ai security analyzer__
+quantum network disruptor__
+remote access override tool__
+holo-enhanced cyber deck__
+cybersecurity defense gear__
+ai-powered firewall interface__
+quantum encryption module__
+neural security enhancer__
+portable cyber shield__
+dynamic security protocol device__
+ai-driven intrusion detection system__
+holo-security interface__
+adaptive encryption shield__
+neural data fortress__
+portable quantum firewall__
+cybernetic intrusion prevention system__
+adaptive threat detection ai__
+holo-encryption interface__
+real-time data scrambler__
+neural secure uplink__
+quantum key distribution device__
+ai-powered security console__
+neural access control implant__
+dynamic cyber defense system__
+holo-enhanced security module__
+portable ai firewall__
+adaptive intrusion countermeasure__
+quantum security console__
+ai-enhanced threat analysis tool__
+neural security override__
+portable holo-security hub__
+real-time encryption interface__
+adaptive cyber defense platform__
+neural cyber shield__
+quantum data vault__
+ai-powered threat mitigator__
+neural secure communication link__
+dynamic ai defense matrix__
+portable neural security console__
+quantum encryption generator__
+holo-enhanced intrusion detector__
+neural intrusion mitigation system__
+adaptive ai security assistant__
+real-time security analyzer__
+portable cyber defense network__
+neural encryption implant__
+quantum intrusion countermeasure__
+adaptive cyber threat scanner__
+ai-powered secure access tool__
+holo-secure communication hub__
+neural cyber defense suite__
+quantum ai security manager__
+adaptive real-time defense interface__
+portable neural data lock__
+holo-enhanced quantum firewall__
+marine environment tactical gear__
+waterproof tactical boots__
+corrosion-resistant weapon coating__
+underwater breathing apparatus__
+marine tactical vest__
+waterproof radio equipment__
+anti-fog diving mask__
+marine camouflage uniform__
+floatation device integrated armor__
+waterproof gps device__
+submersible tactical backpack__
+water-resistant night vision goggles__
+hydrophobic weapon sling__
+quick-drain cargo pockets__
+marine-grade combat knife__
+waterproof first aid kit__
+underwater navigation slate__
+marine survival kit__
+saltwater-resistant ammunition case__
+aquatic infiltration suit__
+tactical dive watch__
+waterproof headlamp__
+marine-specific tactical gloves__
+desalination water bottle__
+waterproof communication headset__
+hydrophobic field map__
+mountain environment tactical gear__
+high-altitude tactical boots__
+climbing harness with gear loops__
+thermal insulated jacket__
+mountain camouflage uniform__
+alpine survival kit__
+rappelling rope__
+cold-weather tactical gloves__
+high-altitude oxygen system__
+mountain-specific tactical backpack__
+insulated water bladder__
+windproof tactical pants__
+altimeter and barometer watch__
+climbing carabiners and belay device__
+thermal underlayers__
+mountain rescue beacons__
+insulated sleeping bag__
+high-altitude tent__
+rock hammer and pitons__
+thermal goggles__
+insulated hydration system__
+mountain camouflage face paint__
+cold-weather tactical helmet__
+thermal blanket__
+avalanche beacon__
+emergency shelter__
+snow environment tactical gear__
+snow camouflage uniform__
+snowproof tactical boots__
+thermal insulated gloves__
+snow goggles__
+cold-weather tactical vest__
+insulated balaclava__
+snow-specific tactical backpack__
+thermal blanket and sleeping bag__
+snow camouflage netting__
+waterproof cold-weather jacket__
+snowshoes or skis__
+ice axe__
+snow survival kit__
+anti-fog night vision goggles__
+cold-weather radio equipment__
+snow camouflage face paint__
+arctic camouflage poncho__
+snow shelter building tools__
+cold-weather field rations__
+thermal battery packs__
+snow camouflage helmet cover__
+snow-specific first aid kit__
+arctic weather tent__
+desert environment tactical gear__
+desert camouflage uniform__
+breathable tactical boots__
+hydration pack with cooling system__
+desert camouflage tactical vest__
+uv-protection sunglasses__
+cooling neck gaiter__
+desert-specific tactical backpack__
+sand-resistant weapon covers__
+desert survival kit__
+wide-brim tactical hat__
+desert camouflage face paint__
+cooling tactical gloves__
+sandproof radio equipment__
+uv-resistant tactical clothing__
+sand-resistant binoculars__
+desert camouflage netting__
+cooling body armor__
+sun protection cream__
+portable shade canopy__
+desert-specific first aid kit__
+dust goggles__
+sandproof gps device__
+cooling vest__
+desert camouflage helmet cover__
+jungle environment tactical gear__
+jungle camouflage uniform__
+anti-leech gaiters__
+insect-repellent tactical vest__
+tropical hat with mosquito net__
+waterproof jungle backpack__
+jungle survival kit__
+anti-fog jungle goggles__
+lightweight rain poncho__
+machete__
+water filtration system__
+insect-repellent tactical gloves__
+jungle camouflage face paint__
+jungle-specific first aid kit__
+lightweight hammock__
+paracord and jungle rope__
+tropical environment binoculars__
+waterproof field map__
+mosquito repellent spray__
+waterproof notepad__
+jungle camouflage netting__
+anti-fungal socks__
+lightweight sleeping bag__
+waterproof tactical flashlight__
+volcanic environment tactical gear__
+heat-resistant tactical boots__
+volcanic ash respirator mask__
+flame-retardant tactical uniform__
+heat-reflective tactical vest__
+lava terrain navigation kit__
+volcanic camouflage gear__
+high-temperature survival kit__
+heat-resistant gloves__
+ash-resistant goggles__
+fireproof backpack__
+thermal insulated water bottle__
+volcanic activity detector__
+heat-resistant rope__
+emergency thermal blanket__
+portable air purifier__
+fireproof tactical helmet__
+ash-resistant face mask__
+thermal imaging camera__
+volcanic eruption survival kit__
+fire-resistant field map__
+heat-resistant tactical pants__
+volcanic camouflage face paint__
+portable gas detector__
+fireproof first aid kit__
+emergency fire shelter__
+augmented reality combat goggles__
+smart combat boots__
+advanced body temperature regulator__
+tactical smart watch__
+energy blade__
+exo-gloves__
+dynamic load balancer__
+tactical energy shield__
+ai-powered medic drone__
+smart utility belt__
+integrated air purification system__
+tactical data visor__
+smart exo-skeleton suit__
+personal holo-projector__
+advanced neural interface helmet__
+smart armor plates__
+tactical cloaking device__
+bio-enhanced healing kit__
+advanced camouflage poncho__
+smart tactical vest__
+tactical hud helmet__
+wearable tactical drone__
+energy pack charger__
+portable holo-emitter__
+ai-enhanced communication device__
+neural stimulator for pain relief__
+tactical smart watch with health monitoring__
+digital camouflage system__
+enhanced strength gauntlets__
+real-time environmental scanner__
+personal drone deployment pack__
+augmented reality wrist display__
+smart ammo pouch__
+biometric suit interface__
+advanced threat detection system__
+wearable power generator__
+dynamic heat management suit__
+integrated night vision goggles__
+smart fingerprint lock gloves__
+haptic feedback tactical gear__
+personal energy field generator__
+augmented reality tactical map__
+smart combat helmet with hud__
+ai-assisted tactical glasses__
+advanced tactical scanner__
+wearable holographic interface__
+exo-suit power regulator__
+neural feedback combat suit__
+portable cyber warfare kit__
+dynamic load distribution harness__
+personalized tactical assistant__
+real-time tactical analysis system__
+wearable emp shield__
+tactical sensory enhancer__
+neural-linked targeting visor__
+smart tactical scarf__
+ai-powered armor enhancement__
+portable data encryption device__
+tactical smart ring__
+adaptive tactical armor__
+wearable health analyzer__
+integrated tactical light system__
+smart rebreather mask__
+personalized armor fitting system__
+ai-driven field medic kit__
+real-time threat analysis hud__
+dynamic combat suit__
+integrated thermal vision__
+smart surveillance gear__
+neural-enhanced reflex suit__
+exo-skeleton suit__
+smart helmet__
+augmented reality visor__
+adaptive camouflage armor__
+cybernetic enhancements__
+smart hud display__
+energy shield generator__
+tactical neural interface__
+bio-monitoring suit__
+ai-powered tactical assistant__
+smart gloves__
+thermal regulation suit__
+tactical data pad__
+wearable drone controller__
+haptic feedback suit__
+tactical smart glasses__
+bio-sensing armor__
+nano-fiber body armor__
+integrated communication helmet__
+advanced medical kit__
+smart tactical backpack__
+energy pack__
+battery system__
+digital camouflage clothing__
+ai-powered threat detection__
+bio-signal amplifier__
+augmented reality contact lenses__
+tactical interface gloves__
+personal cloaking device__
+smart tactical boots__
+integrated gps/comms system__
+real-time health monitoring system__
+dynamic load-bearing vest__
+adaptive thermal cloak__
+multi-spectral vision goggles__
+ai-enhanced decision-making system__
+cybernetic arm implant__
+smart ammunition pouch__
+tactical energy blade__
+ai-driven surveillance drones__
+wearable holographic display__
+augmented muscle actuators__
+biofeedback tactical suit__
+integrated heads-up display__
+neural link communication device__
+personal surveillance network__
+adaptive armor plates__
+digital field medic kit__
+smart load distribution system__
+enhanced reality navigation system__
+tactical data storage device__
+dynamic threat assessment system__
+nano-medical injector__
+smart tactical harness__
+integrated audio/visual recorder__
+adaptive light suppression gear__
+real-time tactical mapping__
+energy absorption armor__
+wearable cybersecurity device__
+personal energy generator__
+ai-driven tactical assistant__
+wearable signal jammer__
+advanced chemical sensor__
+neural-linked weapon control__
+portable emp shield__
+ai-enhanced targeting system__
+biometric data storage__
+smart helmet with hud integration__
+personal data encryption device__
+smart tactical headset__
+stealth suit__
+stealth armor__
+gazyr__
+gun sling__
+holster__
+weapon bag__
+weapon case__
+ankle holster__
+gunbelt__
+shoulder holster__
+thigh holster__
+ammunition belt__
+disintegrating link__
+ammunition box__
+ammunition pouch__
+belt pouch__
+chest rig__
+load bearing equipment__
+load bearing vest__
+bandolier__
+metal shield__
+welding mask__
+arm guards__
+protective gloves__
+heavy-duty work boots__
+portable energy shield__
+adaptive camouflage cloak__
+zero-gravity combat armor__
+nano-healing kit__
+tactical exoskeleton armor__
+plasma reactor pack__
+thermal vision goggles__
+portable nano-fabricator__
+high-intensity spotlights__
+magnetic sealant armor__
+adaptive plating armor__
+holographic armor__
+personal force field__
+emergency sealant armor__
+portable life support unit__
+ion thruster pack__
+pilot gear__
+aviator cap__
+flight goggles__
+heads-up display__
+oxygen mask__
+pilot suit__
+molle vest__
+plate carrier__
+battle belt__
+drop leg holster__
+dump pouch__
+utility pouch__
+admin pouch__
+magazine pouch__
+radio pouch__
+first aid kit__
+hydration pack__
+tactical gloves__
+elbow pads__
+tactical boots__
+tactical helmet__
+ballistic goggles__
+ear protection__
+balaclava__
+tactical backpack__
+tactical belt__
+shooting mat__
+gun case__
+range bag__
+rifle sling__
+tactical light__
+flashbang pouch__
+smoke grenade pouch__
+breaching tool pouch__
+carabiners__
+shemagh__
+tactical scarf__
+night vision goggles__
+handcuff case__
+tourniquet__
+multitool__
+gps device__
+compass__
+navigation pouch__
+helmet mount__
+weapon retention lanyard__
+tactical watch__
+rangefinder__
+body armor plates__
+gun cleaning kit__
+weapon sling__
+holster adapter__
+gloves retainer__
+climbing gear__
+rifle scabbard__
+patch panel__
+velcro patch__
+belt keeper__
+tactical pen__
+flex cuffs__
+zip ties__
+signal flare pouch__
+canteen__
+tactical umbrella__
+binoculars__
+sniper veil__
+medic scissors__
+gun sling swivel	__
+operator molle gear__
+speed loader pouch__
+chest rig ammo carrier__
+thigh rig__
+gun belt__
+ammo belt__
+shotgun shell bandolier__
+shell belt__
+revolver speed loader pouch__
+utility belt__
+ammunition dump bag__
+tactical harness__
+rifle buttstock ammo holder__
+load bearing harness (lbh)__
+thigh panel__
+quick release vest__
+tactical suspenders__
+breacher kit__
+weapon retention system__
+tactical gear rack__
+molle holster__
+drop leg platform__
+holster leg strap__
+tactical lanyard__
+quick release buckle__
+tactical belt pad__
+molle panel__
+belt mounted magazine carrier__
+multi-purpose tactical pouch__
+holster adapter plate__
+tactical radio holster__
+sniper drag bag__
+gun maintenance mat__
+thigh holster platform__
+recon harness__
+modular assault pack__
+ammo wallet__
+grenade pouch__
+mag carrier insert__
+tactical poncho__
+operator's belt__
+tactical field desk__
+radio chest harness__
+drop leg panel__
+medical shears pouch__
+molle panel insert__
+tactical stretcher__
+ballistic vest__
+thigh mag pouch__
+weapon light holder__
+hydration tube cover__
+first responder kit__
+molle hydration pouch__
+tactical signal mirror__
+belt clip	__
+operator gear__
+molle pocket accessory__
+tactical duffel bag__
+combat shirt__
+tactical pants__
+helmet cover__
+tactical vest extender__
+radio earpiece__
+ballistic face shield__
+helmet chin strap__
+combat earplugs__
+tactical belt pouch__
+rescue hook__
+chemical light stick holder__
+admin panel__
+molle water bottle pouch__
+magazine drop leg pouch__
+tactical holster adapter__
+tactical elbow protectors__
+sling retainer__
+tactical boot gaiters__
+magnetic retention system__
+molle ammo belt__
+duty belt suspenders__
+hydration bladder cleaning kit__
+covert tactical vest__
+tactical neck gaiter__
+chest rig conversion kit__
+molle rifle scabbard__
+tactical cummerbund__
+holster paddle__
+first aid pouch__
+modular belt system__
+molle carabiner__
+tactical radio antenna__
+weapon transport case__
+tactical field jacket__
+gun lube applicator__
+ballistic shield__
+tactical operator cap__
+low visibility plate carrier__
+weapon retention hook__
+sere kit__
+survival, evasion, resistance, and escape kit__
+tactical sewing kit__
+wind meter__
+range ear muffs__
+paracord bracelet__
+dummy cord__
+ballistic visor__
+tactical key holder__
+cordura pouches__
+quick disconnect holster system__
+aerial__
+aerial attack__
+ankle break__
+ankle lock__
+ankle pick__
+arm jump__
+arm triangle choke__
+armbar__
+axe stomp__
+back break__
+back drop__
+back elbow__
+back fist__
+back flip__
+back full twist__
+back hand plant__
+back hand spring__
+back handspring__
+back roll__
+back spin__
+back vault__
+backbreaker__
+backflip bomb__
+bar kip__
+bar swing__
+barrel roll__
+barrel vault__
+bitch slap__
+block__
+body lock__
+bodyslam__
+box cutter__
+butterfly kick__
+butterfly twist__
+calf kick__
+calf slicer__
+camel clutch__
+capoeira kick__
+cartwheel__
+cartwheel kick__
+cast back__
+cat grab__
+cat hang__
+cat leap__
+cat leap gainer__
+cat leap precision__
+cat leap roll__
+cat leap to rail__
+cat leap twist__
+cat pass__
+cat precision__
+cat run__
+cat to precision__
+chokeslam__
+climb over__
+climb up__
+clinch__
+closed guard__
+corkscrew__
+crane__
+crane cat__
+cross__
+crouch kick__
+crouch punch__
+dash bomb__
+dash twist__
+dash vault__
+deflect__
+devil drop__
+dive__
+dive attack__
+dive back hand spring__
+dive backflip__
+dive cat__
+dive cat leap__
+dive kick__
+dive kong__
+dive monkey__
+dive precision__
+dive punch__
+dive roll__
+dive roll bomb__
+dive roll precision__
+dive roll spin__
+dive roll to precision__
+dive roll to underbar__
+dive roll to underbar twist__
+dive roll twist__
+dive spin__
+dive to kong__
+double back hand spring__
+double backflip__
+double cat leap__
+double cat roll__
+double dive backflip__
+double dive cat__
+double dive roll__
+double front flip__
+double full twist__
+double kong__
+double kong precision__
+double kong roll__
+double leg__
+double leg takedown__
+double monkey__
+double pop cat__
+double side flip__
+double twist__
+double wall run__
+down monkey__
+downward elbow__
+drop cat__
+drop precision__
+drop swing__
+drop to gainer__
+drop to roll__
+elbow strike__
+elbow swing__
+face kick__
+facebuster__
+figure-four leglock__
+fireman's carry__
+flow vault__
+flying armbar__
+flying triangle__
+foot plant__
+foot stomp__
+foot sweep__
+front cat leap__
+front flip__
+front flip to roll__
+front full twist__
+front hand spring__
+front handspring__
+full nelson__
+gainer__
+gate spin__
+gate vault__
+german suplex__
+ghost precision__
+ghost step__
+ghost vault__
+grapple__
+groin kick__
+guard__
+guillotine choke__
+half nelson__
+hammer fist__
+hammer kick__
+hammer punch__
+handstand__
+handstand walk__
+haymaker__
+head stomp__
+headlock__
+headscissors__
+heel hook__
+hip toss__
+hold__
+hook__
+inside trip__
+inward front flip__
+inward side flip__
+jab__
+jump spin kick__
+jump stomp__
+karate chop__
+kash vault__
+kidney punch__
+king kong__
+kip up__
+knee break__
+knee lift__
+knee stomp__
+knee to body__
+kneebar__
+knuckle fist__
+kong backflip__
+kong cat leap__
+kong gain__
+kong gainer__
+kong roll__
+kong speed__
+kong split__
+kong step__
+kong to backflip__
+kong to cat__
+kong to dive__
+kong to dive roll__
+kong to double backflip__
+kong to gainer__
+kong to gainer twist__
+kong to monkey__
+kong to precision__
+kong to roll__
+kong to roll twist__
+kong to side flip__
+kong underbar__
+kong vault__
+kungfu kick__
+lache__
+lache gainer__
+lache precision__
+lazy turn__
+lazy vault__
+leg drop__
+leg sweep__
+liver punch__
+lock__
+missile dropkick__
+monkey plant__
+monkey precision__
+monkey rail__
+monkey spin__
+monkey to cat__
+monkey to dive roll__
+monkey underbar__
+monkey vault__
+mount__
+muscle roll__
+muscle up__
+neck break__
+neck crank__
+neck snap__
+neckbreaker__
+north-south__
+outside trip__
+overhand__
+palm flip__
+palm side flip__
+palm spin__
+parkour roll__
+parry__
+piledriver__
+pimp slap__
+pin__
+planche__
+plyo__
+pop cat__
+pop gainer__
+pop monkey__
+pop precision__
+pop reverse__
+pop spin__
+pop swing__
+pop to precision roll__
+pop to precision roll twist__
+pop underbar__
+pop vault__
+powerbomb__
+precision jump__
+push__
+quad kong__
+rail balance__
+rail balance to cat__
+rail balance walk__
+rail cat__
+rail cat hang__
+rail cat precision__
+rail dive__
+rail flip__
+rail flip precision__
+rail hand plant__
+rail handstand__
+rail kong__
+rail kong precision__
+rail kong to precision__
+rail roll__
+rail swing__
+rail tic tac__
+rail tic tac precision__
+rail underbar__
+rail underbar twist__
+rail walk__
+rail walk to cat leap__
+ram__
+rear naked choke__
+regrip__
+reverse cat to precision__
+reverse dash__
+reverse dive__
+reverse gainer__
+reverse kong__
+reverse monkey__
+reverse roll__
+reverse roll to precision__
+reverse speed vault__
+reverse underbar__
+reverse vault__
+ridge hand__
+rocket launcher__
+rocket spin__
+roll__
+roll bomb__
+roll cat__
+roll precision__
+roll underbar__
+roundhouse elbow__
+rubber guard__
+running kick__
+running punch__
+safety vault__
+saut de bras__
+sharpshooter__
+shin stomp__
+shoulder block__
+side control__
+side dash__
+side flip__
+side flip precision__
+side kong__
+side precision__
+side roll__
+single leg takedown__
+slap__
+sleeper hold__
+slide attack__
+snap kick__
+somersault__
+speed cat__
+speed kong__
+speed monkey__
+speed rail__
+speed split__
+speed step__
+speed vault__
+speed vault to cat__
+speed vault to kong__
+speed vault to rail__
+speed vault to underbar__
+spin__
+spin backflip__
+spin hook kick__
+spin kick__
+spin precision__
+spin vault__
+spinning back fist__
+spinning elbow__
+spinning kick__
+split kong__
+sprawl__
+sprawl and brawl__
+step vault__
+stomp__
+straight__
+straight punch__
+suplex__
+sweep__
+swing gainer__
+swing kick__
+swing side flip__
+swing through__
+swing through gainer__
+swing underbar__
+tackle__
+takedown__
+thief vault__
+throat punch__
+throw__
+thrust kick__
+tic tac__
+tic tac backflip__
+tic tac cat__
+tic tac dive__
+tic tac dive roll__
+tic tac gainer__
+tic tac kong__
+tic tac kong to precision__
+tic tac precision__
+tic tac step__
+tic tac step precision__
+tic tac to dive roll precision__
+tic tac twist__
+tornado kick__
+triangle choke__
+trip__
+triple backflip__
+triple cat__
+triple kong__
+triple kong precision__
+triple monkey__
+triple side flip__
+triple side kong__
+turn down__
+turn down precision__
+turn vault__
+underbar__
+underbar gainer__
+underbar precision__
+underbar step__
+underbar to roll__
+underbar to roll twist__
+underbar twist__
+uppercut__
+upward elbow__
+vault flip__
+wall climb__
+wall dive__
+wall flip__
+wall flip precision__
+wall pop__
+wall run__
+wall run twist__
+wall side flip__
+wall slide__
+wall spin__
+wall walk__
+whip kick__
+wrist snap__
+wristlock__
+x-guard__
+reactor__
+core__
+engine__
+generator__
+converter__
+modulator__
+amplifier__
+system__
+unit__
+chamber__
+matrix__
+nexus__
+heart__
+cell__
+dynamo__
+furnace__
+forge__
+tap__
+extractor__
+harvester__
+collector__
+capacitor__
+battery__
+accumulator__
+inductor__
+transformer__
+regulator__
+oscillator__
+resonator__
+accelerator__
+collider__
+ionizer__
+exciter__
+agitator__
+stimulator__
+catalyst__
+breeder__
+incubator__
+fermenter__
+synthesizer__
+assembler__
+constructor__
+manifold__
+node__
+hub__
+grid__
+network__
+lattice__
+array__
+stack__
+bank__
+tower__
+spire__
+obelisk__
+pylon__
+beacon__
+transmitter__
+receiver__
+transducer__
+inverter__
+rectifier__
+condenser__
+compressor__
+turbine__
+impeller__
+flywheel__
+rotor__
+stator__
+armature__
+commutator__
+torus__
+sphere__
+cube__
+prism__
+cylinder__
+helix__
+coil__
+spiral__
+vortex__
+field__
+aura__
+nimbus__
+halo__
+mantle__
+kernel__
+seed__
+embryo__
+egg__
+cocoon__
+chrysalis__
+crucible__
+alembic__
+athanor__
+retort__
+still__
+loom__
+spindle__
+shuttle__
+drain__
+well__
+spring__
+fount__
+geyser__
+vent__
+chimney__
+flue__
+exhaust__
+intake__
+injector__
+atomizer__
+nebulizer__
+vaporizer__
+sublimator__
+crystallizer__
+nucleator__
+initiator__
+trigger__
+sparkplug__
+igniter__
+kindle__
+kiln__
+smelter__
+refinery__
+centrifuge__
+separator__
+distiller__
+purifier__
+filter__
+scrubber__
+sequestrator__
+concentrator__
+aggregator__
+bundler__
+cluster__
+hive__
+nest__
+womb__
+creche__
+nursery__
+garden__
+arbor__
+grove__
+orchard__
+distaff__
+bobbin__
+spool__
+skein__
+weft__
+weave__
+knot__
+braid__
+plait__
+synapse__
+ganglion__
+plexus__
+cortex__
+medulla__
+axis__
+fulcrum__
+lever__
+gear__
+pinion__
+rack__
+cam__
+crank__
+piston__
+valve__
+bellows__
+hearth__
+brazier__
+cauldron__
+magnum opus__
+elixir__
+quintessence__
+azoth__
+alkahest__
+prima materia__
+uroboros__
+ankh__
+aegis__
+palladium__
+simulacrum__
+homunculus__
+golem__
+wrist__
+hip__
+foot__
+forearm__
+hand__
+shoulder__
+chest__
+back__
+head__
+neck__
+thigh__
+knee__
+shin__
+ankle__
+elbow__
+finger__
+palm__
+toe__
+spine__
+calf__
+upper arm__
+lower arm__
+abdomen__
+upper leg__
+lower leg__
+bomb__
+timebomb__
+grenade__
+beam__
+pulse__
+energy__
+missile__
+liquid__
+explosive__
+container__
+shell__
+gas__
+particle__
+mirv__
+slam__
+rkkv__
+icbm__
+ipbm__
+isbm__
+igbm__
+cruise-missile__
+rocket__
+wave__
+syringe__
+statue__
+flask__
+dish__
+cuvette__
+test tube__
+vial__
+sine wave__
+volley__
+dart__
+ball__
+orb__
+box__
+impulse__
+ray__
+powder__
+javelin__
+arrow__
+bola__
+fist__
+net__
+web__
+rod__
+needle__
+droplet__
+bead__
+gauss__
+spikeball__
+torpedo__
+mine__
+warhead__
+pellet__
+disk__
+boomerang__
+barrier__
+wall__
+cloud__
+string__
+rope__
+nanobot__
+nanite__
+platform__
+circle__
+square__
+triangle__
+hexagon__
+octagon__
+fuse__
+tether__
+ribbon__
+filament__
+fiber__
+strand__
+webbing__
+twine__
+yarn__
+thread__
+cord__
+line__
+cable__
+leash__
+lanyard__
+lasso__
+goop__
+jelly__
+slurry__
+aggregate__
+sludge__
+balloon__
+tesseract__
+hypercube__
+glome__
+hypersphere__
+tetrahedron__
+hypertetrahedron__
+octahedron__
+hyperoctahedron__
+doll__
+gyrojet__
+snare__
+trap__
+anchor__
+aerostat__
+glider__
+satellite__
+cubesat__
+kite__
+airship__
+puree__
+paste__
+juice__
+dust__
+cone__
+pebble__
+gunk__
+ooze__
+vapor__
+mist__
+plugs__
+spike__
+stake__
+gyroslug__
+phase__
+point__
+clipping__
+chunk__
+pile__
+slab__
+bar__
+blob__
+harpoon__
+stick__
+pipe__
+tube__
+pipebomb__
+wrap__
+satchel__
+bot__
+drone__
+micro-drone__
+turret__
+droid__
+ring__
+sheet__
+granule__
+barrel__
+brick__
+bolt__
+capsule__
+glob__
+dollop__
+grain__
+caltrop__
+tack__
+pot__
+vase__
+snippet__
+football__
+basketball__
+tennis ball__
+ping-pong ball__
+disco ball__
+soccer ball__
+hockeypuck__
+rugby ball__
+bowling ball__
+volleyball__
+marble ball__
+golf ball__
+petanque ball__
+baseball__
+claymore-mine__
+limpet-mine__
+bounding-mine__
+butterfly-mine__
+stick-mine__
+disk-mine__
+stake-mine__
+button-mine__
+pebble-mine__
+gravel-mine__
+depth-charge__
+bundled-charge__
+bundle__
+cannonball__
+case__
+casette__
+god-ray__
+flechette__
+tracer__
+shrapnel__
+decoy__
+flare__
+bubble__
+bottle__
+keg__
+ampoule__
+can__
+bag__
+charge__
+canister__
+package__
+saw-blade__
+buzz-saw__
+round__
+screw__
+nut__
+rivet__
+peg__
+dowel__
+wedge__
+clip__
+magazine__
+slug__
+solid__
+supercritical-fluid__
+dog__
+fish__
+snake__
+mouse__
+rat__
+bird__
+rabbit__
+grasshopper__
+beetle__
+turtle__
+dolphin__
+squid__
+octopus__
+spider__
+parrot__
+vulture__
+eagle__
+duck__
+hummingbird__
+squirrel__
+gecko__
+otter__
+swordfish__
+rhino__
+ostrich__
+bat__
+crab__
+shrimp__
+wasp__
+bee__
+penguin__
+starfish__
+monkey__
+frog__
+cheetah__
+staple__
+brad__
+lag bolt__
+stud__
+fastener__
+drive pin__
+anchor bolt__
+saw blade__
+wrecking ball__
+drill bit__
+laser__
+plasma__
+napalm__
+flame__
+tesla__
+electro__
+thermo__
+cryo__
+bio__
+pyro__
+hydro__
+aero__
+geo__
+chem__
+nuclear__
+magneto__
+gravito__
+radio__
+signal__
+chrono warp__
+chrono erasure__
+neuro__
+lightning__
+zap__
+memory erasure__
+hypnosis__
+trance__
+mind control__
+pacification__
+sleep__
+amnesia__
+enslavement__
+sedative__
+inebriation__
+intoxication__
+restraint__
+stasis__
+capture__
+brainwash__
+assimilation__
+transformation__
+polymorphing__
+sonar__
+anxiety__
+delirium__
+energy vortex__
+whirlpool__
+radiant__
+lunar dust__
+jovian gas__
+solar material__
+rift__
+gravity vortex__
+pyre__
+infernal__
+thorazine__
+paralysis__
+void__
+entropy__
+ember__
+gamma radiation__
+beta radiation__
+alpha radiation__
+neutron__
+positron__
+ion__
+phaser__
+tachyon__
+graviton__
+ether__
+antimatter__
+dark matter__
+solar__
+lunar__
+cosmic__
+astral__
+cyber__
+synth__
+holo__
+electrostatic__
+circuit__
+data__
+viral__
+photon__
+crystal__
+steel__
+copper__
+silver__
+gold__
+mercury__
+cobalt__
+obsidian__
+basalt__
+moss__
+vine__
+root__
+thorn__
+wind__
+ash__
+sand__
+steam__
+frost__
+acid__
+rust__
+demon__
+holy__
+unholy__
+angel__
+aether__
+smoke__
+shadow__
+light__
+arcane__
+nullification__
+spark__
+iron__
+lead__
+wood__
+stone__
+sound__
+sonic__
+toxic__
+grav__
+rad__
+illumination__
+psionic__
+hard light__
+ultrasonic__
+thermoacoustic__
+petrification__
+vitrification__
+gelatinization__
+saponification__
+mummification__
+mineralization__
+fossilization__
+polymerization__
+ossification__
+metallization__
+carbonization__
+plasterification__
+ichorification__
+ceramification__
+encrustation__
+lithification__
+calcification__
+crystallization__
+transmutation__
+translocation__
+nullification__
+infatuation__
+zombification__
+ferrofluid__
+stupor__
+confusion__
+enrage__
+stupidification__
+dark-fire__
+hair__
+fur__
+fluff__
+sugar__
+ichor__
+ambrosia__
+candy__
+cotton candy__
+fire-ice__
+earth-wind-fire-water__
+harmless__
+love__
+cupid__
+biomass__
+snow__
+wax__
+brine__
+firecracker__
+firework__
+alchemical__
+gunpowder__
+propane__
+anti-freeze__
+cast iron__
+chaff__
+flak__
+voltage__
+magma__
+portal__
+noise__
+gravity__
+flux__
+microwave__
+mass__
+mineral__
+radiation__
+confetti__
+glitter__
+birdseed__
+pepper__
+salt__
+cinnamon__
+lubricant__
+laundry detergent__
+toilet cleaner__
+fabric softener__
+coffee beans__
+shampoo__
+dish soap__
+deodorant__
+cream__
+mayonaise__
+ketchup__
+money__
+coin__
+oats__
+wheat__
+soylent__
+mustard__
+coconut__
+pineapple__
+honeymelon__
+honey__
+popcorn__
+cantaloupe__
+grapefruit__
+banana__
+aggressive music__
+eerie music__
+uplifting music__
+sad music__
+ambient music__
+intense music__
+relaxing music__
+romantic music__
+dark music__
+watermelon__
+peanuts__
+almonds__
+hazel nuts__
+butter__
+vinegar__
+sunflower seed__
+flax seeds__
+pumpkin seed__
+raisin__
+milk__
+hummus__
+pesto__
+vegemite__
+mozarella__
+cheddar__
+parmesan__
+feta__
+caramel__
+lotion__
+olive__
+chilli__
+lego__
+nutella__
+dough__
+syrup__
+strawberry jam__
+strawberry__
+lingonberry__
+raspberry__
+blueberry__
+turpentine__
+bleach__
+baking soda__
+grease__
+epoxy__
+spit__
+floral__
+grass__
+hay__
+nectar__
+cement__
+cloning__
+fusion__
+radium__
+electron__
+gluon__
+paint__
+anti matter__
+dimensional__
+singularity__
+nullwave__
+virus__
+bacteria__
+bacterial__
+force__
+x-ray__
+zero-point__
+fungus__
+spore__
+biohazard__
+mutant__
+mutagen__
+dynamite__
+thunder__
+ammonia__
+flesh__
+sinew__
+meat__
+marrow__
+fat__
+skin__
+tissue__
+muscle__
+cartilage__
+blood__
+bone__
+rot__
+fungal__
+urine__
+fecal__
+sweat__
+bile__
+vomit__
+perfume__
+cologne__
+neutronium__
+depleted uranium__
+tungsten__
+rock__
+thermobaric__
+glass__
+plastic__
+nanoswarm__
+concussion__
+chemical reaction__
+fuel-air__
+pyrotechnic__
+pyroshock__
+asteroid__
+space junk__
+meteorite__
+comet__
+silicate__
+lava__
+sulfur__
+pulsar__
+neutron star__
+hawking radiation__
+dark energy__
+protostar__
+red giant__
+white dwarf__
+brown dwarf__
+blue giant__
+supergiant__
+hypergiant__
+binary star__
+variable star__
+t tauri star__
+wolf-rayet star__
+cepheid variable star__
+galactic core__
+stellar cluster__
+galactic halo__
+stellar wind__
+ultraviolet__
+infrared__
+radio wave__
+neutrino__
+cosmic ray__
+stellar remnant__
+big bang__
+thermonuclear__
+temgrav__
+reality disruption__
+vacuum__
+fuel air__
+temporal__
+chrono__
+petroleum__
+gasoline__
+diesel__
+glue__
+super glue__
+water__
+oil__
+crude oil__
+fuel__
+concrete__
+rebar__
+methane__
+asbestos__
+kerosene__
+thermite__
+coal__
+diamond__
+nanocarbon__
+biofuel__
+mucus__
+sewage__
+trash__
+filth__
+medical__
+pharmaceutical__
+drug__
+stimulant__
+stim__
+organism__
+garbage__
+nuclear waste__
+medical waste__
+industrial waste__
+military waste__
+aerospace waste__
+construction waste__
+tnt__
+quake__
+tranquilizer__
+tranq__
+heat__
+thermal__
+thermic__
+white phosphorus__
+seismic__
+power__
+nerve__
+herbicide__
+pesticide__
+parasiticide__
+microbicide__
+germicide__
+fungicide__
+algaecide__
+insecticide__
+reptilicide__
+virucide__
+mammalicide__
+piscicide__
+molluscicide__
+phytocide__
+faunacide__
+protozoacide__
+crustacide__
+coelenterocide__
+sporicide__
+larvicide__
+echinocide__
+acaricide__
+photocide__
+radiocide__
+thermocide__
+cryocide__
+electrocide__
+geocide__
+furrycide__
+avicide__
+pollution__
+floricide__
+ovicide__
+silvicide__
+lithocide__
+gemicide__
+energocide__
+weedicide__
+vermicide__
+arboricide__
+mariticide__
+ichthyocide__
+phycocide__
+repellent__
+attractant__
+lure__
+deterrent__
+detergent__
+soap__
+surfactant__
+emulsifier__
+disinfectant__
+sanitizer__
+deodorizer__
+solvent__
+sterilant__
+nitro__
+hydrazine__
+hydrogen__
+resin__
+clay__
+quartz__
+graphene__
+rubber__
+silicone__
+helium__
+nitrogen__
+lithium__
+beryllium__
+boron__
+carbon__
+oxygen__
+fluorine__
+neon__
+sodium__
+magnesium__
+aluminium__
+silicon__
+phosphorus__
+chlorine__
+argon__
+potassium__
+calcium__
+scandium__
+titanium__
+formaldehyde__
+dioxin__
+nature__
+soul__
+bug__
+critter__
+avian__
+reptile__
+mammal__
+aerogel__
+psychoactive__
+amanita__
+cordyceps__
+gemstone__
+teleportatium__
+repellium__
+vanadium__
+chromium__
+manganese__
+nickel__
+zinc__
+gallium__
+germanium__
+arsenic__
+selenium__
+bromine__
+krypton__
+rubidium__
+strontium__
+yttrium__
+zirconium__
+niobium__
+molybdenum__
+technetium__
+ruthenium__
+rhodium__
+cadmium__
+indium__
+tin__
+antimony__
+tellurium__
+iodine__
+xenon__
+cesium__
+barium__
+lanthanum__
+cerium__
+praseodymium__
+neodymium__
+promethium__
+samarium__
+europium__
+gadolinium__
+terbium__
+dysprosium__
+holmium__
+erbium__
+thulium__
+ytterbium__
+lutetium__
+hafnium__
+tantalum__
+rhenium__
+osmium__
+iridium__
+platinum__
+thallium__
+bismuth__
+polonium__
+astatine__
+radon__
+francium__
+actinium__
+thorium__
+protactinium__
+uranium__
+neptunium__
+elerium__
+luminite__
+orichalcum__
+prometheum__
+vibranium__
+unobtainium__
+dilithium__
+eternium__
+adamantium__
+mythril__
+black powder__
+potassium nitrate__
+charcoal__
+aluminum powder__
+magnesium powder__
+strontium nitrate__
+barium nitrate__
+copper compounds__
+titanium powder__
+potassium perchlorate__
+sodium nitrate__
+calcium carbonate__
+shellac__
+dextrin__
+marble__
+granite__
+bamboo__
+cork__
+linoleum__
+terracotta__
+porcelain__
+aluminum__
+brass__
+limestone__
+sandstone__
+slate__
+quartzite__
+soapstone__
+travertine__
+flint__
+schist__
+gneiss__
+chalk__
+polyethylene__
+polypropylene__
+pvc__
+polystyrene__
+polycarbonate__
+acrylic__
+nylon__
+teflon__
+abs plastic__
+pet plastic__
+polyurethane__
+bakelite__
+epoxy resin__
+ldpe plastic__
+oak__
+mahogany__
+pine__
+cedar__
+maple__
+cherry__
+walnut__
+birch__
+teak__
+redwood__
+hickory__
+beech__
+fir__
+alabaster__
+ruby__
+sapphire__
+emerald__
+amethyst__
+topaz__
+opal__
+garnet__
+aquamarine__
+peridot__
+turquoise__
+jade__
+pearl__
+citrine__
+onyx__
+spruce__
+sycamore__
+elm__
+alder__
+poplar__
+rosewood__
+ebony__
+hemlock__
+chestnut__
+larch__
+polyethylene foam__
+cellophane__
+phenolic resin__
+melamine__
+vinyl__
+acetal__
+styrofoam__
+polyimide__
+dolomite__
+rhyolite__
+pumice__
+tuff__
+conglomerate__
+breccia__
+diorite__
+andesite__
+siltstone__
+shale__
+lapis lazuli__
+tourmaline__
+moonstone__
+tanzanite__
+bloodstone__
+amber__
+alexandrite__
+malachite__
+spinel__
+chrysoprase__
+timber__
+tar__
+gypsum__
+grout__
+tar paper__
+asphalt__
+plywood__
+fiberglass__
+ceramic__
+terrazzo__
+plaster__
+lumber__
+galvanized steel__
+stainless steel__
+bronze__
+pewter__
+wrought iron__
+duralumin__
+solder__
+inconel__
+nichrome__
+electrum__
+titanium alloy__
+zinc alloy__
+molybdenum alloy__
+tungsten carbide__
+magnalium__
+monel__
+speed__
+isotope__
+tnt__
+trinitrotoluene__
+c-4__
+nitroglycerin__
+rdx__
+petn__
+anfo__
+ammonium nitrate__
+fuel oil__
+semtex__
+hmx__
+flash powder__
+amatol__
+tetryl__
+cyclonite__
+picric acid__
+lead azide__
+mercury fulminate__
+silver fulminate__
+urea nitrate__
+hexamine peroxide__
+penthrite__
+nitrocellulose__
+lead styphnate__
+chlorate mixtures__
+triacetone triperoxide__
+hexamethylene triperoxide diamine__
+nitrostarch__
+silver azide__
+diazodinitrophenol__
+hexanitrostilbene__
+nitroguanidine__
+ethylene glycol dinitrate__
+picratol__
+pentolite__
+pyrodex__
+dbx__
+torpex__
+baratol__
+minol__
+astrolite__
+tovex__
+detasheet__
+emulsion__
+octol__
+ednatol__
+primasheet__
+amatex__
+baratite__
+hbx__
+lx-14__
+lx-17__
+pbx__
+hbx-1__
+pbxn-109__
+tetrytol__
+hta-3__
+ammonium picrate__
+cordite__
+nitramite__
+pyrolite__
+kinepak__
+kenite__
+ammonal__
+cyclotol__
+astrolite g__
+formex p1__
+redox__
+plastex__
+r-salt__
+sodatol__
+nitramon__
+primacord__
+surefire__
+pyrolance__
+tritium__
+deuterium__
+clonium__
+infernium__
+thunderium__
+explosium__
+nitroglycerin__
+agitated neutron mass__
+allergen__
+carcinogen__
+teratogen__
+endocrine disruptor__
+phytoxin__
+mycotoxin__
+probiotic__
+antigen__
+vaccine__
+dna__
+gaia__
+eden__
+hormone__
+enzyme__
+gene__
+embryotoxin__
+immunosuppressant__
+immunostimulant__
+anxiolytic__
+narcotic__
+analgesic__
+antipyretic__
+anticonvulsant__
+antihistamine__
+antispasmodic__
+antioxidant__
+antimicrobial__
+antibiotic__
+antiviral__
+brocade__
+georgette__
+muslin__
+crepe__
+taffeta__
+voile__
+chambray__
+seersucker__
+poplin__
+corduroy__
+burlap__
+flannel__
+lycra__
+microfiber__
+tartan__
+gabardine__
+batik__
+damask__
+terrycloth__
+cotton__
+wool__
+linen__
+polyester__
+rayon__
+spandex__
+velvet__
+chiffon__
+denim__
+satin__
+leather__
+fleece__
+tweed__
+jersey__
+cashmere__
+organza__
+tulle__
+latex__
+jewel__
+gem__
+sequin__
+lace__
+chenille__
+accelerock__
+acid armor__
+acid downpour__
+acid spray__
+acrobatics__
+acupressure__
+aerial ace__
+aeroblast__
+after you__
+agility__
+air cutter__
+air slash__
+all-out pummeling__
+ally switch__
+darkest lariat__
+dragon hammer__
+fire lash__
+first impression__
+fleur cannon__
+floral healing__
+gear up__
+high horsepower__
+ice hammer__
+instruct__
+laser focus__
+leafage__
+liquidation__
+lunge__
+moongeist beam__
+multi-attack__
+nature's madness__
+pollen puff__
+anchor shot__
+power trip__
+prismatic laser__
+psychic fangs__
+psychic terrain__
+purify__
+revelation dance__
+shadow bone__
+shell trap__
+shore up__
+smart strike__
+solar blade__
+sparkling aria__
+spectral thief__
+speed swap__
+spirit shackle__
+spotlight__
+stomping tantrum__
+stength sap__
+sunsteel strike__
+tearful look__
+throat chop__
+toxic thread__
+trop kick__
+zing zap__
+ancient power__
+aqua jet__
+aqua ring__
+aqua tail__
+arm thrust__
+aromatherapy__
+aromatic mist__
+assist__
+assurance__
+attack order__
+attract__
+aura sphere__
+aurora beam__
+aurora veil__
+autotomize__
+baby-doll eyes__
+baneful bunker__
+barrage__
+baton pass__
+beak blast__
+beat up__
+belch__
+belly drum__
+bestow__
+bide__
+bind__
+bite__
+black hole eclipse__
+blast burn__
+blaze kick__
+bloom doom__
+blue flare__
+body slam__
+bolt strike__
+bone club__
+bone rush__
+bonemerang__
+boomburst__
+bounce__
+breakneck blitz__
+brave bird__
+brick break__
+brutal swing__
+bubble beam__
+bug bite__
+bug buzz__
+bulk up__
+bulldoze__
+bullet punch__
+bullet seed__
+burn up__
+calm mind__
+captivate__
+celebrate__
+charge beam__
+charm__
+chatter__
+chip away__
+circle throw__
+clamp__
+clanging scales__
+clear smog__
+close combat__
+comet punch__
+confide__
+confuse ray__
+constrict__
+conversion__
+conversion 2__
+copycat__
+core enforcer__
+cosmic power__
+cotton guard__
+cotton spore__
+counter__
+covet__
+crabhammer__
+crafty shield__
+cross chop__
+cross poison__
+crunch__
+crush claw__
+crush grip__
+curse__
+dark pulse__
+dark void__
+dazzling gleam__
+defend order__
+defense curl__
+defog__
+destiny bond__
+detect__
+diamond storm__
+dig__
+disarming voice__
+discharge__
+dizzy punch__
+doom desire__
+double hit__
+double kick__
+double slap__
+double team__
+double-edge__
+draco meteor__
+dragon ascent__
+dragon breath__
+dragon claw__
+dragon dance__
+dragon pulse__
+dragon rage__
+dragon rush__
+dragon tail__
+drain punch__
+draining kiss__
+dream eater__
+drill peck__
+drill run__
+dual chop__
+dynamic punch__
+earth power__
+echoed voice__
+eerie impulse__
+egg bomb__
+electric terrain__
+electrify__
+electroweb__
+embargo__
+encore__
+endeavor__
+endure__
+entrainment__
+eruption__
+extrasensory__
+extreme speed__
+facade__
+fairy lock__
+fairy wind__
+fake out__
+fake tears__
+false swipe__
+feather dance__
+feint__
+feint attack__
+fell stinger__
+fiery dance__
+final gambit__
+fire blast__
+fire fang__
+fire pledge__
+fire punch__
+fire spin__
+flail__
+flame charge__
+flame wheel__
+flamethrower__
+flare blitz__
+flash__
+flash cannon__
+flatter__
+fling__
+flower shield__
+fly__
+flying press__
+focus blast__
+focus energy__
+focus punch__
+follow me__
+force palm__
+foresight__
+forest's curse__
+foul play__
+freeze shock__
+freeze-dry__
+frenzy plant__
+frost breath__
+frustration__
+fury attack__
+fury cutter__
+fury swipes__
+fusion bolt__
+fusion flare__
+future sight__
+gastro acid__
+gear grind__
+geomancy__
+giga drain__
+giga impact__
+glaciate__
+glare__
+grass knot__
+grass pledge__
+grass whistle__
+grassy terrain__
+growl__
+growth__
+grudge__
+guard split__
+guard swap__
+guillotine__
+gunk shot__
+gust__
+gyro ball__
+hail__
+hammer arm__
+happy hour__
+harden__
+haze__
+head charge__
+head smash__
+heal bell__
+heal block__
+heal order__
+heal pulse__
+healing wish__
+heart stamp__
+heart swap__
+heat crash__
+heavy slam__
+helping hand__
+hex__
+hidden power__
+high jump kick__
+hold back__
+hold hands__
+hone claws__
+horn attack__
+horn drill__
+horn leech__
+howl__
+hydro cannon__
+hydro pump__
+hyper beam__
+hyper fang__
+hyper voice__
+hyperspace fury__
+hyperspace hole__
+ice__
+ice beam__
+ice burn__
+ice fang__
+ice punch__
+ice shard__
+icicle crash__
+icicle spear__
+icy wind__
+imprison__
+ingrain__
+ion deluge__
+iron defense__
+iron head__
+iron tail__
+judgment__
+kinesis__
+king's shield__
+knock off__
+land's wrath__
+last resort__
+lava plume__
+leaf blade__
+leaf storm__
+leaf tornado__
+leech life__
+leech seed__
+leer__
+lick__
+light of ruin__
+light screen__
+lock-on__
+lovely kiss__
+low sweep__
+lucky chant__
+lunar dance__
+luster purge__
+mach punch__
+magic coat__
+magic room__
+magical leaf__
+magma storm__
+magnet bomb__
+magnet rise__
+magnetic flux__
+magnitude__
+mat block__
+me first__
+mean look__
+meditate__
+mega drain__
+mega kick__
+mega punch__
+megahorn__
+memento__
+metal burst__
+metal claw__
+metal sound__
+meteor mash__
+metronome__
+milk drink__
+mimic__
+mind reader__
+minimize__
+miracle eye__
+mirror coat__
+mirror move__
+mirror shot__
+misty terrain__
+moonblast__
+moonlight__
+morning sun__
+mud bomb__
+mud shot__
+mud sport__
+mud-slap__
+muddy water__
+mystical fire__
+nasty plot__
+natural gift__
+nature power__
+needle arm__
+night daze__
+night shade__
+night slash__
+nightmare__
+noble roar__
+nuzzle__
+oblivion wing__
+octazooka__
+odor sleuth__
+ominous wind__
+origin pulse__
+outrage__
+overheat__
+pain split__
+parabolic charge__
+parting shot__
+pay day__
+payback__
+peck__
+perish song__
+petal blizzard__
+petal dance__
+phantom force__
+pin missile__
+play nice__
+play rough__
+pluck__
+poison fang__
+poison gas__
+poison jab__
+poison powder__
+poison sting__
+poison tail__
+powder snow__
+power gem__
+power split__
+power swap__
+power trick__
+power whip__
+power-up punch__
+precipice blades__
+present__
+protect__
+psybeam__
+psych up__
+psychic__
+psycho boost__
+psycho cut__
+psycho shift__
+psyshock__
+psystrike__
+psywave__
+punishment__
+pursuit__
+quash__
+quick attack__
+quick guard__
+quiver dance__
+rage powder__
+rain dance__
+rapid spin__
+razor leaf__
+razor shell__
+razor wind__
+recover__
+recycle__
+reflect__
+reflect type__
+refresh__
+relic song__
+rest__
+retaliate__
+return__
+revenge__
+reversal__
+roar__
+roar of time__
+rock blast__
+rock climb__
+rock polish__
+rock slide__
+rock smash__
+rock throw__
+rock tomb__
+rock wrecker__
+role play__
+rolling kick__
+rollout__
+roost__
+rototiller__
+sacred fire__
+sacred sword__
+safeguard__
+sand attack__
+sand tomb__
+scary face__
+screech__
+searing shot__
+secret power__
+secret sword__
+seed bomb__
+seed flare__
+seismic toss__
+self-destruct__
+shadow ball__
+shadow claw__
+shadow force__
+shadow punch__
+shadow sneak__
+sharpen__
+sheer cold__
+shell smash__
+shift gear__
+shock wave__
+signal beam__
+silver wind__
+simple beam__
+sing__
+sketch__
+skill swap__
+skull bash__
+sky attack__
+sky drop__
+sky uppercut__
+slack off__
+sleep powder__
+sleep talk__
+sludge bomb__
+sludge wave__
+smack down__
+smelling salts__
+smog__
+smokescreen__
+snarl__
+snatch__
+snore__
+soak__
+soft-boiled__
+solar beam__
+spacial rend__
+spider web__
+spike cannon__
+spikes__
+spiky shield__
+spit up__
+spite__
+splash__
+stealth rock__
+steam eruption__
+steamroller__
+steel wing__
+sticky web__
+stockpile__
+stone edge__
+stored power__
+storm throw__
+strength__
+string shot__
+struggle bug__
+stun spore__
+submission__
+substitute__
+sucker punch__
+sunny day__
+super fang__
+superpower__
+supersonic__
+surf__
+swagger__
+swallow__
+sweet kiss__
+sweet scent__
+swift__
+switcheroo__
+swords dance__
+synchronoise__
+synthesis__
+tail glow__
+tail slap__
+tail whip__
+tailwind__
+take down__
+taunt__
+techno blast__
+teeter dance__
+telekinesis__
+teleport__
+thief__
+thousand arrows__
+thousand waves__
+thunder fang__
+thunder punch__
+thunder shock__
+thunder wave__
+thunderbolt__
+tickle__
+topsy-turvy__
+toxic spikes__
+transform__
+tri attack__
+trick__
+trick room__
+trick-or-treat__
+triple kick__
+trump card__
+twineedle__
+u-turn__
+uproar__
+v-create__
+vacuum wave__
+venom drench__
+venoshock__
+vice grip__
+vine whip__
+vital throw__
+volt switch__
+volt tackle__
+wake-up slap__
+water gun__
+water pledge__
+water pulse__
+water shuriken__
+water sport__
+water spout__
+waterfall__
+weather__
+wide guard__
+wild charge__
+will-o-wisp__
+wing attack__
+wish__
+withdraw__
+wonder room__
+wood hammer__
+work up__
+worry seed__
+wring out__
+x-scissor__
+yawn__
+zap cannon__
+zen headbutt__

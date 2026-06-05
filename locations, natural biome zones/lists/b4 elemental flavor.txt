@@ -1,0 +1,3551 @@
+smoldering__
+charred__
+ravaged__
+ruined__
+demolished__
+destroyed__
+wrecked__
+devastated__
+razed__
+flattened__
+leveled__
+obliterated__
+annihilated__
+decimated__
+dismantled__
+shattered__
+fragmented__
+pulverized__
+crushed__
+crumbled__
+collapsed__
+toppled__
+overturned__
+uprooted__
+displaced__
+scattered__
+strewn__
+littered__
+debris-filled__
+rubble-strewn__
+war-torn__
+battle-scarred__
+scarred__
+wounded__
+injured__
+bloodied__
+bruised__
+battered__
+broken__
+defeated__
+exhausted__
+drained__
+spent__
+weary__
+triumphant__
+victorious__
+celebratory__
+somber__
+mournful__
+reflective__
+contemplative__
+relieved__
+grateful__
+hopeful__
+determined__
+resilient__
+defiant__
+unbowed__
+undefeated__
+unbroken__
+reborn__
+transformed__
+renewed__
+rebuilt__
+restored__
+resurrected__
+rejuvenated__
+revitalized__
+regenerated__
+redeemed__
+miffed__
+huffed__
+chafed__
+nettled__
+ruffled__
+rubbed__
+vexed__
+galled__
+burned__
+smarting__
+stewing__
+simmering__
+boiling__
+flaring__
+ignited__
+kindled__
+inflamed__
+provoked__
+roused__
+stirred__
+agitated__
+unsettled__
+disturbed__
+upset__
+angry__
+furious__
+livid__
+enraged__
+incensed__
+irate__
+seething__
+fuming__
+raging__
+wrathful__
+infuriated__
+exasperated__
+indignant__
+outraged__
+incandescent__
+apoplectic__
+heated__
+steaming__
+burning__
+volcanic__
+explosive__
+fiery__
+hot-tempered__
+irascible__
+irritable__
+irked__
+peeved__
+annoyed__
+riled__
+antagonized__
+hostile__
+belligerent__
+bellicose__
+combative__
+aggressive__
+confrontational__
+pugnacious__
+acrimonious__
+bitter__
+resentful__
+disgruntled__
+mad__
+pissed__
+ticked off__
+riled up__
+worked up__
+fired up__
+on edge__
+snappy__
+short-tempered__
+cranky__
+crabby__
+grumpy__
+ill-tempered__
+sullen__
+surly__
+choleric__
+splenetic__
+vitriolic__
+venomous__
+virulent__
+caustic__
+scathing__
+bristling__
+huffing__
+storming__
+ranting__
+raving__
+frothing__
+wild__
+berserk__
+frenzied__
+unhinged__
+ferocious__
+fierce__
+savage__
+murderous__
+bloodthirsty__
+rabid__
+foaming__
+beside oneself__
+out of control__
+uncontrollable__
+ballistic__
+nuclear__
+thermonuclear__
+detonating__
+erupting__
+blowing up__
+losing it__
+snapping__
+cracking__
+furibund__
+truculent__
+wrought up__
+het up__
+afire__
+blazing__
+scalding__
+white-hot__
+red-hot__
+flaming__
+scorching__
+incendiary__
+tempestuous__
+stormy__
+turbulent__
+tumultuous__
+roiling__
+fulminating__
+thunderous__
+rancorous__
+embittered__
+envenomed__
+stung__
+pricked__
+needled__
+goaded__
+baited__
+biting__
+cutting__
+acerbic__
+acidic__
+corrosive__
+mordant__
+spiteful__
+vicious__
+feral__
+untamed__
+unbridled__
+unrestrained__
+uncontained__
+unchecked__
+unfettered__
+snorting__
+growling__
+snarling__
+roaring__
+howling__
+barking__
+baying__
+yowling__
+hissing__
+spitting__
+festering__
+brooding__
+chafing__
+burning up__
+heated up__
+possessed__
+demoniac__
+diabolical__
+hellish__
+satanic__
+fiendish__
+maniacal__
+banshee-like__
+excoriating__
+eviscerating__
+lacerating__
+flaying__
+gnashing__
+prickling__
+testy__
+tetchy__
+petulant__
+querulous__
+fractious__
+contentious__
+disputatious__
+argumentative__
+quarrelsome__
+cantankerous__
+curmudgeonly__
+ornery__
+snappish__
+waspish__
+peppery__
+crusty__
+thorny__
+prickly__
+touchy__
+thin-skinned__
+hot-blooded__
+passionate__
+fervent__
+zealous__
+impassioned__
+intense__
+vehement__
+fervid__
+ardent__
+displeased__
+dissatisfied__
+offended__
+affronted__
+insulted__
+slighted__
+wronged__
+crossed__
+thwarted__
+defied__
+opposed__
+challenged__
+soured__
+begrudging__
+acrid__
+harsh__
+sharp__
+pointed__
+edgy__
+moody__
+sulking__
+glowering__
+scowling__
+stinging__
+piercing__
+slashing__
+lashing__
+striking__
+hitting__
+pummeling__
+punching__
+smoking__
+searing__
+blistering__
+most-dangerous__
+high-risk__
+critical__
+severe__
+dire__
+extreme__
+drastic__
+terminal__
+mortal__
+catastrophic__
+calamitous__
+disastrous__
+ruinous__
+cataclysmic__
+ravaging__
+annihilating__
+obliterating__
+eradicating__
+demolishing__
+shattering__
+crushing__
+pulverizing__
+smashing__
+devastating__
+overwhelming__
+forceful__
+powerful__
+potent__
+vigorous__
+robust__
+mighty__
+indomitable__
+unyielding__
+relentless__
+remorseless__
+merciless__
+pitiless__
+ruthless__
+callous__
+cold-blooded__
+stone-hearted__
+unflinching__
+unwavering__
+resolute__
+tenacious__
+dogged__
+persistent__
+unrelenting__
+unabating__
+unceasing__
+ceaseless__
+perpetual__
+ever-present__
+looming__
+lurking__
+stalking__
+prowling__
+hunting__
+poised__
+ready__
+primed__
+armed__
+equipped__
+geared__
+loaded__
+charged__
+high-strung__
+taut__
+tense__
+wired__
+reactive__
+retaliatory__
+offensive__
+assaultive__
+invasive__
+intrusive__
+encroaching__
+impinging__
+pressuring__
+stressful__
+taxing__
+grueling__
+punishing__
+arduous__
+rigorous__
+stringent__
+exacting__
+intolerant__
+unforgiving__
+inexorable__
+dangerous__
+intimidating__
+lethal__
+destructive__
+threatening__
+menacing__
+perilous__
+hazardous__
+risky__
+unsafe__
+treacherous__
+precarious__
+volatile__
+unstable__
+unpredictable__
+inflammatory__
+provocative__
+antagonistic__
+warlike__
+militant__
+violent__
+brutal__
+predatory__
+carnivorous__
+ravenous__
+homicidal__
+deadly__
+fatal__
+renegade__
+maverick__
+formidable__
+redoubtable__
+daunting__
+imposing__
+alarming__
+frightening__
+terrifying__
+horrifying__
+chilling__
+nightmarish__
+sinister__
+cruel__
+barbaric__
+primitive__
+primal__
+hardcore__
+metal__
+heavy__
+nerve-wracking__
+blood-soaked__
+gore-filled__
+carnage__
+massacre__
+slaughter__
+mayhem__
+destruction__
+obliteration__
+annihilation__
+decimation__
+devastation__
+havoc__
+chaos__
+anarchy__
+rebellion__
+uprising__
+insurrection__
+mutiny__
+riot__
+warfare__
+battle__
+combat__
+fight__
+clash__
+brawl__
+melee__
+skirmish__
+conflict__
+struggle__
+strife__
+discord__
+turmoil__
+upheaval__
+revolution__
+apocalypse__
+armageddon__
+doomsday__
+ragnarok__
+peaceful__
+serene__
+tranquil__
+quiet__
+calm__
+still__
+placid__
+silent__
+restful__
+rejuvenating__
+soothing__
+calming__
+relaxing__
+refreshing__
+idyllic__
+picturesque__
+scenic__
+breathtaking__
+awe-inspiring__
+inspiring__
+majestic__
+grand__
+magnificent__
+stunning__
+spectacular__
+gorgeous__
+beautiful__
+harmonious__
+poetic__
+charming__
+delightful__
+pleasing__
+graceful__
+elegant__
+magical__
+enchanting__
+miraculous__
+ethereal__
+heavenly__
+transcendent__
+sublime__
+blissful__
+dreamlike__
+surreal__
+utopian__
+otherworldly__
+anxious__
+eager__
+restless__
+impatient__
+nervous__
+suspenseful__
+nail-biting__
+heart-pounding__
+breath-holding__
+sweat-inducing__
+adrenaline-fueled__
+heightened__
+alert__
+vigilant__
+wary__
+watchful__
+guarded__
+uneasy__
+apprehensive__
+fretful__
+worried__
+concerned__
+fearful__
+dread-filled__
+ominous__
+foreboding__
+gloomy__
+dark__
+spine-chilling__
+hair-raising__
+gut-wrenching__
+petrifying__
+bone-chilling__
+blood-curdling__
+terror-inducing__
+panic-inducing__
+powerless__
+weak__
+feeble__
+frail__
+fragile__
+delicate__
+incapacitated__
+helpless__
+vulnerable__
+defenseless__
+exposed__
+inadequate__
+insignificant__
+feeble-minded__
+unskilled__
+inexperienced__
+unprepared__
+novice__
+beginner__
+unarmed__
+unprotected__
+undefended__
+strong__
+sturdy__
+durable__
+hardened__
+brawny__
+beefy__
+muscular__
+athletic__
+agile__
+fit__
+capable__
+competent__
+gifted__
+proficient__
+trained__
+well-prepared__
+adept__
+skilled__
+seasoned__
+overpowered__
+invincible__
+unstoppable__
+unbeatable__
+indestructible__
+almighty__
+all-powerful__
+omnipotent__
+unmatched__
+unrivaled__
+supreme__
+dominant__
+superhuman__
+supernatural__
+godlike__
+titanic__
+colossal__
+unearthly__
+mythical__
+legendary__
+action__
+calmness__
+awe__
+vibrant__
+apocalyptic__
+atomic__
+adrenaline-pumping__
+heart-stopping__
+pulse-racing__
+high-octane__
+electrifying__
+chaotic__
+frenetic__
+hectic__
+daring__
+brave__
+valiant__
+heroic__
+jaw-dropping__
+epic__
+grandiose__
+mind-blowing__
+astonishing__
+astounding__
+paranormal__
+extraterrestrial__
+cosmic__
+futuristic__
+sci-fi__
+steampunk__
+cyberpunk__
+dystopian__
+corrupted__
+mutated__
+warped__
+twisted__
+cursed__
+demonic__
+infernal__
+darkened__
+malevolent__
+vile__
+malicious__
+nefarious__
+hexed__
+depraved__
+blighted__
+tainted__
+ghastly__
+spectral__
+evil__
+monstrous__
+wicked__
+malefic__
+brutalized__
+abominable__
+wraith-like__
+vengeful__
+extradimensional__
+radioactive__
+toxic__
+poisoned__
+contaminated__
+polluted__
+chemical__
+biohazard__
+septic__
+noxious__
+infected__
+pathogenic__
+biological__
+mutagenic__
+genetic__
+viral__
+infested__
+spliced__
+fungal__
+parasitic__
+symbiotic__
+bacterial__
+cytoplasmic__
+neural__
+chimeric__
+tissue__
+cellular__
+organismic__
+mycelial__
+grafted__
+cloned__
+biomimetic__
+plasmic__
+morphic__
+epidermal__
+eukaryotic__
+protozoan__
+microbial__
+xenobiotic__
+hybridized__
+transgenic__
+morphogenic__
+biomass__
+phytogenic__
+fibrous__
+sinewy__
+metabolic__
+lymphatic__
+hemolytic__
+osteogenic__
+weaponized__
+militarized__
+armored__
+fortified__
+augmented__
+reinforced__
+outfitted__
+enhanced__
+engineered__
+modified__
+altered__
+adapted__
+retrofitted__
+tactical__
+operational__
+utilized__
+configured__
+refashioned__
+customized__
+optimized__
+mechanized__
+converted__
+specialized__
+reworked__
+technified__
+reconstructed__
+streamlined__
+upgraded__
+repurposed__
+fitted__
+kitted__
+rigged__
+tuned__
+calibrated__
+boosted__
+mechanical__
+robotic__
+cybernetic__
+automated__
+digitized__
+electrified__
+nanoswarmed__
+programmed__
+ai-enhanced__
+cyber__
+digital__
+electromechanical__
+circuitry__
+mechatronic__
+bionic__
+synthetic__
+holographic__
+quantized__
+virtual reality__
+elemental__
+amphibious__
+fire__
+ice__
+storm__
+earth__
+wind__
+water__
+lightning__
+solar__
+lunar__
+tidal__
+seismic__
+geothermal__
+tornado__
+meteorological__
+polar__
+desert__
+oceanic__
+atmospheric__
+environmental__
+arcane__
+enchanted__
+mystic__
+eldritch__
+sorcerous__
+runic__
+witchcrafted__
+fae__
+alchemical__
+celestial__
+mythic__
+divine__
+charmed__
+transcendental__
+phantasmal__
+occult__
+astral__
+generic__
+acetic acid__
+acetone__
+acid potassium sulfate__
+sugar acid__
+ackey__
+alcali volatil__
+alcohol grain__
+alcohol sulfuris__
+alcohol wood__
+alum__
+alumina__
+antichlor__
+antifreeze__
+antimony black__
+antimony bloom__
+antimony glance__
+antimony red__
+aqua ammonia__
+aqua fortis__
+aqua regia__
+aromatic spirit ammonia__
+arsenic glass__
+azurite__
+asbestos__
+aspirin__
+baking soda__
+banana oil__
+barium white__
+benzol__
+soda bicarbonate__
+mercury bichloride__
+bichrome__
+bitter salt__
+black ash__
+black copper oxide__
+black lead__
+blanc-fixe__
+bleaching powder__
+blue copperas__
+blue lead__
+blue salts__
+blue stone__
+blue vitriol__
+bluestone__
+bone ash__
+bone black__
+boracic acid__
+borax__
+bremen blue__
+brimstone__
+burnt alum__
+burnt lime__
+burnt ochre__
+burnt ore__
+brine__
+antimony butter__
+tin butter__
+zinc butter__
+calomel__
+carbolic acid__
+carbonic acid gas__
+caustic lime__
+caustic potash__
+caustic soda__
+chalk__
+chile saltpeter__
+chile nitre__
+chinese red__
+chinese white__
+soda chloride__
+lime chloride__
+chrome alum__
+chrome green__
+chrome yellow__
+chromic acid__
+copperas__
+corrosive sublimate__
+corundum__
+ruby__
+sapphire__
+tartar cream__
+crocus powder__
+crystal carbonate__
+dechlor__
+diamond__
+emery powder__
+epsom salt__
+ethanol__
+farina__
+ferro prussiate__
+ferrum__
+flores martis__
+fluorspar__
+fixed white__
+sulfur flowers__
+formalin__
+french chalk__
+french vergidris__
+galena__
+glauber’s salt__
+green verditer__
+green vitriol__
+gypsum__
+hard oil__
+heavy spar__
+hydrocyanic acid__
+hypo__
+indian red__
+isinglass__
+jeweler’s rouge__
+killed spirits__
+lampblack__
+laughing gas__
+lead peroxide__
+lead protoxide__
+lime__
+lime slaked__
+limewater__
+liquor ammonia__
+litharge__
+lunar caustic__
+sulfur liver__
+lye__
+soda lye__
+magnesia__
+manganese black__
+marble__
+mercury oxide__
+black__
+methanol__
+methylated spirits__
+lime milk__
+magnesium milk__
+sulfur milk__
+muriate__
+muriatic acid__
+natron__
+nitre__
+nordhausen acid__
+vitriol oil__
+wintergreen oil__
+pear oil__
+pearl ash__
+permanent white__
+plaster__
+plumbago__
+potash__
+potassa__
+prussic acid__
+pyro__
+quicklime__
+quicksilver__
+red lead__
+red liquor__
+red prussiate__
+rochelle salt__
+rock salt__
+rouge__
+jeweler__
+rubbing alcohol__
+sal ammoniac__
+sal soda__
+salt__
+table__
+lemon salt__
+tartar salt__
+saltpeter__
+silica__
+slaked lime__
+soda ash__
+soda nitre__
+soluble glass__
+sour water__
+nitrous ether__
+sugar__
+lead sugar__
+sulfuric ether__
+talc or talcum__
+tin crystals__
+trona__
+unslaked lime__
+venetian red__
+verdigris__
+vienna lime__
+vinegar__
+vitamin c__
+vitriol__
+washing soda__
+water glass__
+white caustic__
+white lead__
+white vitriol__
+yellow prussiate__
+zinc vitriol__
+zinc white__
+charcoal__
+nitrous oxide__
+lead dioxide__
+lead oxide__
+lead monoxide__
+silver nitrate__
+magnesium oxide__
+metal chloride__
+hydrochloric acid__
+potassium nitrate__
+iron chloride__
+sulfuric acid__
+methyl salicylate__
+phosphoric acid__
+ferric ferrocyanide__
+copper acetoarsenite__
+mercury__
+lead tetraoxide__
+ammonium chloride__
+silicon dioxide__
+sodium silicate__
+ethyl nitrate__
+sucrose__
+lead acetate__
+ethyl ether__
+ascorbic acid__
+dihydrogen monoxide__
+zinc sulfate__
+iridescence__
+bioluminescence__
+prismatic__
+opalescent__
+phosphorescent__
+kaleidoscopic__
+crystalline__
+luminous__
+pearlescent__
+neon__
+radiant__
+fluorescent__
+shimmering__
+dichroic__
+refractive__
+scintillating__
+coruscating__
+effervescent__
+nacreous__
+chatoyant__
+auroral__
+fulgent__
+crepuscular__
+fulguration__
+pyrotechnic__
+chromatic__
+iridized__
+opaline__
+bioluminescent__
+chiaroscuro__
+nebulous__
+gaseous__
+plasmatic__
+mercurial__
+aurorae__
+twilight__
+gossamer__
+evanescent__
+translucent__
+diaphanous__
+nebular__
+vaporous__
+lustrous__
+scintillant__
+coruscant__
+refulgent__
+resplendent__
+fulgid__
+fulgurant__
+rutilant__
+candescent__
+incalescent__
+ignescent__
+pyrophoric__
+chroma__
+polychromatic__
+multichromatic__
+spectroscopic__
+iridescent__
+marbled__
+veined__
+striated__
+flecked__
+dappled__
+mottled__
+speckled__
+frosted__
+efflorescent__
+dendritic__
+arborescent__
+fractal__
+chameleon__
+metameric__
+trichroic__
+tetrachromatic__
+birefringent__
+anisotropic__
+polarized__
+polarizing__
+polariscopic__
+diffractive__
+dispersive__
+refringent__
+mycelium__
+chitinous__
+keratin__
+collagen__
+cellulosic__
+ligneous__
+wooden__
+vitreous__
+glazed__
+porcelain__
+stoneware__
+earthenware__
+terracotta__
+concrete__
+ferrocement__
+geodesic__
+tensegrity__
+viscous__
+gelatinous__
+mucilaginous__
+slimy__
+oozing__
+gooey__
+liquescent__
+viscid__
+mucoid__
+colloid__
+emulsion__
+suspension__
+mesh__
+rhizome__
+algorithmic__
+generative__
+procedural__
+iterative__
+recursive__
+emergent__
+complexified__
+stochastic__
+entropic__
+metamorphic__
+isomorphic__
+geomorphic__
+pareidolic__
+apophenic__
+synesthetic__
+syncretic__
+psychedelic__
+entheogenic__
+noetic__
+akashic__
+aethereal__
+numinous__
+chthonic__
+hypnagogic__
+oneiric__
+oniric__
+air__
+electricity__
+wood__
+light__
+darkness__
+poison__
+sound__
+psychic__
+time__
+space__
+gravity__
+plasma__
+laser__
+tachyon__
+neutron__
+radiation__
+magma__
+steam__
+normal__
+fighting__
+techno__
+nova__
+flying__
+ground__
+rock__
+aerogel__
+chrome__
+liquid crystal__
+bug__
+ghost__
+steel__
+antimatter__
+grass__
+electric__
+dragon__
+fairy__
+soul__
+nature__
+crystal__
+sand__
+mist__
+shadow__
+mirror__
+glass__
+explosion__
+rainbow__
+magic__
+bismuth__
+string__
+wire__
+nanomaterial__
+glowing__
+sonic__
+dimensional__
+aurora__
+gem__
+ember__
+unusual__
+smoke__
+void__
+gemstone__
+prism__
+acid__
+hurricane__
+whirlpool__
+meteor__
+star__
+illusion__
+quantum__
+magnetic__
+plague__
+bio__
+vortex__
+echo__
+chrono__
+frost__
+inferno__
+venom__
+melody__
+essence__
+odd__
+xenon gas__
+inkblot__
+marbleized__
+oil slick__
+topaz__
+galactic__
+molten glass__
+ethereal mist__
+eclipsed__
+spectrum__
+liquid gold__
+magnetite__
+silhouette__
+velvet__
+carbon fiber__
+thermal gradient__
+ombre__
+frostbite__
+spectral silk__
+sulfuric__
+ephemeral__
+galvanic__
+negative__
+energized__
+superpowered__
+godly__
+demon__
+angel__
+pastel__
+love__
+fireworks__
+horror__
+doll__
+weird__
+sludge__
+muck__
+mold__
+slime__
+wax__
+psycho__
+plastic__
+vinyl__
+dna__
+stylish__
+worker__
+racer__
+latex__
+shiny__
+hazmat__
+tentacle__
+alien__
+jungle__
+speed__
+lego__
+pearl__
+neuro__
+zap__
+memory erasure__
+hypnosis__
+trance__
+mind control__
+pacification__
+sleep__
+amnesia__
+enslavement__
+sedative__
+inebriation__
+intoxication__
+restraint__
+stasis__
+capture__
+brainwash__
+assimilation__
+transformation__
+polymorphing__
+fear__
+sonar__
+anxiety__
+delirium__
+energy vortex__
+cyclone__
+typhoon__
+blizzard__
+lunar dust__
+jovian gas__
+solar material__
+solar flare__
+rift__
+gravity vortex__
+pyre__
+thorazine__
+paralysis__
+entropy__
+gamma radiation__
+beta radiation__
+alpha radiation__
+positron__
+ion__
+phaser__
+graviton__
+ether__
+dark matter__
+synth__
+holo__
+electrostatic__
+circuit__
+data__
+photon__
+copper__
+silver__
+gold__
+cobalt__
+obsidian__
+basalt__
+moss__
+vine__
+root__
+thorn__
+ash__
+shock__
+rust__
+blast__
+holy__
+unholy__
+aether__
+nullification__
+blaze__
+spark__
+lead__
+stone__
+grav__
+rad__
+illumination__
+psionic__
+hard light__
+ultrasonic__
+thermoacoustic__
+petrification__
+vitrification__
+gelatinization__
+saponification__
+mummification__
+mineralization__
+fossilization__
+polymerization__
+ossification__
+metallization__
+carbonization__
+plasterification__
+ichorification__
+ceramification__
+encrustation__
+lithification__
+calcification__
+crystallization__
+transmutation__
+translocation__
+infatuation__
+zombification__
+ferrofluid__
+stupor__
+confusion__
+enrage__
+stupidification__
+dark-fire__
+hair__
+fur__
+fluff__
+ichor__
+ambrosia__
+candy__
+cotton candy__
+fire-ice__
+earth-wind-fire-water__
+harmless__
+cupid__
+snow__
+firecracker__
+firework__
+gunpowder__
+anti-freeze__
+cast iron__
+chaff__
+flak__
+voltage__
+stun__
+scrap__
+portal__
+noise__
+flux__
+microwave__
+energy__
+toxin__
+mass__
+mineral__
+confetti__
+glitter__
+birdseed__
+pepper__
+cinnamon__
+lubricant__
+laundry detergent__
+toilet cleaner__
+fabric softener__
+coffee bean__
+shampoo__
+dish soap__
+deodorant__
+cream__
+mayonaise__
+ketchup__
+money__
+coin__
+oats__
+wheat__
+soylent__
+mustard__
+coconut__
+pineapple__
+honeymelon__
+honey__
+popcorn__
+cantaloupe__
+grapefruit__
+banana__
+watermelon__
+peanuts__
+almonds__
+hazel nuts__
+butter__
+sunflower seed__
+flax seeds__
+pumpkin seed__
+raisin__
+milk__
+hummus__
+pesto__
+vegemite__
+mozarella__
+cheddar__
+parmesan__
+feta__
+caramel__
+lotion__
+olive__
+chilli__
+nutella__
+dough__
+syrup__
+strawberry jam__
+strawberry__
+lingonberry__
+raspberry__
+blueberry__
+turpentine__
+bleach__
+grease__
+epoxy__
+spit__
+floral__
+seed__
+hay__
+nectar__
+cement__
+cloning__
+fusion__
+radium__
+electron__
+gluon__
+paint__
+anti matter__
+singularity__
+nullwave__
+virus__
+bacteria__
+force__
+x-ray__
+black hole__
+zero-point__
+egg__
+fungus__
+spore__
+mutant__
+mutagen__
+dynamite__
+thunder__
+ammonia__
+blight__
+flesh__
+sinew__
+gore__
+meat__
+marrow__
+fat__
+skin__
+muscle__
+cartilage__
+blood__
+bone__
+rot__
+urine__
+fecal__
+sweat__
+bile__
+vomit__
+perfume__
+cologne__
+depleted uranium__
+tungsten__
+ultraviolet__
+infrared__
+radio wave__
+neutrino__
+cosmic ray__
+stellar remnant__
+big bang__
+temgrav__
+reality disruption__
+vacuum__
+fuel air__
+temporal__
+ink__
+petroleum__
+diesel__
+glue__
+super glue__
+oil__
+crude oil__
+fuel__
+rebar__
+thermite__
+nanocarbon__
+phase__
+mucus__
+sewage__
+trash__
+filth__
+medical__
+pharmaceutical__
+drug__
+stimulant__
+stim__
+organism__
+garbage__
+quake__
+tranquilizer__
+tranq__
+heat__
+thermal__
+thermic__
+white phosphorus__
+power__
+nerve__
+biocide__
+herbicide__
+pesticide__
+parasiticide__
+microbicide__
+germicide__
+fungicide__
+algaecide__
+insecticide__
+reptilicide__
+virucide__
+mammalicide__
+piscicide__
+molluscicide__
+phytocide__
+faunacide__
+protozoacide__
+crustacide__
+coelenterocide__
+sporicide__
+larvicide__
+echinocide__
+acaricide__
+photocide__
+xenocide__
+radiocide__
+thermocide__
+cryocide__
+electrocide__
+geocide__
+furrycide__
+avicide__
+pollution__
+floricide__
+ovicide__
+silvicide__
+lithocide__
+gemicide__
+energocide__
+weedicide__
+vermicide__
+arboricide__
+mariticide__
+ichthyocide__
+phycocide__
+repellent__
+attractant__
+lure__
+pheromone__
+kairomone__
+allomone__
+deterrent__
+detergent__
+soap__
+surfactant__
+emulsifier__
+disinfectant__
+sanitizer__
+deodorizer__
+solvent__
+sterilant__
+nitro__
+resin__
+clay__
+quartz__
+rubber__
+silicone__
+silk__
+helium__
+nitrogen__
+lithium__
+beryllium__
+boron__
+oxygen__
+fluorine__
+sodium__
+magnesium__
+aluminium__
+phosphorus__
+chlorine__
+argon__
+potassium__
+calcium__
+scandium__
+titanium__
+formaldehyde__
+dioxin__
+critter__
+avian__
+fish__
+reptile__
+mammal__
+psychoactive__
+amanita__
+cordyceps__
+teleportatium__
+repellium__
+vanadium__
+chromium__
+manganese__
+nickel__
+zinc__
+gallium__
+germanium__
+arsenic__
+selenium__
+bromine__
+krypton__
+rubidium__
+strontium__
+yttrium__
+zirconium__
+niobium__
+molybdenum__
+technetium__
+ruthenium__
+rhodium__
+palladium__
+cadmium__
+tin__
+antimony__
+tellurium__
+iodine__
+xenon__
+cesium__
+barium__
+lanthanum__
+cerium__
+praseodymium__
+neodymium__
+promethium__
+samarium__
+europium__
+gadolinium__
+terbium__
+dysprosium__
+holmium__
+erbium__
+thulium__
+ytterbium__
+lutetium__
+hafnium__
+tantalum__
+rhenium__
+osmium__
+iridium__
+platinum__
+thallium__
+polonium__
+astatine__
+radon__
+francium__
+actinium__
+thorium__
+protactinium__
+uranium__
+neptunium__
+plutonium__
+elerium__
+orichalcum__
+prometheum__
+vibranium__
+unobtainium__
+dilithium__
+eternium__
+adamantium__
+mythril__
+black powder__
+aluminum powder__
+magnesium powder__
+strontium nitrate__
+barium nitrate__
+copper compounds__
+titanium powder__
+potassium perchlorate__
+shellac__
+dextrin__
+granite__
+bamboo__
+cork__
+linoleum__
+aluminum__
+brass__
+limestone__
+sandstone__
+slate__
+quartzite__
+soapstone__
+travertine__
+flint__
+schist__
+gneiss__
+polyethylene__
+polypropylene__
+pvc__
+polystyrene__
+polycarbonate__
+acrylic__
+nylon__
+teflon__
+abs plastic__
+pet plastic__
+polyurethane__
+bakelite__
+epoxy resin__
+ldpe plastic__
+oak__
+mahogany__
+pine__
+cedar__
+maple__
+cherry__
+walnut__
+birch__
+teak__
+redwood__
+hickory__
+beech__
+fir__
+alabaster__
+emerald__
+amethyst__
+opal__
+garnet__
+aquamarine__
+peridot__
+turquoise__
+jade__
+citrine__
+onyx__
+spruce__
+sycamore__
+elm__
+alder__
+poplar__
+rosewood__
+ebony__
+hemlock__
+chestnut__
+larch__
+polyethylene foam__
+cellophane__
+phenolic resin__
+melamine__
+acetal__
+styrofoam__
+polyimide__
+dolomite__
+rhyolite__
+pumice__
+tuff__
+conglomerate__
+breccia__
+diorite__
+andesite__
+siltstone__
+shale__
+lapis lazuli__
+tourmaline__
+tanzanite__
+bloodstone__
+amber__
+alexandrite__
+malachite__
+spinel__
+chrysoprase__
+timber__
+tar__
+grout__
+tar paper__
+asphalt__
+fiberglass__
+ceramic__
+terrazzo__
+lumber__
+galvanized steel__
+stainless steel__
+bronze__
+pewter__
+wrought iron__
+duralumin__
+solder__
+inconel__
+nichrome__
+electrum__
+titanium alloy__
+zinc alloy__
+molybdenum alloy__
+tungsten carbide__
+magnalium__
+monel__
+isotope__
+nematocyst__
+neurotoxin__
+cytotoxin__
+hemotoxin__
+necrotoxin__
+myotoxin__
+cardiotoxin__
+ion channel toxin__
+enzymatic venom__
+coagulant__
+anticoagulant__
+tritium__
+clonium__
+infernium__
+thunderium__
+explosium__
+nitroglycerin__
+agitated neutron mass__
+cytolytic toxin__
+paralytic venom__
+envenomated hair__
+toxic secretion__
+toxic spray__
+virulent fluid__
+potent phytotoxin__
+venomous compound__
+paralytic secretion__
+neurotoxic saliva__
+hemorrhagic toxin__
+necrotic venom__
+dermonecrotic poison__
+cytotoxic venom__
+hepatotoxin__
+nephrotoxin__
+myonecrotic toxin__
+neuroparalytic toxin__
+procoagulant__
+platelet aggregator__
+irritant secretion__
+noxious spray__
+adhesive glue__
+repellent odor__
+chitinase__
+venom enzyme__
+digestive enzyme__
+proteolytic enzyme__
+lipolytic enzyme__
+byssus__
+bee wax__
+ant acid__
+formic acid__
+propolis__
+honeydew__
+ant resin__
+spider web adhesive__
+paper pulp__
+fungal biomass__
+ant fungus__
+termite fungus__
+ambergris__
+castor__
+castoreum__
+hyraceum__
+musk__
+urushiol__
+phoratoxin__
+batrachotoxin__
+epibatidine__
+maitotoxin__
+palytoxin__
+tetrodotoxin__
+ciguatoxin__
+gonyautoxin__
+yessotoxin__
+lectin__
+bombykol__
+seducin__
+solenopsin__
+venom allergen__
+chitosan__
+quercetin__
+allantoin__
+bufotenine__
+serotonin__
+histamine__
+melittin__
+apamin__
+charybdotoxin__
+dracula toxin__
+crotamine__
+nicotine__
+strychnine__
+grayanotoxins__
+lolitrems__
+pleuromutilin__
+pinnatoxin__
+okadaic acid__
+ryanodine__
+imperacin__
+lingzhine__
+torreyanic acid__
+allergen__
+carcinogen__
+teratogen__
+endocrine disruptor__
+phytoxin__
+mycotoxin__
+probiotic__
+antigen__
+vaccine__
+gaia__
+eden__
+hormone__
+enzyme__
+gene__
+embryotoxin__
+immunosuppressant__
+immunostimulant__
+anxiolytic__
+narcotic__
+analgesic__
+antipyretic__
+anticonvulsant__
+antihistamine__
+antispasmodic__
+antioxidant__
+antimicrobial__
+antibiotic__
+antiviral__
+brocade__
+georgette__
+muslin__
+crepe__
+taffeta__
+voile__
+chambray__
+seersucker__
+poplin__
+corduroy__
+burlap__
+flannel__
+lycra__
+microfiber__
+tartan__
+gabardine__
+batik__
+damask__
+terrycloth__
+cotton__
+wool__
+linen__
+polyester__
+rayon__
+spandex__
+chiffon__
+denim__
+satin__
+leather__
+fleece__
+tweed__
+jersey__
+cashmere__
+organza__
+tulle__
+jewel__
+sequin__
+lace__
+chenille__
+spider silk__
+stibnium__
+cuprum__
+aurum__
+plumbum__
+hydrargyrum__
+argentum__
+stannum__
+cadmia__
+tuttia__
+tutty__
+calamine__
+horn quicksilver__
+horn mercury__
+calx__
+chalcanthum__
+chrome orange__
+chrome red__
+paris yellow__
+leipzig yellow__
+cinnabar__
+vermilion__
+copper glance__
+cuprite__
+dutch white__
+flowers antimony__
+fool's gold__
+fulminating silver__
+fulminating gold__
+gold hydrazide__
+glass antimony__
+horn silver__
+argentum cornu__
+luna cornea__
+king's yellow__
+lapis solaris__
+bologna stone__
+lead fume__
+calx viva__
+marcasite__
+massicot__
+minium__
+naples yellow__
+cassel yellow__
+mercurius praecipitatus__
+mosaic gold__
+orpiment__
+pearl white__
+philosophers' wool__
+nix alba__
+white snow__
+powder algaroth__
+purple cassius__
+realgar__
+regulus antimony__
+resin copper__
+crocus__
+colcothar__
+stibnite__
+turpeth mineral__
+white arsenic__
+venetian white__
+zaffre__
+zinc blende__
+glauber's salt__
+sal alembroth__
+sal petrae__
+salt petra__
+saltpetre__
+nitrate potash__
+common salt__
+salt tartar__
+salt hartshorn__
+sal volatile__
+tin salt__
+red vitriol__
+sweet vitriol__
+spirit nitre__
+aqua ragia__
+spirit turpentine__
+oil turpentine__
+gum turpentine__
+aqua tofani__
+aqua vitae__
+aqua vita__
+spirit wine__
+butter antimony__
+oil antimony__
+butter tin__
+tartar oil__
+tartar deliquium__
+spirit vitriol__
+spirit box__
+pyroxylic spirit__
+spiritus fumans__
+spirit hartshorn__
+spirit salt__
+acidum salis__
+marine acid air__
+alkahest__
+azoth__
+blende__
+flowers sulfur__
+caustic wood alkali__
+caustic marine alkali__
+caustic volatile alkali__
+gum arabic__
+liver sulfur__
+lapis infernalis__
+pearlash__
+milk sulfur__
+lac sulphuris__
+soda__
+nitrum flammans__
+sugar lead__
+thion hudor__
+alstroemeria__
+amaryllis__
+anemone__
+angel's trumpet__
+anthurium__
+azalea__
+baby's-breath__
+begonia__
+bellflower__
+chinese bellflower__
+bird of paradise__
+black-eyed susan__
+bleeding heart__
+blueberry blossoms__
+bougainvillea__
+calla lily__
+camellia__
+carnation__
+red carnation__
+cerastium__
+chamomile__
+cherry blossoms__
+chinese lantern__
+chrysanthemum__
+clivia__
+clematis__
+clover__
+columbine__
+cockscomb__
+cornflower__
+cosmos__
+cymbidium__
+daffodil__
+dahlia__
+daisy__
+dimorphotheca__
+dandelion__
+dianthus__
+dipsacaceae__
+dusty miller__
+edelweiss__
+epiphyllum__
+eustoma lisianthus__
+flax__
+forget-me-not__
+forsythia__
+four o'clock__
+foxglove__
+freesia__
+fuchsia__
+hawthorn plant__
+hellebore__
+hibiscus__
+heliconia__
+hollyhock__
+hyacinth__
+hydrangea__
+genista__
+gentiana__
+geranium__
+gerbera__
+gladiolus__
+gloriosa__
+grass lily__
+great burnet__
+jasmine__
+iris__
+kalanchoe__
+kerria japonica__
+lantana__
+larkspur__
+lavender__
+lilac__
+lily__
+tiger lily__
+lily of the valley__
+lisianthus__
+magnolia__
+marigold__
+marsh marigold__
+mimosa__
+morning glory__
+moonflower__
+gourd blossom__
+nemophila__
+nigella__
+oleander__
+orange blossoms__
+orchid__
+oncidium__
+osmanthus__
+gold osmanthus__
+pansy__
+passion__
+paulownia__
+peach blossom__
+pentas__
+peony__
+perennial__
+periwinkle__
+persian speedwell__
+petunia__
+pieris japonica__
+plant__
+lotus__
+lily pad__
+potted plant__
+plum blossoms__
+plumeria__
+poinsettia__
+pomegranate__
+poppy__
+portulaca__
+potato__
+potentilla__
+rafflesia__
+ranunculus__
+buttercup__
+rapeseed blossoms__
+red ginger__
+reimu__
+rhododendron__
+rose__
+black rose__
+blue rose__
+brown rose__
+green rose__
+grey rose__
+orange rose__
+pink rose__
+purple rose__
+red rose__
+white rose__
+yellow rose__
+multicolored rose__
+rudbeckia__
+snapdragon__
+snowbell__
+snowdrop__
+spathiphyllum__
+spider lily__
+strawberry blossoms__
+sunflower__
+thistle__
+trumpet creeper__
+tulip__
+orange tulip__
+pink tulip__
+purple tulip__
+red tulip__
+white tulip__
+yellow tulip__
+water lily__
+wisteria__
+wolfsbane__
+violet__
+zinnia__
+absolute zero__
+acid green__
+aero__
+aero blue__
+african violet__
+air force blue raf__
+air force blue usaf__
+air superiority blue__
+alabama crimson__
+alice blue__
+alien armpit__
+alizarin crimson__
+alloy orange__
+almond__
+amaranth__
+amaranth deep purple__
+amaranth pink__
+amaranth purple__
+amaranth red__
+amazon__
+amazonite__
+american rose__
+android green__
+anti-flash white__
+antique brass__
+antique bronze__
+antique fuchsia__
+antique ruby__
+antique white__
+apple green__
+apricot__
+aqua__
+arctic lime__
+army green__
+artichoke__
+arylide yellow__
+ash grey__
+asparagus__
+atomic tangerine__
+auburn__
+aureolin__
+aurometalsaurus__
+avocado__
+awesome__
+aztec gold__
+azure__
+azure mist__
+azureish white__
+baby blue__
+baby blue eyes__
+baby pink__
+baby powder__
+baker-miller pink__
+ball blue__
+banana mania__
+banana yellow__
+bangladesh green__
+barbie pink__
+barn red__
+battery charged blue__
+battleship grey__
+bazaar__
+beau blue__
+beaver__
+beige__
+b'dazzled blue__
+big dip o’ruby__
+big foot feet__
+bisque__
+bistre__
+bistre brown__
+bitter lemon__
+bitter lime__
+bittersweet__
+bittersweet shimmer__
+black bean__
+black coral__
+black leather jacket__
+black olive__
+black shadows__
+blanched almond__
+blast-off bronze__
+bleu de france__
+blizzard blue__
+blond__
+blue__
+blue crayola__
+blue munsell__
+blue ncs__
+blue pantone__
+blue pigment__
+blue ryb__
+blue bell__
+blue bolt__
+blue-gray__
+blue-green__
+blue jeans__
+blue lagoon__
+blue-magenta violet__
+blue sapphire__
+blue-violet__
+blue yonder__
+bluebonnet__
+blush__
+bole__
+bondi blue__
+booger buster__
+boston university red__
+bottle green__
+boysenberry__
+brandeis blue__
+brick red__
+bright cerulean__
+bright green__
+bright lavender__
+bright lilac__
+bright maroon__
+bright navy blue__
+bright pink__
+bright turquoise__
+bright ube__
+bright yellow crayola__
+brilliant azure__
+brilliant lavender__
+brilliant rose__
+brink pink__
+british racing green__
+bronze yellow__
+brown traditional__
+brown__
+brown-nose__
+brown sugar__
+brown yellow__
+brunswick green__
+bubble gum__
+bubbles__
+bud green__
+buff__
+bulgarian rose__
+burgundy__
+burlywood__
+burnished brown__
+burnt orange__
+burnt sienna__
+burnt umber__
+byzantine__
+byzantium__
+cadet__
+cadet blue__
+cadet grey__
+cadmium green__
+cadmium orange__
+cadmium red__
+cadmium yellow__
+café au lait__
+café noir__
+cal poly pomona green__
+cambridge blue__
+camel__
+cameo pink__
+camouflage green__
+canary__
+canary yellow__
+candy apple red__
+candy pink__
+capri__
+caput mortuum__
+cardinal__
+caribbean green__
+carmine__
+carmine m&p__
+carmine pink__
+carmine red__
+carnation pink__
+carnelian__
+carolina blue__
+carrot orange__
+castleton green__
+catalina blue__
+catawba__
+cedar chest__
+ceil__
+celadon__
+celadon blue__
+celadon green__
+celeste__
+celestial blue__
+cerise__
+cerise pink__
+cerulean__
+cerulean blue__
+cerulean frost__
+cg blue__
+cg red__
+chamoisee__
+champagne__
+champagne pink__
+charleston green__
+charm pink__
+chartreuse traditional__
+chartreuse__
+cherry blossom pink__
+china pink__
+china rose__
+chinese violet__
+chlorophyll green__
+chocolate traditional__
+chocolate__
+cinereous__
+cinnamon[citation needed]__
+cinnamon satin__
+citron__
+claret__
+classic rose__
+cobalt blue__
+cocoa brown__
+coffee__
+columbia blue__
+congo pink__
+cool black__
+cool grey__
+copper crayola__
+copper penny__
+copper red__
+copper rose__
+coquelicot__
+coral__
+coral pink__
+coral red__
+coral reef__
+cordovan__
+corn__
+cornell red__
+cornflower blue__
+cornsilk__
+cosmic cobalt__
+cosmic latte__
+coyote brown__
+crimson__
+crimson glory__
+crimson red__
+cultured__
+cyan__
+cyan azure__
+cyan-blue azure__
+cyan cobalt blue__
+cyan cornflower blue__
+cyan process__
+cyber grape__
+cyber yellow__
+cyclamen__
+dark blue__
+dark blue-gray__
+dark brown__
+dark brown-tangelo__
+dark byzantium__
+dark candy apple red__
+dark cerulean__
+dark chestnut__
+dark coral__
+dark cyan__
+dark electric blue__
+dark goldenrod__
+dark gray x11__
+dark green__
+dark green x11__
+dark gunmetal__
+dark imperial blue__
+dark jungle green__
+dark khaki__
+dark lava__
+dark lavender__
+dark liver__
+dark liver horses__
+dark magenta__
+dark medium gray__
+dark midnight blue__
+dark moss green__
+dark olive green__
+dark orange__
+dark orchid__
+dark pastel blue__
+dark pastel green__
+dark pastel purple__
+dark pastel red__
+dark pink__
+dark powder blue__
+dark puce__
+dark purple__
+dark raspberry__
+dark red__
+dark salmon__
+dark scarlet__
+dark sea green__
+dark sienna__
+dark sky blue__
+dark slate blue__
+dark slate gray__
+dark spring green__
+dark tan__
+dark tangerine__
+dark taupe__
+dark terra cotta__
+dark turquoise__
+dark vanilla__
+dark violet__
+dark yellow__
+dartmouth green__
+davy's grey__
+debian red__
+deep aquamarine__
+deep carmine__
+deep carmine pink__
+deep carrot orange__
+deep cerise__
+deep champagne__
+deep chestnut__
+deep coffee__
+deep fuchsia__
+deep green__
+deep green-cyan turquoise__
+deep jungle green__
+deep koamaru__
+deep lemon__
+deep lilac__
+deep magenta__
+deep maroon__
+deep mauve__
+deep moss green__
+deep peach__
+deep pink__
+deep puce__
+deep red__
+deep ruby__
+deep saffron__
+deep sky blue__
+deep space sparkle__
+deep spring bud__
+deep taupe__
+deep tuscan red__
+deep violet__
+deer__
+denim blue__
+desaturated cyan__
+desert sand__
+desire__
+dim gray__
+dingy dungeon__
+dirt__
+dodger blue__
+dogwood rose__
+dollar bill__
+dolphin gray__
+donkey brown__
+drab__
+duke blue__
+dust storm__
+earth yellow__
+ecru__
+eerie black__
+eggplant__
+eggshell__
+egyptian blue__
+electric blue__
+electric crimson__
+electric cyan__
+electric green__
+electric indigo__
+electric lavender__
+electric lime__
+electric purple__
+electric ultramarine__
+electric violet__
+electric yellow__
+eminence__
+english green__
+english lavender__
+english red__
+english vermillion__
+english violet__
+eton blue__
+eucalyptus__
+fallow__
+falu red__
+fandango__
+fandango pink__
+fashion fuchsia__
+fawn__
+feldgrau__
+feldspar__
+fern green__
+ferrari red__
+field drab__
+fiery rose__
+firebrick__
+fire engine red__
+flame__
+flamingo pink__
+flattery__
+flavescent__
+flirt__
+floral white__
+fluorescent orange__
+fluorescent pink__
+fluorescent yellow__
+folly__
+forest green traditional__
+forest green__
+french beige__
+french bistre__
+french blue__
+french fuchsia__
+french lilac__
+french lime__
+french mauve__
+french pink__
+french plum__
+french puce__
+french raspberry__
+french rose__
+french sky blue__
+french violet__
+french wine__
+fresh air__
+fuchsia crayola__
+fuchsia pink__
+fuchsia purple__
+fuchsia rose__
+fulvous__
+fuzzy wuzzy__
+gainsboro__
+gamboge__
+gamboge orange brown__
+gargoyle gas__
+generic viridian__
+ghost white__
+giant's club__
+giants orange__
+ginger__
+glaucous__
+glossy grape__
+go green__
+gold metallic__
+golden__
+gold fusion__
+golden brown__
+golden poppy__
+golden yellow__
+goldenrod__
+granite gray__
+granny smith apple__
+grape__
+gray__
+gray-asparagus__
+gray-blue__
+green__
+green crayola__
+green munsell__
+green ncs__
+green pantone__
+green pigment__
+green ryb__
+green-blue__
+green-cyan__
+green lizard__
+green sheen__
+green-yellow__
+grizzly__
+grullo__
+guppie green__
+gunmetal__
+halayà úbe__
+han blue__
+han purple__
+hansa yellow__
+harlequin__
+harlequin green__
+harvard crimson__
+harvest gold__
+heart gold__
+heat wave__
+heidelberg red__
+heliotrope__
+heliotrope gray__
+heliotrope magenta__
+hollywood cerise__
+honolulu blue__
+hooker's green__
+hot magenta__
+hot pink__
+hunter green__
+iceberg__
+icterine__
+iguana green__
+illuminating emerald__
+imperial__
+imperial blue__
+imperial purple__
+imperial red__
+inchworm__
+independence__
+india green__
+indian yellow__
+indigo__
+indigo dye__
+infra red__
+interdimensional blue__
+international klein blue__
+international orange__
+irresistible__
+isabelline__
+islamic green__
+italian sky blue__
+ivory__
+japanese carmine__
+japanese indigo__
+japanese violet__
+jasper__
+jazzberry jam__
+jelly bean__
+jet__
+jonquil__
+jordy blue__
+june bud__
+jungle green__
+kelly green__
+kenyan copper__
+keppel__
+key lime__
+khaki__
+kiwi__
+kobe__
+kobi__
+kobicha__
+kombu green__
+ksu purple__
+ku crimson__
+la salle green__
+languid lavender__
+laser lemon__
+laurel green__
+lava__
+lavender floral__
+lavender blue__
+lavender blush__
+lavender gray__
+lavender indigo__
+lavender magenta__
+lavender mist__
+lavender pink__
+lavender purple__
+lavender rose__
+lawn green__
+lemon__
+lemon chiffon__
+lemon curry__
+lemon glacier__
+lemon lime__
+lemon meringue__
+lemon yellow__
+licorice__
+liberty__
+light apricot__
+light blue__
+light brown__
+light carmine pink__
+light cobalt blue__
+light coral__
+light cornflower blue__
+light crimson__
+light cyan__
+light deep pink__
+light french beige__
+light fuchsia pink__
+light goldenrod yellow__
+light gray__
+light grayish magenta__
+light green__
+light hot pink__
+light khaki__
+light medium orchid__
+light moss green__
+light orchid__
+light pastel purple__
+light pink__
+light red ochre__
+light salmon__
+light salmon pink__
+light sea green__
+light sky blue__
+light slate gray__
+light steel blue__
+light taupe__
+light thulian pink__
+light yellow__
+lilac luster__
+lime green__
+limerick__
+lincoln green__
+liseran purple__
+little boy blue__
+liver__
+liver dogs__
+liver organ__
+liver chestnut__
+lust__
+maastricht blue__
+macaroni and cheese__
+madder lake__
+magenta__
+magenta crayola__
+magenta dye__
+magenta pantone__
+magenta process__
+magenta haze__
+magenta-pink__
+magic mint__
+magic potion__
+maize__
+majorelle blue__
+manatee__
+mandarin__
+mango tango__
+mantis__
+mardi gras__
+maroon crayola__
+maroon__
+mauve__
+mauve taupe__
+mauvelous__
+maximum blue__
+maximum blue green__
+maximum blue purple__
+maximum green__
+maximum green yellow__
+maximum purple__
+maximum red__
+maximum red purple__
+maximum yellow__
+maximum yellow red__
+may green__
+maya blue__
+meat brown__
+medium aquamarine__
+medium blue__
+medium candy apple red__
+medium carmine__
+medium champagne__
+medium electric blue__
+medium jungle green__
+medium lavender magenta__
+medium orchid__
+medium persian blue__
+medium purple__
+medium red-violet__
+medium ruby__
+medium sea green__
+medium sky blue__
+medium slate blue__
+medium spring bud__
+medium spring green__
+medium taupe__
+medium turquoise__
+medium tuscan red__
+medium vermilion__
+medium violet-red__
+mellow apricot__
+mellow yellow__
+melon__
+metallic seaweed__
+metallic sunburst__
+mexican pink__
+middle blue__
+middle blue green__
+middle blue purple__
+middle red purple__
+middle green__
+middle green yellow__
+middle purple__
+middle red__
+middle yellow__
+middle yellow red__
+midnight__
+midnight blue__
+midnight green__
+eagle green__
+mikado yellow__
+mimi pink__
+mindaro__
+ming__
+minion yellow__
+mint__
+mint cream__
+mint green__
+misty moss__
+misty rose__
+moccasin__
+mode beige__
+moonstone blue__
+mordant red 19__
+moss green__
+mountain meadow__
+mountbatten pink__
+msu green__
+mughal green__
+mulberry__
+mummy's tomb__
+myrtle green__
+mystic maroon__
+nadeshiko pink__
+napier green__
+navajo white__
+navy__
+navy purple__
+neon carrot__
+neon fuchsia__
+neon green__
+new car__
+new york pink__
+non-photo blue__
+north texas green__
+nyanza__
+ocean blue__
+ocean boat blue__
+ocean green__
+ochre__
+office green__
+ogre odor__
+old burgundy__
+old gold__
+old heliotrope__
+old lace__
+old lavender__
+old mauve__
+old moss green__
+old rose__
+old silver__
+olive drab__
+olivine__
+opera mauve__
+orange crayola__
+orange pantone__
+orange ryb__
+orange__
+orange peel__
+orange-red__
+orange soda__
+orange-yellow__
+orchid pink__
+orioles orange__
+otter brown__
+outer space__
+outrageous orange__
+oxford blue__
+ou crimson red__
+pacific blue__
+pakistan green__
+palatinate blue__
+palatinate purple__
+pale aqua__
+pale blue__
+pale brown__
+pale carmine__
+pale cerulean__
+pale chestnut__
+pale copper__
+pale cornflower blue__
+pale cyan__
+pale gold__
+pale goldenrod__
+pale green__
+pale lavender__
+pale magenta__
+pale magenta-pink__
+pale pink__
+pale plum__
+pale red-violet__
+pale robin egg blue__
+pale silver__
+pale spring bud__
+pale taupe__
+pale turquoise__
+pale violet__
+pale violet-red__
+palm leaf__
+pansy purple__
+paolo veronese green__
+papaya whip__
+paradise pink__
+paris green__
+parrot pink__
+pastel blue__
+pastel brown__
+pastel gray__
+pastel green__
+pastel magenta__
+pastel orange__
+pastel pink__
+pastel purple__
+pastel red__
+pastel violet__
+pastel yellow__
+patriarch__
+payne's grey__
+peach__
+peach-orange__
+peach puff__
+peach-yellow__
+pear__
+pearl aqua__
+pearly purple__
+permanent geranium lake__
+persian blue__
+persian green__
+persian indigo__
+persian orange__
+persian pink__
+persian plum__
+persian red__
+persian rose__
+persimmon__
+peru__
+pewter blue__
+phlox__
+phthalo blue__
+phthalo green__
+picton blue__
+pictorial carmine__
+piggy pink__
+pine green__
+pink__
+pink pantone__
+pink flamingo__
+pink lace__
+pink lavender__
+pink-orange__
+pink pearl__
+pink raspberry__
+pink sherbet__
+pistachio__
+pixie powder__
+plum__
+plump purple__
+polished pine__
+pomp and power__
+popstar__
+portland orange__
+powder blue__
+princess perfume__
+princeton orange__
+prune__
+prussian blue__
+psychedelic purple__
+puce__
+puce red__
+pullman brown__
+pullman green__
+pumpkin__
+purple html__
+purple munsell__
+purple heart__
+purple mountain majesty__
+purple navy__
+purple pizzazz__
+purple plum__
+purple taupe__
+purpureus__
+queen blue__
+queen pink__
+quick silver__
+quinacridone magenta__
+rackley__
+radical red__
+raisin black__
+rajah__
+raspberry glace__
+raspberry pink__
+raspberry rose__
+raw sienna__
+raw umber__
+razzle dazzle rose__
+razzmatazz__
+razzmic berry__
+rebecca purple__
+red__
+red crayola__
+red munsell__
+red ncs__
+red pantone__
+red pigment__
+red ryb__
+red-brown__
+red devil__
+red-orange__
+red-purple__
+red salsa__
+red-violet__
+regalia__
+registration black__
+resolution blue__
+rhythm__
+rich black__
+rich brilliant lavender__
+rich carmine__
+rich electric blue__
+rich lavender__
+rich lilac__
+rich maroon__
+rifle green__
+roast coffee__
+robin egg blue__
+rocket metallic__
+roman silver__
+rose bonbon__
+rose dust__
+rose ebony__
+rose gold__
+rose madder__
+rose pink__
+rose quartz__
+rose red__
+rose taupe__
+rose vale__
+rosso corsa__
+rosy brown__
+royal azure__
+royal blue__
+royal fuchsia__
+royal purple__
+royal yellow__
+ruber__
+rubine red__
+ruby red__
+ruddy__
+ruddy brown__
+ruddy pink__
+rufous__
+russet__
+russian green__
+russian violet__
+rusty red__
+sacramento state green__
+saddle brown__
+safety orange__
+safety orange blaze orange__
+safety yellow__
+saffron__
+sage__
+st. patrick's blue__
+salmon__
+salmon pink__
+sand dune__
+sandstorm__
+sandy brown__
+sandy tan__
+sandy taupe__
+sangria__
+sap green__
+sapphire blue__
+sasquatch socks__
+satin sheen gold__
+scarlet__
+schauss pink__
+school bus yellow__
+screamin' green__
+sea blue__
+sea foam green__
+sea green__
+sea serpent__
+seal brown__
+seashell__
+selective yellow__
+sepia__
+shadow blue__
+shamrock green__
+sheen green__
+shimmering blush__
+shiny shamrock__
+shocking pink__
+shocking pink crayola__
+sienna__
+silver chalice__
+silver lake blue__
+silver pink__
+silver sand__
+sinopia__
+sizzling red__
+sizzling sunrise__
+skobeloff__
+sky blue__
+sky magenta__
+slate blue__
+slate gray__
+smalt dark powder blue__
+slimy green__
+smashed pumpkin__
+smitten__
+smokey topaz__
+smoky black__
+smoky topaz__
+solid pink__
+sonic silver__
+spartan crimson__
+space cadet__
+spanish bistre__
+spanish blue__
+spanish carmine__
+spanish crimson__
+spanish gray__
+spanish green__
+spanish orange__
+spanish pink__
+spanish red__
+spanish sky blue__
+spanish violet__
+spanish viridian__
+spicy mix__
+spiro disco ball__
+spring bud__
+spring frost__
+spring green__
+star command blue__
+steel blue__
+steel pink__
+steel teal__
+stil de grain yellow__
+stizza__
+stormcloud__
+straw__
+sugar plum__
+sunburnt cyclops__
+sunglow__
+sunny__
+sunray__
+sunset__
+sunset orange__
+super pink__
+sweet brown__
+tan__
+tangelo__
+tangerine__
+tangerine yellow__
+tango pink__
+tart orange__
+taupe__
+taupe gray__
+tea green__
+tea rose__
+teal__
+teal blue__
+teal deer__
+teal green__
+telemagenta__
+tenné tawny__
+terra cotta__
+thulian pink__
+tickle me pink__
+tiffany blue__
+tiger's eye__
+timberwolf__
+titanium yellow__
+tomato__
+toolbox__
+tractor red__
+trolley grey__
+tropical rain forest__
+tropical violet__
+true blue__
+tufts blue__
+tumbleweed__
+turkish rose__
+turquoise blue__
+turquoise green__
+turquoise surf__
+turtle green__
+tuscan__
+tuscan brown__
+tuscan red__
+tuscan tan__
+tuscany__
+twilight lavender__
+tyrian purple__
+ua blue__
+ua red__
+ube__
+ucla blue__
+ucla gold__
+ufo green__
+ultramarine__
+ultramarine blue__
+ultra pink__
+ultra red__
+umber__
+unbleached silk__
+united nations blue__
+university of california gold__
+unmellow yellow__
+up forest green__
+up maroon__
+upsdell red__
+urobilin__
+usafa blue__
+usc cardinal__
+usc gold__
+university of tennessee orange__
+utah crimson__
+van dyke brown__
+vanilla__
+vanilla ice__
+vegas gold__
+veronica__
+very light azure__
+very light blue__
+very light malachite green__
+very light tangelo__
+very pale orange__
+very pale yellow__
+violet ryb__
+violet-blue__
+violet-red__
+viridian__
+viridian green__
+vista blue__
+vivid amber__
+vivid auburn__
+vivid burgundy__
+vivid cerise__
+vivid cerulean__
+vivid crimson__
+vivid gamboge__
+vivid lime green__
+vivid malachite__
+vivid mulberry__
+vivid orange__
+vivid orange peel__
+vivid orchid__
+vivid raspberry__
+vivid red__
+vivid red-tangelo__
+vivid sky blue__
+vivid tangelo__
+vivid tangerine__
+vivid vermilion__
+vivid violet__
+vivid yellow__
+volt__
+wageningen green__
+warm black__
+waterspout__
+weldon blue__
+wenge__
+white__
+white smoke__
+wild blue yonder__
+wild orchid__
+wild strawberry__
+wild watermelon__
+willpower orange__
+windsor tan__
+wine__
+wine dregs__
+winter sky__
+winter wizard__
+wintergreen dream__
+wood brown__
+xanadu__
+yale blue__
+yankees blue__
+yellow__
+yellow crayola__
+yellow munsell__
+yellow ncs__
+yellow pantone__
+yellow process__
+yellow ryb__
+yellow-green__
+yellow orange__
+yellow sunshine__
+zinnwaldite brown__
+zomp__

@@ -1,0 +1,12 @@
+at day time,__
+at night time,__
+at dusk time,__
+at evening time,__
+at early day time,__
+at early night time,__
+at early dusk time,__
+at early evening time,__
+at late day time,__
+at late night time,__
+at late dusk time,__
+at late evening time,__

@@ -1,0 +1,885 @@
+doing a abrading move__
+doing a annihilating move__
+doing a battering move__
+doing a beating move__
+doing a bending move__
+doing a besting move__
+doing a blasting move__
+doing a blistering move__
+doing a bludgeoning move__
+doing a boiling move__
+doing a boring move__
+doing a bowing move__
+doing a branding move__
+doing a breaching move__
+doing a breaking move__
+doing a brushing move__
+doing a buckling move__
+doing a burning move__
+doing a bursting move__
+doing a carving move__
+doing a charring move__
+doing a chipping move__
+doing a chiseling move__
+doing a chopping move__
+doing a cleaving move__
+doing a clobbering move__
+doing a clouting move__
+doing a compacting move__
+doing a conquering move__
+doing a corroding move__
+doing a cracking move__
+doing a cratering move__
+doing a creasing move__
+doing a crinkling move__
+doing a crumbling move__
+doing a crumpling move__
+doing a crushing move__
+doing a damaging move__
+doing a decimating move__
+doing a defeating move__
+doing a demolishing move__
+doing a denting move__
+doing a deranging move__
+doing a destroying move__
+doing a devastating move__
+doing a dicing move__
+doing a disarranging move__
+doing a disassembling move__
+doing a disconnecting move__
+doing a disfiguring move__
+doing a disintegrating move__
+doing a disjoining move__
+doing a disjointing move__
+doing a dislocating move__
+doing a dislodging move__
+doing a dismembering move__
+doing a disorderly move__
+doing a disorganizing move__
+doing a dispelling move__
+doing a dispersing move__
+doing a displacing move__
+doing a disrupting move__
+doing a dissecting move__
+doing a dissolving move__
+doing a distorting move__
+doing a disuniting move__
+doing a dividing move__
+doing a dominating move__
+doing a dragging move__
+doing a drilling move__
+doing a eliminating move__
+doing a engraving move__
+doing a eradicating move__
+doing a erasing move__
+doing a eroding move__
+doing a etching move__
+doing a exploding move__
+doing a exterminating move__
+doing a extinguishing move__
+doing a flaking move__
+doing a folding move__
+doing a fracturing move__
+doing a freezing move__
+doing a frying move__
+doing a gashing move__
+doing a gouging move__
+doing a grating move__
+doing a grinding move__
+doing a grounding move__
+doing a hacking move__
+doing a hammering move__
+doing a imploding move__
+doing a incinerating move__
+doing a jagging move__
+doing a jerking move__
+doing a lacerating move__
+doing a leveling move__
+doing a mangling move__
+doing a marking move__
+doing a mashing move__
+doing a mastering move__
+doing a melting move__
+doing a mincing move__
+doing a mutilating move__
+doing a neutralizing move__
+doing a notching move__
+doing a obliterating move__
+doing a overcoming move__
+doing a overpowering move__
+doing a overturning move__
+doing a overwhelming move__
+doing a peeling move__
+doing a penetrating move__
+doing a perforating move__
+doing a piercing move__
+doing a pitting move__
+doing a polishing move__
+doing a pounding move__
+doing a pressing move__
+doing a pulling move__
+doing a pulverizing move__
+doing a pummeling move__
+doing a punching move__
+doing a puncturing move__
+doing a quelling move__
+doing a razing move__
+doing a removing move__
+doing a rendering move__
+doing a ripping move__
+doing a routing move__
+doing a rubbing move__
+doing a ruining move__
+doing a rupturing move__
+doing a rusting move__
+doing a sagging move__
+doing a sanding move__
+doing a sawing move__
+doing a scalding move__
+doing a scarring move__
+doing a scattering move__
+doing a scorching move__
+doing a scoring move__
+doing a scouring move__
+doing a scraping move__
+doing a scratching move__
+doing a scrubbing move__
+doing a searing move__
+doing a separating move__
+doing a severing move__
+doing a shattering move__
+doing a shearing move__
+doing a slamming move__
+doing a slapping move__
+doing a slashing move__
+doing a slicing move__
+doing a smacking move__
+doing a smashing move__
+doing a smiting move__
+doing a smushing move__
+doing a snapping move__
+doing a snuffing move__
+doing a spanking move__
+doing a splatting move__
+doing a splintering move__
+doing a splitting move__
+doing a squashing move__
+doing a squeezing move__
+doing a squishing move__
+doing a stabbing move__
+doing a stamping move__
+doing a subduing move__
+doing a sundered move__
+doing a sundering move__
+doing a suppressing move__
+doing a swatting move__
+doing a swiping move__
+doing a tearing move__
+doing a thrashing move__
+doing a toppling move__
+doing a trashing move__
+doing a triumphing move__
+doing a trouncing move__
+doing a tugging move__
+doing a twisting move__
+doing a uprooting move__
+doing a vanquishing move__
+doing a vaporizing move__
+doing a walloping move__
+doing a warping move__
+doing a wearing move__
+doing a whacking move__
+doing a whipping move__
+doing a whomping move__
+doing a whopping move__
+doing a wiping move__
+doing a wobbling move__
+doing a wrecking move__
+doing a wringing move__
+doing a wrinkling move__
+doing a yanking move__
+doing a zapping move__
+doing a standing move__
+doing a walking move__
+doing a running move__
+doing a sprinting move__
+doing a jogging move__
+doing a trotting move__
+doing a strolling move__
+doing a skipping move__
+doing a hopping move__
+doing a jumping move__
+doing a leaping move__
+doing a climbing move__
+doing a scaling move__
+doing a ascending move__
+doing a descending move__
+doing a crawling move__
+doing a crouching move__
+doing a kneeling move__
+doing a squatting move__
+doing a sitting move__
+doing a lying down move__
+doing a resting move__
+doing a lounging move__
+doing a reclining move__
+doing a sleeping move__
+doing a slouching move__
+doing a hunching move__
+doing a stretching move__
+doing a reaching move__
+doing a grasping move__
+doing a holding move__
+doing a shaking move__
+doing a waving move__
+doing a pointing move__
+doing a gesturing move__
+doing a posing move__
+doing a dancing move__
+doing a spinning move__
+doing a twirling move__
+doing a pirouetting move__
+doing a tiptoeing move__
+doing a waddling move__
+doing a shuffling move__
+doing a limping move__
+doing a staggering move__
+doing a swaying move__
+doing a stumbling move__
+doing a teetering move__
+doing a dangling move__
+doing a swinging move__
+doing a hanging move__
+doing a clinging move__
+doing a gripping move__
+doing a clasping move__
+doing a hugging move__
+doing a embracing move__
+doing a huddling move__
+doing a perching move__
+doing a balancing move__
+doing a tumbling move__
+doing a rolling move__
+doing a somersaulting move__
+doing a cartwheeling move__
+doing a flip flopping move__
+doing a tripping move__
+doing a falling move__
+doing a collapsing move__
+doing a sliding move__
+doing a gliding move__
+doing a skating move__
+doing a skiing move__
+doing a snowboarding move__
+doing a surfing move__
+doing a wakeboarding move__
+doing a skateboarding move__
+doing a cycling move__
+doing a biking move__
+doing a pedaling move__
+doing a swimming move__
+doing a diving move__
+doing a floating move__
+doing a treading water move__
+doing a paddling move__
+doing a rowing move__
+doing a kayaking move__
+doing a canoeing move__
+doing a sailing move__
+doing a flying move__
+doing a soaring move__
+doing a hovering move__
+doing a drifting move__
+doing a driving move__
+doing a riding move__
+doing a cruising move__
+doing a speeding move__
+doing a racing move__
+doing a chasing move__
+doing a fleeing move__
+doing a dodging move__
+doing a evading move__
+doing a sneaking move__
+doing a hiding move__
+doing a camouflaging move__
+doing a stalking move__
+doing a prowling move__
+doing a hunting move__
+doing a attacking move__
+doing a defending move__
+doing a sparring move__
+doing a wrestling move__
+doing a boxing move__
+doing a kickboxing move__
+doing a martial arts move__
+doing a grappling move__
+doing a sword fighting move__
+doing a archery move__
+doing a shooting move__
+doing a aiming move__
+doing a firing move__
+doing a reloading move__
+doing a throwing move__
+doing a catching move__
+doing a kicking move__
+doing a hitting move__
+doing a ducking move__
+doing a weaving move__
+doing a blocking move__
+doing a parrying move__
+doing a counterattacking move__
+doing a retreating move__
+doing a surrendering move__
+doing a submitting move__
+doing a yielding move__
+doing a fainting move__
+doing a dying move__
+doing a resurrecting move__
+doing a aiming at viewer move__
+doing a looking through scope move__
+doing a casing ejection move__
+doing a cleaning weapon move__
+doing a cocking gun move__
+doing a dual wielding move__
+doing a performing a magazine ejection move__
+doing a pointing gun move__
+doing a ready to draw move__
+doing a showing trigger discipline move__
+doing a triple wielding move__
+doing a two-handed move__
+doing a pointing gun towards sky above move__
+doing a nailing a headshot move__
+doing a doing target practice move__
+doing a zipping move__
+doing a darting move__
+doing a dashing move__
+doing a streaking move__
+doing a zooming move__
+doing a hurtling move__
+doing a whizzing move__
+doing a roaring move__
+doing a thundering move__
+doing a howling move__
+doing a rushing move__
+doing a barrelling move__
+doing a charging move__
+doing a blurring move__
+doing a accelerating move__
+doing a blitzing move__
+doing a bolting move__
+doing a directional move__
+doing a speeding ahead move__
+doing a darting ahead move__
+doing a zipping ahead move__
+doing a zooming ahead move__
+doing a soaring ahead move__
+doing a streaking ahead move__
+doing a blasting off move__
+doing a speeding off move__
+doing a burning rubber move__
+doing a revving up move__
+doing a flooring it move__
+doing a blowing past move__
+doing a passing by move__
+doing a overtaking move__
+doing a outpacing move__
+doing a pack leading move__
+doing a outrunning move__
+doing a outgunning move__
+doing a limit pushing move__
+doing a extreme speed move__
+doing a sound barrier breaking move__
+doing a hypersonic move__
+doing a supersonic move__
+doing a warp speed move__
+doing a lightspeed move__
+doing a hyperdrive move__
+doing a sub-light speed move__
+doing a at the speed of light move__
+doing a breaking the limits move__
+doing a supercharged move__
+doing a turbocharged move__
+doing a nitro-boosted move__
+doing a fuel-injected move__
+doing a overdrive move__
+doing a overclocked move__
+doing a turbo mode move__
+doing a blazing move__
+doing a white-hot move__
+doing a molten move__
+doing a incandescent move__
+doing a ignited move__
+doing a fired up move__
+doing a flaming hot move__
+doing a fiery fast move__
+doing a lightning fast move__
+doing a superheated move__
+doing a flashing move__
+doing a flaring move__
+doing a sparking move__
+doing a combusting move__
+doing a erupting move__
+doing a detonating move__
+doing a forceful move__
+doing a aggressive move__
+doing a surging move__
+doing a crashing move__
+doing a striking move__
+doing a charging ahead move__
+doing a pushing through move__
+doing a breaking through move__
+doing a overrunning move__
+doing a trampling move__
+doing a ramming move__
+doing a colliding move__
+doing a barreling move__
+doing a revving move__
+doing a flaming move__
+doing a igniting move__
+doing a torching move__
+doing a enflaming move__
+doing a flittering move__
+doing a sparkling move__
+doing a gleaming move__
+doing a radiating move__
+doing a sputtering move__
+doing a swarming move__
+doing a bombarding move__
+doing a ambushing move__
+doing a pushing move__
+doing a bashing move__
+doing a tromping move__
+doing a breaking the speed limit move__
+doing a driving forward move__
+doing a pushing forward move__
+doing a advancing move__
+doing a aerial move__
+doing a arm jump move__
+doing a back drop move__
+doing a back flip move__
+doing a back full twist move__
+doing a back hand plant move__
+doing a back hand spring move__
+doing a back roll move__
+doing a back spin move__
+doing a back vault move__
+doing a backflip bomb move__
+doing a bar kip move__
+doing a bar swing move__
+doing a barrel roll move__
+doing a barrel vault move__
+doing a box cutter move__
+doing a butterfly kick move__
+doing a butterfly twist move__
+doing a cartwheel move__
+doing a cast back move__
+doing a cat hang move__
+doing a cat leap move__
+doing a cat leap gainer move__
+doing a cat leap precision move__
+doing a cat leap roll move__
+doing a cat leap to rail move__
+doing a cat leap twist move__
+doing a cat pass move__
+doing a cat precision move__
+doing a cat run move__
+doing a cat to precision move__
+doing a climb over move__
+doing a climb up move__
+doing a crane move__
+doing a crane cat move__
+doing a dash bomb move__
+doing a dash twist move__
+doing a dash vault move__
+doing a devil drop move__
+doing a dive back hand spring move__
+doing a dive backflip move__
+doing a dive cat move__
+doing a dive cat leap move__
+doing a dive kong move__
+doing a dive monkey move__
+doing a dive precision move__
+doing a dive roll move__
+doing a dive roll bomb move__
+doing a dive roll precision move__
+doing a dive roll spin move__
+doing a dive roll to precision move__
+doing a dive roll to underbar move__
+doing a dive roll to underbar twist move__
+doing a dive roll twist move__
+doing a dive spin move__
+doing a dive to kong move__
+doing a double back hand spring move__
+doing a double backflip move__
+doing a double cat leap move__
+doing a double cat roll move__
+doing a double dive backflip move__
+doing a double dive cat move__
+doing a double dive roll move__
+doing a double front flip move__
+doing a double full twist move__
+doing a double kong move__
+doing a double kong precision move__
+doing a double kong roll move__
+doing a double leg move__
+doing a double monkey move__
+doing a double pop cat move__
+doing a double side flip move__
+doing a double twist move__
+doing a double wall run move__
+doing a down monkey move__
+doing a drop cat move__
+doing a drop precision move__
+doing a drop swing move__
+doing a drop to gainer move__
+doing a drop to roll move__
+doing a elbow swing move__
+doing a flow vault move__
+doing a foot plant move__
+doing a front cat leap move__
+doing a front flip move__
+doing a front flip to roll move__
+doing a front full twist move__
+doing a front hand spring move__
+doing a gainer move__
+doing a gate spin move__
+doing a gate vault move__
+doing a ghost precision move__
+doing a ghost step move__
+doing a ghost vault move__
+doing a handstand move__
+doing a handstand walk move__
+doing a inward front flip move__
+doing a inward side flip move__
+doing a kash vault move__
+doing a king kong move__
+doing a kong backflip move__
+doing a kong cat leap move__
+doing a kong gain move__
+doing a kong gainer move__
+doing a kong roll move__
+doing a kong speed move__
+doing a kong split move__
+doing a kong step move__
+doing a kong to backflip move__
+doing a kong to cat move__
+doing a kong to dive move__
+doing a kong to dive roll move__
+doing a kong to double backflip move__
+doing a kong to gainer move__
+doing a kong to gainer twist move__
+doing a kong to monkey move__
+doing a kong to precision move__
+doing a kong to roll move__
+doing a kong to roll twist move__
+doing a kong to side flip move__
+doing a kong underbar move__
+doing a kong vault move__
+doing a lache move__
+doing a lache gainer move__
+doing a lache precision move__
+doing a lazy turn move__
+doing a lazy vault move__
+doing a monkey plant move__
+doing a monkey precision move__
+doing a monkey rail move__
+doing a monkey spin move__
+doing a monkey to cat move__
+doing a monkey to dive roll move__
+doing a monkey underbar move__
+doing a monkey vault move__
+doing a muscle roll move__
+doing a muscle up move__
+doing a palm flip move__
+doing a palm side flip move__
+doing a palm spin move__
+doing a planche move__
+doing a plyo move__
+doing a pop cat move__
+doing a pop gainer move__
+doing a pop monkey move__
+doing a pop precision move__
+doing a pop reverse move__
+doing a pop spin move__
+doing a pop swing move__
+doing a pop to precision roll move__
+doing a pop to precision roll twist move__
+doing a pop underbar move__
+doing a pop vault move__
+doing a precision jump move__
+doing a quad kong move__
+doing a rail balance move__
+doing a rail balance to cat move__
+doing a rail balance walk move__
+doing a rail cat move__
+doing a rail cat hang move__
+doing a rail cat precision move__
+doing a rail dive move__
+doing a rail flip move__
+doing a rail flip precision move__
+doing a rail hand plant move__
+doing a rail handstand move__
+doing a rail kong move__
+doing a rail kong precision move__
+doing a rail kong to precision move__
+doing a rail roll move__
+doing a rail swing move__
+doing a rail tic tac move__
+doing a rail tic tac precision move__
+doing a rail underbar move__
+doing a rail underbar twist move__
+doing a rail walk move__
+doing a rail walk to cat leap move__
+doing a regrip move__
+doing a reverse cat to precision move__
+doing a reverse dash move__
+doing a reverse dive move__
+doing a reverse gainer move__
+doing a reverse kong move__
+doing a reverse monkey move__
+doing a reverse roll move__
+doing a reverse roll to precision move__
+doing a reverse speed vault move__
+doing a reverse underbar move__
+doing a reverse vault move__
+doing a rocket launcher move__
+doing a rocket spin move__
+doing a roll move__
+doing a roll bomb move__
+doing a roll cat move__
+doing a roll precision move__
+doing a roll underbar move__
+doing a safety vault move__
+doing a saut de bras move__
+doing a side dash move__
+doing a side flip move__
+doing a side flip precision move__
+doing a side kong move__
+doing a side precision move__
+doing a side roll move__
+doing a speed cat move__
+doing a speed kong move__
+doing a speed monkey move__
+doing a speed rail move__
+doing a speed split move__
+doing a speed step move__
+doing a speed vault move__
+doing a speed vault to cat move__
+doing a speed vault to kong move__
+doing a speed vault to rail move__
+doing a speed vault to underbar move__
+doing a spin backflip move__
+doing a spin precision move__
+doing a spin vault move__
+doing a split kong move__
+doing a step vault move__
+doing a swing gainer move__
+doing a swing side flip move__
+doing a swing through move__
+doing a swing through gainer move__
+doing a swing underbar move__
+doing a thief vault move__
+doing a tic tac move__
+doing a tic tac backflip move__
+doing a tic tac cat move__
+doing a tic tac dive move__
+doing a tic tac dive roll move__
+doing a tic tac gainer move__
+doing a tic tac kong move__
+doing a tic tac kong to precision move__
+doing a tic tac precision move__
+doing a tic tac step move__
+doing a tic tac step precision move__
+doing a tic tac to dive roll precision move__
+doing a tic tac twist move__
+doing a tornado kick move__
+doing a triple backflip move__
+doing a triple cat move__
+doing a triple kong move__
+doing a triple kong precision move__
+doing a triple monkey move__
+doing a triple side flip move__
+doing a triple side kong move__
+doing a turn down move__
+doing a turn down precision move__
+doing a turn vault move__
+doing a underbar move__
+doing a underbar gainer move__
+doing a underbar precision move__
+doing a underbar step move__
+doing a underbar to roll move__
+doing a underbar to roll twist move__
+doing a underbar twist move__
+doing a vault flip move__
+doing a wall climb move__
+doing a wall dive move__
+doing a wall flip move__
+doing a wall flip precision move__
+doing a wall pop move__
+doing a wall run move__
+doing a wall run twist move__
+doing a wall side flip move__
+doing a wall spin move__
+doing a wall walk move__
+doing a red-hot move__
+doing a blazing fast move__
+doing a light-speed move__
+doing a flamed move__
+doing a creating blazes move__
+doing a creating a flash move__
+doing a creating a flicker move__
+doing a creating a flare move__
+doing a volatile move__
+doing a unstable move__
+doing a fiery hot move__
+doing a raiding move__
+doing a onslaught move__
+doing a invasion move__
+doing a deluge move__
+doing a barrage move__
+doing a torrent move__
+doing a flood move__
+doing a tide move__
+doing a raid move__
+doing a wave move__
+doing a crash move__
+doing a offensive move__
+doing a charge move__
+doing a blitz move__
+doing a strike move__
+doing a blitzkrieg move__
+doing a breakdown move__
+doing a run over move__
+doing a break down move__
+doing a jab punch move__
+doing a cross punch move__
+doing a hook punch move__
+doing a uppercut punch move__
+doing a overhand punch move__
+doing a backfist punch move__
+doing a hammerfist punch move__
+doing a superman punch move__
+doing a front kick move__
+doing a roundhouse kick move__
+doing a side kick move__
+doing a back kick move__
+doing a spinning back kick move__
+doing a axe kick move__
+doing a hook kick move__
+doing a crescent kick move__
+doing a push kick move__
+doing a heel kick move__
+doing a jump kick move__
+doing a knee strike move__
+doing a shin kick move__
+doing a low kick move__
+doing a high kick move__
+doing a body kick move__
+doing a horizontal elbow strike move__
+doing a vertical elbow strike move__
+doing a spinning elbow strike move__
+doing a downward elbow strike move__
+doing a upward elbow strike move__
+doing a clinch knee strike move__
+doing a jumping knee strike move__
+doing a side knee strike move__
+doing a front knee strike move__
+doing a double leg takedown grapple move__
+doing a single leg takedown grapple move__
+doing a body lock grapple move__
+doing a clinch grapple move__
+doing a collar tie grapple move__
+doing a underhook grapple move__
+doing a overhook grapple move__
+doing a arm drag grapple move__
+doing a rear naked choke grapple move__
+doing a guillotine choke grapple move__
+doing a triangle choke grapple move__
+doing a arm triangle choke grapple move__
+doing a kimura grapple move__
+doing a armbar grapple move__
+doing a omoplata grapple move__
+doing a ankle lock grapple move__
+doing a kneebar grapple move__
+doing a heel hook grapple move__
+doing a toe hold move__
+doing a hip throw move__
+doing a shoulder throw move__
+doing a leg sweep throw move__
+doing a scissor throw move__
+doing a fireman's carry throw move__
+doing a suplex throw move__
+doing a belly-to-belly suplex move__
+doing a belly-to-back suplex move__
+doing a head and arm throw move__
+doing a toss throw move__
+doing a trip throw move__
+doing a sacrifice throw move__
+doing a full nelson hold move__
+doing a half nelson hold move__
+doing a bear hug hold move__
+doing a chicken wing hold move__
+doing a crucifix hold move__
+doing a side control hold move__
+doing a mount hold move__
+doing a guard hold move__
+doing a north-south position hold move__
+doing a back mount hold move__
+doing a high block move__
+doing a low block move__
+doing a inside block move__
+doing a outside block move__
+doing a parry block move__
+doing a shield block move__
+doing a check block move__
+doing a deflection block move__
+doing a forearm block move__
+doing a elbow block move__
+doing a palm strike move__
+doing a knife hand strike move__
+doing a ridge hand strike move__
+doing a chop move__
+doing a backhand strike move__
+doing a forearm strike move__
+doing a headbutt move__
+doing a spear hand strike move__
+doing a tiger claw strike move__
+doing a backhand slap move__
+doing a open hand slap move__
+doing a body blow move__
+doing a power blow move__
+doing a power hit move__
+doing a quick hit move__
+doing a inside leg sweep move__
+doing a outside leg sweep move__
+doing a flying knee move__
+doing a flying elbow move__
+doing a dropkick move__
+doing a jump kick aerial attack move__
+doing a superman punch aerial attack move__
+doing a flying knee aerial attack move__
+doing a flying elbow aerial attack move__
+doing a dropkick aerial attack move__
+doing a jumping roundhouse kick move__
+doing a jumping side kick move__
+doing a jumping front kick move__
+doing a jumping back kick move__
+doing a jumping hook kick move__
+doing a jumping axe kick move__
+doing a jumping knee move__
+doing a jumping punch move__
+doing a jumping elbow move__
+doing a arm pull move__
+doing a leg pull move__
+doing a body pull move__
+doing a shove push move__
+doing a shoulder push move__
+doing a body push move__
+doing a wrestling double leg takedown move__
+doing a wrestling single leg takedown move__
+doing a wrestling sprawl move__
+doing a wrestling pin move__
+doing a wrestling cradle move__
+doing a wrestling bridge move__
+doing a wrestling reversal move__
+doing a wrestling escape move__

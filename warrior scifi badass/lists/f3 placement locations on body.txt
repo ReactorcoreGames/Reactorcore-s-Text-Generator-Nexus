@@ -1,0 +1,25 @@
+wrist__
+hip__
+foot__
+forearm__
+hand__
+shoulder__
+chest__
+back__
+head__
+neck__
+thigh__
+knee__
+shin__
+ankle__
+elbow__
+finger__
+palm__
+toe__
+spine__
+calf__
+upper arm__
+lower arm__
+abdomen__
+upper leg__
+lower leg__

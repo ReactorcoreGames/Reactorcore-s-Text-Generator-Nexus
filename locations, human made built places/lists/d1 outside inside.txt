@@ -1,0 +1,4 @@
+outside,__
+inside,__
+exterior,__
+interior,__

@@ -1,0 +1,60 @@
+jar__
+bottle__
+water bottle__
+soda bottle__
+milk bottle__
+wine bottle__
+vase__
+pitcher__
+carafe__
+beaker__
+measuring cup__
+test tube__
+ornament__
+spherical ornament__
+terrarium__
+candy dish__
+bowl__
+ashtray__
+mortar__
+food storage container__
+tupperware-style container__
+rubbermaid-style container__
+deli container__
+salad container__
+takeout container__
+cup__
+canister__
+box__
+dropper bottle__
+spray bottle__
+squeeze bottle__
+wash bottle__
+display case__
+tube__
+quartz crucible__
+clear resin box__
+clear resin container__
+alabaster jar__
+selenite bowl__
+ice sculpture__
+bubble tea cup__
+smoothie cup__
+yogurt cup__
+parfait__
+parfait cup__
+hurricane__
+shot__
+mason jar__
+jam jar__
+baby bottle__
+spice shaker__
+honey jar__
+syrup dispenser__
+salt shaker__
+pepper shaker__
+cosmetic organizer__
+specimen jar__
+ball jar__
+preserving jar__
+spice jar__

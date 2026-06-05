@@ -1,0 +1,5430 @@
+gasoline
+kerosene
+jet fuel
+propane
+butane
+natural gas
+biomass
+biofuel
+ethanol
+methanol
+biodiesel
+coal
+peat
+lignite
+anthracite
+bitumen
+naphtha
+syngas
+hydrogen
+methane
+liquefied petroleum gas
+compressed natural gas
+liquefied natural gas
+synthesis gas
+fuel oil
+heating oil
+heavy fuel oil
+marine fuel oil
+wood pellets
+charcoal
+pellet fuel
+shale oil
+tar sands oil
+fischer-tropsch fuels
+renewable diesel
+green diesel
+pyrolysis oil
+dimethyl ether
+ammonia fuel
+butanol
+p-series fuels
+coal gas
+hydrotreated vegetable oil
+tall oil
+biogas
+waste vegetable oil
+black liquor
+refuse-derived fuel
+animal fat
+municipal solid waste fuel
+nuclear power
+electricity
+solar power
+wind power
+geothermal energy
+hydropower
+nuclear fuel
+synthetic gasoline
+compressed air
+tidal energy
+wave energy
+hydrogen fuel cells
+algae biofuel
+compressed biogas
+hydrated ethanol
+bunker fuel
+residue oil
+town gas
+wood chips
+corn ethanol
+sugarcane ethanol
+geothermal heat pump
+microbial fuel cells
+bagasse
+sugarcane waste
+landfill gas
+biodiesel blend
+synthetic natural gas
+solar thermal energy
+geothermal steam
+wood logs
+agricultural residues
+fallen leaves
+urban wood waste
+straw
+rice husks
+coconut oil
+jatropha oil
+palm oil biodiesel
+cottonseed oil
+switchgrass
+sorghum
+miscanthus
+hydropower storage
+pumped hydro storage
+flywheel energy storage
+thermal energy storage
+compressed air energy
+flow batteries
+solid oxide fuel cells
+bioethanol
+hydrogen gas
+wood briquettes
+vegetable oil
+rapeseed oil
+soybean oil
+canola oil
+tallow
+fish oil
+marine gas oil
+distillate fuel oil
+residual fuel oil
+methane hydrates
+coalbed methane
+peat briquettes
+pyrolysis gas
+coal slurry
+rubber tire fuel
+textile waste fuel
+used cooking oil
+tall oil fatty acid
+hydroprocessed esters
+fatty acids
+polymer waste fuel
+silage gas
+municipal sewage gas
+black carbon fuel
+palm kernel oil
+olive oil biodiesel
+animal manure biogas
+lignocellulosic biomass
+forest residue
+urban organic waste
+fermentation gas
+aquatic biomass
+sewage sludge
+bamboo biomass
+waste-to-energy fuel
+compressed hydrogen
+liquid hydrogen
+hydrogen peroxide
+oxidized metal fuel
+coal tar
+renewable natural gas
+solar fuel
+geothermal brine
+electrofuel
+alkaline fuel cells
+proton-exchange membrane fuel cells
+molten carbonate fuel cells
+direct methanol fuel cells
+butyl rubber fuel
+glycerol
+pine oil
+hazelnut oil
+walnut oil
+pistachio oil
+almond oil
+macadamia oil
+karanja oil
+kapok seed oil
+neem oil
+camelina oil
+pongamia oil
+poppy seed oil
+radish seed oil
+sunflower oil
+safflower oil
+microalgae oil
+macroalgae biomass
+seaweed biomass
+aquatic plant biomass
+perennial grass biomass
+industrial hemp
+peanut oil
+mustard seed oil
+cassava ethanol
+sweet sorghum ethanol
+switchgrass ethanol
+miscanthus ethanol
+corn stover ethanol
+wheat straw ethanol
+sugar beet ethanol
+bagasse ethanol
+pine ethanol
+poplar ethanol
+willow ethanol
+eucalyptus ethanol
+hybrid poplar ethanol
+hybrid willow ethanol
+cynara cardunculus oil
+cotton ethanol
+rubber seed oil
+moringa oil
+mahua oil
+argan oil
+shea butter oil
+rice bran oil
+date seed oil
+neon fuel
+plasma cells
+fusion cores
+zero-point energy
+nano-fuel
+synthetic plasma
+quantum flux fuel
+bioelectric gel
+liquid light
+hypercarbon
+neural network fuel
+dark matter reactor
+aetheric gas
+starlight condensate
+graviton particles
+chrono energy
+vortex fuel
+antimatter cells
+photon fuel
+tachyon drive
+psychoactive fuel
+cybernetic plasma
+synth-oil
+pulsar fuel
+neurofluid
+lumina essence
+electrolyte slurry
+void energy
+holographic fuel
+cryo fuel
+nano-plasma
+ether fuel
+neutronium
+bioluminescent algae
+liquid crystal fuel
+quantum foam
+exotic matter fuel
+cloning fuel
+virtual energy
+bio-nanite fuel
+synaptic charge
+core fuel
+cybernetic blood
+hyperion gas
+singularity fuel
+mech fuel
+techno plasma
+electro-fuel
+fusion gel
+dimensional energy
+pulse energy
+psychic energy
+holo-fuel
+arc reactor cells
+neon isotopes
+quantum entanglement fuel
+synthwave gel
+cryo-stabilized plasma
+neural infusion
+biotech fuel
+hyperfluid
+spectral energy
+cyborg power cells
+subspace fuel
+dark energy extract
+psionic energy
+genetic fuel
+fractal power
+bio-synthetic gel
+ion stream
+electrostatic fuel
+hyperdrive plasma
+augmentation fuel
+neuro-gel
+paradox fuel
+luminescence fuel
+synthetic blood fuel
+xeno-fuel
+photonic gel
+molecular energy
+phase shift fuel
+etherium
+augmentium
+neuro-catalyst
+virtual plasma
+radiant core
+nano-reactor cells
+implant power
+cyber-liquid
+machina fuel
+temporal energy
+psi-fuel
+electroplasm
+mecha fuel
+digital fuel
+void plasma
+astral fuel
+neural matrix fuel
+phantom energy
+echo fuel
+luminous essence
+hydrazine
+hypergolic propellant
+jet propellant
+refined petroleum
+liquid oxygen
+liquid methane
+monomethylhydrazine
+unsymmetrical dimethylhydrazine
+nitrogen tetroxide 
+hypergolic propellants
+solid rocket fuel
+hybrid rocket fuel
+cryogenic fuels
+bipropellant systems
+tripropellant systems
+liquid ammonia
+hydroxyl-terminated polybutadiene
+hydroxylammonium nitrate fuel oxidizer mixture
+green propellant infusion fuel
+liquid helium
+dinitrogen tetroxide
+liquid fluorine
+aluminium powder
+tetraethyl lead
+trimethylaluminium
+ethylene oxide
+ethane
+propylene
+deuterium
+helium-3
+nuclear fuel pellets
+hydrocarbon fuels
+isopropyl alcohol
+nitrous oxide
+peroxide-based fuels
+red fuming nitric acid
+hydrocarbon gel fuels
+silane
+ammonium perchlorate
+ammonium nitrate
+antimatter
+dark matter fuel
+quantum fluid
+neutron star extract
+stellar plasma
+quark-gluon plasma
+exotic matter
+tachyon fuel
+positronium
+hyperium
+celestial core extract
+neutrino fuel
+black hole hawking radiation
+graviton fuel
+aetherium
+neutrino plasma
+magnetar core residue
+anomalous matter
+superfluid helium
+virtual particle fuel
+exotic plasma	
+axion particles
+ether flux
+plasma stream
+gravimetric fuel	
+solar flare extract	
+hyperflux plasma
+aether core
+photon plasma
+element zero
+eternium
+megatronic gel
+fusion core residue
+neon-ion fluid	
+fusion plasma
+bio-organic fusion
+fractal energy crystals
+subatomic particle fuel
+gravitational wave energy
+pulsar core matter
+interstellar gas
+quantum foam extract
+synthetic stellar matter
+nebula gas
+supernova residue
+photonium
+crystal matrix fuel
+psionic energy extract
+hypernova remnant material
+singularity drive fuel
+plasmonic fuel
+cosmic ray condensate
+pulsar beam extract
+event horizon residue
+solar core plasma
+lunar regolith fuel
+stardust infusion
+power
+powered
+electric
+electrical
+motorized
+motor-driven
+automatic
+auto
+machine
+mechanical
+engine-driven
+battery-operated
+battery-powered
+cordless
+pneumatic
+air-powered
+hydraulic
+gas-powered
+gasoline-powered
+heavy-duty
+diy
+cybernetic
+bio-powered
+neuroprosthetic
+servomotor
+mechatronic
+technokinetic
+cybertronic
+nano-engine
+dynamo-core
+biowired
+neuraligned
+neurohacked
+fusionized
+xenomorphic
+tekdrive
+anarcotronic
+neurolinked
+wetware-driven
+memristor-based
+quantronic
+neuracine-fueled
+hyperdyne
+cyber-augmented
+cryptopowered
+datatronic
+virtusphered
+nanodyne
+techdrive
+cryodyne
+cybrofused
+xenopowered
+metabionics
+enercrypt
+quantumatics
+atomantic
+virtukinetic
+cryptogenic
+logismatic
+neurofracted
+metafused
+cyberweave
+logarhythmic
+xenomechanic
+neurofract
+cyberjacked
+virtwoven
+techmorphic
+neuropulse
+cryogene
+cyrolithic
+animectrics
+cyberectic
+atomechanical
+omnitanium
+hexacordite
+neutronium-reinforced
+graviplated
+polytribetic
+quantumforged
+ultraforged
+cyrilliumcore
+kyronbuilt
+hypermassive
+ultradense
+gravopunched
+cryostamped
+thermadured
+hypervulcanized
+gigapunched
+xenocarburized
+nanogirdered
+quantaloyed
+ferrocybrian
+cyberalloid
+ultraharden
+petravoxite
+hardlight
+hyperduralloy
+pykretium
+molecusteel
+inertramid
+xenoxerite
+metal-alloy
+neosteel
+titanium-x
+carbide-alloy
+chromium-steel
+vibra-alloy
+plasteel
+cerametal
+nanosteel
+titanium-carbide
+cyber-alloy
+starlite
+carbon-fiber-reinforced-titanium
+molybdenum-alloy
+armatite
+durasteel
+flexi-steel
+ceramic-glass
+nanoceramic
+bio-ceramic
+silica-aerogel
+ceraglass
+polyceramic
+hexaceramic
+alumina-ceramic
+fiberglass-composite
+metalloceramic
+polymer-composite
+graphene-composite
+carbon-nanotube-polymer
+plasma-infused-polymer
+kevlar-titanium-composite
+polykevlar
+duralumin-polymer
+silicone-tungsten-composite
+neopolymer
+elastosteel
+techno-plastic
+synthetic-exotic-material
+synth-bone
+bio-nanite-gel
+hyper-plasma
+energy-crystal
+liquid-metal
+quantum-alloy
+photonic-mesh
+neon-vibranium
+plasma-weave
+nano-foam
+psychoactive-alloy
+plasmaprene
+aramid-fiber
+reactive-gel
+holo-glass
+energetic-advanced-material
+ionite
+phased-plasma
+quantum-filament
+electro-metal
+luminite
+tesla-coil-alloy
+magneto-plasma
+tachyon-steel
+void-crystal
+biological-hybrid-material
+bio-alloy
+organic-metal
+chitin-composite
+bionanite
+synthe-sinew
+mycelium-fiber
+bioplasma
+genetically-modified-spider-silk
+organic-kevlar
+living-metal
+advanced-fictional-material
+psi-steel
+cryo-fiber
+ectoplasmic-alloy
+neuro-weave
+warp-steel
+phase-shift-polymer
+void-alloy
+stasis-metal
+quantum-foam
+mercurite
+venusite
+territe
+lunite
+aresite
+phobite
+deimite
+juvite
+europite
+ganysite
+callosite
+saturnite
+tiselite
+rhesite
+iapalloy
+uranite
+mirandite
+arielite
+umbrilloy
+oberonan
+neptulite
+tritite
+plutite
+charonium
+eridanite
+cerilloy
+pallenite
+hydrite
+neixite
+andromedan
+perseian
+triangulite
+cygnsotope
+cassiopeium
+auriganium
+gemilloy
+cancrite
+leoite
+virgite
+libryte
+scorpion-steel
+ophiulloy
+sagittarium
+capricite
+aquariun
+piscian-blend
+aritesite
+taurillium
+orionite
+eridianloy
+centaurion
+luputite
+coronium
+serpentium
+ophiuchite
+herculian-alloy
+lyranium
+cygnite
+pegasium
+draconian-steel
+carinium
+apusium
+chamaeleite
+volantium
+pyxidian-alloy
+antlium
+pavonium
+indium
+grusium
+phoenicite
+sculporium
+microscopium
+telescopium
+horologium
+reticulum
+fornacite
+eridanian-steel
+columban-alloy
+aetherium-weave
+shadowsteel
+chrono-alloy
+null-matrix
+solarnite
+graviton-mesh
+pulsar-steel
+radiant-crystal
+quasar-alloy
+thermo-plastic
+ion-weave
+phase-metal
+cryo-gel
+flux-core-material
+singularity-steel
+neutrino-polymer
+tachyon-filament
+light-weave
+phantom-alloy
+echo-metal
+temporal-glass
+void-silk
+stellarite
+umbra-steel
+aura-resin
+celestial-alloy
+nova-fiber
+cosmic-ceramic
+nebula-glass
+astral-polymer
+zenith-steel
+eclipse-metal
+quantum-silk
+prism-alloy
+helix-composite
+vortex-gel
+rune-etched-alloy
+dream-weave
+resonance-metal
+echo-resin
+shift-glass
+memory-alloy
+bio-syn-fiber
+terra-resin
+geode-crystal
+seismic-metal
+magma-ceramic
+glacier-steel
+storm-alloy
+sunstone
+moonstone
+sky-weave
+cloud-metal
+rain-glass
+mist-fiber
+frost-polymer
+ember-alloy
+ash-composite
+dust-gel
+night-steel
+dawn-resin
+aurora-glass
+comet-fiber
+asteroid-metal
+planet-alloy
+orbit-composite
+galaxy-resin
+universe-glass
+entropy-alloy
+chaosium
+equilibrium-steel
+concordium
+harmonic-polymer
+symmetry-glass
+asymmetrical-alloy
+fractal-metal
+infinite-weave
+finite-composite
+zero-point-gel
+paradox-resin
+illusion-metal
+mirage-alloy
+specter-fiber
+shadow-weave
+phantom-glass
+mystic-alloy
+oracle-resin
+prophecy-steel
+fate-weave
+destiny-fiber
+chrono-resin
+stasis-alloy
+time-weave
+warp-resin
+fold-metal
+phase-silk
+shift-alloy
+quantum-resin
+neutrino-steel
+tachyon-composite
+lumin-glass
+radiant-weave
+plasma-silk
+ion-gel
+flux-metal
+singular-alloy
+graviton-resin
+sol-fiber
+aether-glass
+void-metal
+subspace-alloy
+hyperspace-resin
+astral-fiber
+cosmic-weave
+nebula-gel
+zenith-glass
+eclipse-alloy
+aura-steel
+celestial-resin
+stellar-metal
+umbra-fiber
+rift-alloy
+shade-resin
+whisper-steel
+echo-glass
+dream-metal
+resonance-alloy
+memory-resin
+bio-syn-metal
+terra-silk
+geode-resin
+seismic-fiber
+magma-weave
+glacier-gel
+storm-glass
+sun-steel
+moon-alloy
+sky-resin
+cloud-fiber
+rain-metal
+mist-alloy
+frost-resin
+ember-gel
+ash-glass
+dust-fiber
+night-resin
+dawn-metal
+aurora-alloy
+comet-steel
+asteroid-weave
+planet-resin
+orbit-glass
+galaxy-metal
+universe-fiber
+entropy-resin
+chaos-alloy
+equilibrium-metal
+concord-glass
+harmony-resin
+symmetry-steel
+asymmetry-alloy
+fractal-fiber
+infinite-metal
+finite-resin
+zero-point-alloy
+paradox-steel
+illusion-glass
+mirage-resin
+specter-metal
+shadow-fiber
+mystic-steel
+oracle-fiber
+prophecy-resin
+fate-metal
+destiny-alloy
+chrono-metal
+stasis-fiber
+temporal-resin
+time-gel
+fold-alloy
+phase-fiber
+shift-metal
+quantum-gel
+neutrino-resin
+tachyon-glass
+lumin-metal
+radiant-alloy
+plasma-steel
+ion-fiber
+flux-glass
+singular-resin
+graviton-metal
+sol-alloy
+aether-resin
+void-fiber
+subspace-steel
+hyperspace-metal
+generic
+acetic acid
+acetone
+acid potassium sulfate
+sugar acid
+ackey
+alcali volatil
+alcohol grain
+alcohol sulfuris
+alcohol wood
+alum
+alumina
+antichlor
+antifreeze
+antimony black
+antimony bloom
+antimony glance
+antimony red
+aqua ammonia
+aqua fortis
+aqua regia
+aromatic spirit ammonia
+arsenic glass
+azurite
+asbestos
+aspirin
+baking soda
+banana oil 
+barium white
+benzol
+soda bicarbonate
+mercury bichloride
+bichrome
+bitter salt
+black ash
+black copper oxide
+black lead
+blanc-fixe
+bleaching powder
+blue copperas
+blue lead
+blue salts
+blue stone
+blue vitriol
+bluestone
+bone ash
+bone black
+boracic acid
+borax
+bremen blue
+brimstone
+burnt alum
+burnt lime
+burnt ochre
+burnt ore
+brine
+antimony butter
+tin butter
+zinc butter
+calomel
+carbolic acid
+carbonic acid gas
+caustic lime
+caustic potash
+caustic soda
+chalk
+chile saltpeter
+chile nitre
+chinese red
+chinese white
+soda chloride
+lime chloride
+chrome alum
+chrome green
+chrome yellow
+chromic acid
+copperas
+corrosive sublimate
+corundum
+ruby
+sapphire
+tartar cream
+crocus powder
+crystal carbonate
+dechlor
+diamond
+emery powder
+epsom salt
+farina
+ferro prussiate
+ferrum
+flores martis
+fluorspar
+fixed white
+sulfur flowers
+formalin
+french chalk
+french vergidris
+galena
+glauber’s salt
+green verditer
+green vitriol
+gypsum
+hard oil
+heavy spar
+hydrocyanic acid
+hypo
+indian red
+isinglass
+jeweler’s rouge
+killed spirits
+lampblack
+laughing gas
+lead peroxide
+lead protoxide
+lime
+lime slaked
+limewater
+liquor ammonia
+litharge
+lunar caustic
+sulfur liver
+lye
+soda lye
+magnesia
+manganese black
+marble
+mercury oxide
+black
+methylated spirits
+lime milk
+magnesium milk
+sulfur milk
+muriate
+metal
+muriatic acid
+natron
+nitre
+nordhausen acid
+vitriol oil
+wintergreen oil
+orthophosphoric acid
+paris blue
+paris green
+paris white
+pear oil 
+pearl ash
+permanent white
+plaster
+plumbago
+potash
+potassa
+precipitated chalk
+prussic acid
+pyro
+quicklime
+quicksilver
+red lead
+red liquor
+red prussiate
+rochelle salt
+rock salt
+rouge 
+jeweler’s
+rubbing alcohol
+sal ammoniac
+sal soda
+salt
+table
+lemon salt
+tartar salt
+saltpeter
+silica
+slaked lime
+soda ash
+soda nitre
+soluble glass
+sour water
+nitrous ether
+sugar
+lead sugar
+sulfuric ether
+talc or talcum
+tin crystals
+trona
+unslaked lime
+venetian red
+verdigris
+vienna lime
+vinegar
+vitamin c
+vitriol
+washing soda
+water
+water glass
+white caustic
+white lead
+white vitriol
+yellow prussiate
+zinc vitriol
+zinc white
+chemical name
+ethanoic acid
+dimethyl ketone
+2-propanone
+potassium bisulfate
+oxalic acid
+nitric acid
+ammonium hydroxide
+ethyl alcohol
+carbon disulfide
+methyl alcohol
+aluminum potassium sulfate
+aluminum oxide
+sodium thiosulfate
+ethylene glycol
+antimony trisulfide
+antimony trioxide
+antimony oxysulfide
+aqueous solution
+nitrohydrochloric acid
+ammonia in alcohol
+arsenic trioxide
+mineral form
+copper carbonate
+magnesium silicate
+acetylsalicylic acid
+sodium bicarbonate
+isoamyl acetate
+barium sulfate
+benzene
+sodium hydrogen carbonate
+mercuric chloride
+potassium dichromate
+magnesium sulfate
+crude form
+sodium carbonate
+cupric oxide
+graphite
+carbon
+chlorinated lime
+calcium hypochlorite
+copper sulfate
+crystals
+lead sulfate
+nickel sulfate
+crude calcium phosphate
+crude animal charcoal
+boric acid
+sodium borate
+sodium tetraborate
+basic copper carbonate
+sulfur
+anhydrous potassium
+aluminum sulfate
+calcium oxide
+ferric oxide
+iron oxide
+aqueous sodium
+chloride solution
+antimony trichloride
+anhydrous stannic chloride
+zinc chloride
+mercury chloride
+mercurous chloride
+phenol
+carbon dioxide
+calcium hydroxide
+potassium hydroxide
+sodium hydroxide
+calcium carbonate
+sodium nitrate
+basic lead chromate
+zinc oxide
+sodium hypochlorite
+chromic potassium sulfate
+chromium oxide
+lead chromate
+chromium trioxide
+ferrous sulfate
+iron sulfate
+mercury  chloride
+chiefly aluminum oxide
+potassium bitartrate
+sodium thiophosphate
+carbon crystal
+impure aluminum oxide
+starch
+potassium ferricyanide
+iron
+anhydride iron  chloride
+natural calcium fluoride
+metal oxide
+aqueous formaldehyde solution
+natural magnesium silicate
+basic copper acetate
+natural lead sulfide
+sodium sulfate
+ferrous sulfate crystals
+natural calcium sulfate
+boiled linseed oil
+hydrogen cynanide
+sodium thiosulfate solution
+ferric oxide iron oxide
+agar-agar gelatin
+crude carbon
+lead dioxide
+lead oxide
+lead monoxide
+ammonium hydroxide solution
+silver nitrate
+sufurated potash
+magnesium oxide
+manganese and iron dioxide
+mainly calcium carbonate
+mercurous oxide
+magnesium hydroxide
+precipitated sulfur
+metal chloride
+hydrochloric acid
+potassium nitrate
+fuming sulfuric acid
+deliquescent anhydrous 
+iron chloride
+sulfuric acid
+methyl salicylate
+phosphoric acid
+ferric ferrocyanide
+copper acetoarsenite
+powdered calcium carbonate
+potassium carbonate
+calcium sulfate
+hydrogen cyanide
+tetrasodium pyrophosphate
+mercury
+lead tetraoxide
+aluminum acetate solution
+potassium ferrocyanide
+sodium ferrocyanide
+potassium sodium 
+tartrate tetrahydrate
+sodium chloride
+ammonium chloride
+potassium binoxalate
+silicon dioxide
+sodium silicate
+dilute sulfuric acid
+ethyl nitrate
+sucrose
+lead acetate
+ethyl ether
+stannous chloride
+natural sodium carbonate
+impure dilute acetic acid
+ascorbic acid
+dihydrogen monoxide
+basic lead carbonate
+zinc sulfate crystals
+zinc sulfate
+iridescence
+bioluminescence
+prismatic
+opalescent
+phosphorescent
+kaleidoscopic
+crystalline
+luminous
+holographic
+pearlescent
+neon
+incandescent
+radiant
+fluorescent
+shimmering
+dichroic
+refractive
+scintillating
+coruscating
+effervescent
+nacreous
+chatoyant
+auroral
+fulgent
+crepuscular
+fulguration
+pyrotechnic
+spectral
+chromatic
+iridized
+opaline
+bioluminescent
+chiaroscuro
+nebulous
+gaseous
+plasmatic
+mercurial
+aurorae
+twilight
+gossamer
+evanescent
+translucent
+diaphanous
+ethereal
+nebular
+vaporous
+lustrous
+scintillant
+coruscant
+refulgent
+resplendent
+fulgid
+fulgurant
+rutilant
+candescent
+incalescent
+ignescent
+pyrophoric
+chroma
+polychromatic
+multichromatic
+spectroscopic
+iridescent
+marbled
+veined
+striated
+flecked
+dappled
+mottled
+speckled
+frosted
+efflorescent
+dendritic
+arborescent
+fractal
+chameleon
+metameric
+trichroic
+tetrachromatic
+birefringent
+anisotropic
+polarized
+polarizing
+polariscopic
+diffractive
+dispersive
+refringent
+caustic
+chemiluminescent
+triboluminescent
+electroluminescent
+radioluminescent
+cathodoluminescent
+photoluminescent
+thermoluminescent
+sonoluminescent
+piezoluminescent
+crystalloluminescent
+lyoluminescent
+mechanoluminescent
+metallic
+circuitry
+silicon
+microchips
+fiberoptic
+polymeric
+plastics
+thermoplastic
+elastomeric
+composites
+alloys
+ferrous
+nonferrous
+stainless
+galvanized
+anodized
+enameled
+patinated
+tarnished
+oxidized
+corroded
+interlaced
+woven
+braided
+knitted
+fibrous
+filamentous
+capillary
+tubular
+coaxial
+stranded
+tessellated
+segmented
+articulated
+biomimetic
+biomimicry
+biomorphic
+biotechnological
+bioengineered
+biofabricated
+bioplastic
+mycelium
+chitinous
+keratin
+collagen
+cellulosic
+ligneous
+wooden
+plywood
+particleboard
+fiberboard
+veneer
+laminate
+parquetry
+marquetry
+inlaid
+intarsia
+robotics
+servomechanisms
+actuators
+hydraulics
+pneumatics
+gears
+cogs
+sprockets
+fulcrums
+levers
+pulleys
+linkages
+cams
+ratchets
+bearings
+bushings
+fasteners
+rivets
+welds
+solders
+resins
+adhesives
+sealants
+ceramics
+refractories
+cermets
+vitreous
+glazed
+porcelain
+stoneware
+earthenware
+terracotta
+concrete
+ferrocement
+geodesic
+tensegrity
+origamic
+kirigami
+tesselated
+voronoi
+triply
+periodic
+quasicrystalline
+supramolecular
+nanomaterials
+nanotubes
+graphene
+aerogels
+metamaterials
+auxetics
+electrorheological
+magnetorheological
+electroactive
+piezoelectric
+pyroelectric
+ferroelectric
+thermochromic
+photochromic
+hydrochromic
+halochromic
+viscous
+gelatinous
+mucilaginous
+slimy
+oozing
+gooey
+liquescent
+viscid
+mucoid
+colloid
+emulsion
+suspension
+hydrocolloid
+hydrogel
+curdled
+clotted
+coagulated
+flocculated
+membranous
+encapsulated
+vesicular
+alveolar
+spongiform
+areolar
+cancellous
+osseous
+cartilaginous
+gristly
+fibrocartilaginous
+adipose
+fatty
+oleaginous
+sebaceous
+ceruminous
+lactescent
+resinous
+gummy
+pitchy
+sappy
+glutinous
+colloidal
+pulpy
+juicy
+succulent
+crisp
+turgid
+flaccid
+wilted
+desiccated
+hygrometric
+hydrated
+anhydrous
+xerophilic
+hygroscopic
+deliquescent
+amorphous
+protoplasmic
+cytoplasmic
+hematic
+sanguine
+ichorous
+purulent
+suppurating
+exuding
+seeping
+dripping
+dribbling
+perspiring
+transudating
+lachrymose
+lachrymatory
+lachrymal
+teary
+rheumy
+phlegmatic
+pituitous
+mucous
+mucosal
+albuminous
+albuminoid
+proteinaceous
+caseic
+caseated
+cheesy
+butyraceous
+unguent
+linctus
+demulcent
+emollient
+unctuosity
+lubricious
+slippery
+adipocerous
+oleocerous
+cyberspace
+virtual
+augmented
+simulated
+hologrammatic
+stereogrammatic
+parallax
+volumetric
+tesseract
+hypercube
+multidimensional
+extradimensional
+hyperspace
+subspace
+metaverse
+noosphere
+infosphere
+cybersphere
+datasphere
+cryptoverse
+blockchain
+decentralized
+distributed
+peer-to-peer
+mesh
+rhizome
+algorithmic
+generative
+procedural
+iterative
+recursive
+emergent
+complexified
+chaotic
+stochastic
+entropic
+metamorphic
+morphogenic
+isomorphic
+geomorphic
+pareidolic
+apophenic
+synesthetic
+syncretic
+psychedelic
+entheogenic
+noetic
+akashic
+astral
+aethereal
+phantasmal
+numinous
+eldritch
+chthonic
+hypnagogic
+oneiric
+oniric
+dreamlike
+visionary
+transcendent
+transdimensional
+ultradimensional
+interdimensional
+multiversal
+xenospheric
+cosmogonic
+cosmogenic
+cosmological
+eschatological
+apocalyptic
+singularitarian
+transhumanist
+xenoarchaeological
+exospheric
+exoatmospheric
+interstellar
+intergalactic
+cosmic
+fire
+earth
+air
+ice
+wood
+light
+darkness
+poison
+sound
+psychic
+time
+space
+gravity
+plasma
+laser
+tachyon
+neutron
+radiation
+nuclear
+magma
+steam
+celestial
+normal
+fighting
+techno
+nova
+flying
+ground
+rock
+aerogel
+chrome
+liquid crystal
+bug
+ghost
+steel
+grass
+dragon
+dark
+fairy
+soul
+storm
+nature
+crystal
+sand
+mist
+shadow
+mirror
+glass
+explosion
+rainbow
+magic
+bismuth
+string
+wire
+nanomaterial
+glowing
+sonic
+dimensional
+aurora
+gem
+primal
+ember
+unusual
+smoke
+void
+gemstone
+lunar
+solar
+volcanic
+prism
+tidal
+acid
+tornado
+hurricane
+whirlpool
+meteor
+star
+arcane
+illusion
+quantum
+magnetic
+plague
+bio
+vortex
+echo
+geothermal
+chrono
+frost
+inferno
+venom
+melody
+essence
+odd
+xenon gas
+inkblot
+marbleized
+oil slick
+topaz
+galactic
+molten glass
+ethereal mist
+eclipsed
+spectrum
+liquid gold
+magnetite
+silhouette
+velvet
+carbon fiber
+thermal gradient
+ombre
+frostbite
+spectral silk
+sulfuric
+ephemeral
+galvanic
+negative
+energized
+superpowered
+godly
+demon
+angel
+pastel
+love
+fireworks
+horror
+doll
+weird
+sludge
+muck
+mold
+slime
+wax
+psycho
+plastic
+vinyl
+dna
+stylish
+worker
+racer
+latex
+shiny
+hazmat
+terminator
+tentacle
+alien
+jungle
+speed
+lego
+pearl
+napalm
+flame
+tesla
+electro
+thermo
+cryo
+hydro
+aero
+geo
+chem
+magneto
+gravito
+radio
+signal
+chrono warp
+chrono erasure
+neuro
+lightning
+zap
+memory erasure
+hypnosis
+trance
+mind control
+pacification
+sleep
+amnesia
+enslavement
+sedative
+inebriation
+intoxication
+restraint
+stasis
+capture
+brainwash
+assimilation
+transformation
+polymorphing
+fear
+sonar
+anxiety
+delirium
+energy vortex
+cyclone
+typhoon
+blizzard
+lunar dust
+jovian gas
+solar material
+solar flare
+rift
+gravity vortex
+pyre
+infernal
+thorazine
+paralysis
+entropy
+chaos
+gamma radiation
+beta radiation
+alpha radiation
+positron
+ion
+phaser
+graviton
+ether
+dark matter
+cyber
+synth
+holo
+electrostatic
+circuit
+data
+viral
+photon
+copper
+silver
+gold
+cobalt
+obsidian
+basalt
+moss
+vine
+root
+thorn
+wind
+ash
+shock
+rust
+blast
+holy
+unholy
+aether
+nullification 
+blaze
+spark
+lead
+stone
+toxic
+grav
+rad
+illumination
+psionic
+hard light
+ultrasonic
+thermoacoustic
+petrification
+vitrification
+gelatinization
+saponification
+mummification
+mineralization
+fossilization
+polymerization
+ossification
+metallization 
+carbonization
+plasterification
+ichorification
+ceramification
+encrustation
+lithification
+calcification 
+crystallization 
+transmutation
+translocation
+nullification
+infatuation
+zombification
+ferrofluid
+stupor
+confusion
+enrage
+stupidification
+dark-fire
+hair
+fur
+fluff
+ichor
+ambrosia
+candy
+cotton candy
+fire-ice
+earth-wind-fire-water
+harmless
+cupid
+snow
+firecracker
+firework
+alchemical
+gunpowder
+anti-freeze
+cast iron
+chaff
+flak
+voltage
+stun
+scrap
+portal
+noise
+flux
+microwave
+energy
+toxin
+mass
+mineral
+confetti
+glitter
+birdseed
+pepper
+cinnamon
+lubricant
+laundry detergent
+toilet cleaner
+fabric softener
+coffee beans
+shampoo
+dish soap
+deodorant
+cream
+mayonaise
+ketchup
+money
+coin
+oats
+wheat
+soylent
+mustard
+coconut
+pineapple
+honeymelon
+honey
+popcorn
+cantaloupe
+grapefruit
+banana
+aggressive music
+eerie music
+uplifting music
+sad music
+ambient music
+intense music
+relaxing music
+romantic music
+dark music
+watermelon
+peanuts
+almonds
+hazel nuts
+butter
+sunflower seed
+flax seeds
+pumpkin seed
+raisin
+milk
+hummus
+pesto
+vegemite
+mozarella
+cheddar
+parmesan
+feta
+caramel
+lotion
+olive
+chilli
+nutella
+dough
+syrup
+strawberry jam
+strawberry
+lingonberry
+raspberry
+blueberry
+turpentine
+bleach
+grease
+epoxy
+spit
+floral
+seed
+hay
+nectar
+cement
+cloning
+fusion
+radium
+electron
+gluon
+paint
+anti matter
+singularity
+nullwave
+virus
+bacteria
+bacterial
+force
+x-ray
+black hole
+zero-point
+egg
+fungus
+spore
+biohazard
+mutant
+mutagen
+dynamite
+thunder
+ammonia
+blight
+flesh
+sinew
+gore
+meat
+marrow
+fat
+skin
+tissue
+muscle
+cartilage
+blood
+bone
+rot
+fungal
+urine
+fecal
+sweat
+bile
+vomit
+perfume
+cologne
+depleted uranium
+tungsten
+gravity well
+thermobaric
+nanoswarm
+concussion
+chemical reaction
+fuel-air
+pyroshock
+asteroid
+space junk
+meteorite
+comet 
+silicate
+lava
+magnetar
+pulsar
+quasar
+neutron star
+hawking radiation
+wormhole
+dark energy
+coronal mass ejection
+protostar
+red giant
+white dwarf
+brown dwarf
+blue giant
+supergiant
+hypergiant
+binary star
+variable star
+t tauri star
+wolf-rayet star
+cepheid variable star
+supernova
+hypernova
+galactic core
+stellar cluster
+galactic halo
+stellar wind
+ultraviolet
+infrared
+radio wave
+neutrino
+cosmic ray
+stellar remnant
+big bang
+thermonuclear
+temgrav
+reality disruption
+vacuum
+fuel air
+temporal
+ink
+petroleum
+diesel
+glue
+super glue
+oil
+crude oil
+fuel
+rebar
+thermite
+nanocarbon
+phase
+mucus
+sewage
+trash
+filth
+medical
+pharmaceutical
+drug
+stimulant
+stim
+organism
+garbage
+nuclear waste
+medical waste
+industrial waste
+military waste
+aerospace waste
+construction waste
+tnt
+quake
+tranquilizer
+tranq
+heat
+thermal
+thermic
+white phosphorus
+seismic
+nerve
+biocide
+herbicide
+pesticide
+parasiticide
+microbicide
+germicide
+fungicide
+algaecide
+insecticide
+reptilicide
+virucide
+mammalicide
+piscicide
+molluscicide
+phytocide
+faunacide
+protozoacide
+crustacide
+coelenterocide
+sporicide
+larvicide
+echinocide
+acaricide
+photocide
+xenocide
+radiocide
+thermocide
+cryocide
+electrocide
+geocide
+furrycide
+avicide
+pollution
+floricide 
+ovicide
+silvicide
+lithocide
+gemicide
+energocide
+weedicide
+vermicide
+arboricide
+mariticide
+ichthyocide
+phycocide 
+repellent
+attractant
+lure
+pheromone
+kairomone
+allomone
+deterrent
+detergent
+soap
+surfactant
+emulsifier
+disinfectant
+sanitizer
+deodorizer
+solvent
+sterilant
+nitro
+resin
+clay
+quartz
+rubber
+silicone
+silk
+helium
+nitrogen
+lithium
+beryllium
+boron
+oxygen
+fluorine
+sodium
+magnesium
+aluminium
+phosphorus
+chlorine
+argon
+potassium
+calcium
+scandium
+titanium
+formaldehyde
+dioxin
+critter
+avian
+fish
+reptile
+mammal
+psychoactive
+amanita
+cordyceps
+teleportatium
+repellium
+vanadium
+chromium
+manganese
+nickel
+zinc
+gallium
+germanium
+arsenic
+selenium
+bromine
+krypton
+rubidium
+strontium
+yttrium
+zirconium
+niobium
+molybdenum
+technetium
+ruthenium
+rhodium
+palladium
+cadmium
+tin
+antimony
+tellurium
+iodine
+xenon
+cesium
+barium
+lanthanum
+cerium
+praseodymium
+neodymium
+promethium
+samarium
+europium
+gadolinium
+terbium
+dysprosium
+holmium
+erbium
+thulium
+ytterbium
+lutetium
+hafnium
+tantalum
+rhenium
+osmium
+iridium
+platinum
+thallium
+polonium
+astatine
+radon
+francium
+actinium
+thorium
+protactinium
+uranium
+neptunium
+plutonium
+elerium
+orichalcum 
+prometheum 
+vibranium 
+unobtainium 
+dilithium 
+eternium 
+adamantium 
+mythril
+black powder
+aluminum powder
+magnesium powder
+strontium nitrate
+barium nitrate
+copper compounds
+titanium powder
+potassium perchlorate
+shellac
+dextrin
+granite
+bamboo
+cork
+linoleum
+aluminum
+brass
+limestone
+sandstone
+slate
+quartzite
+soapstone
+travertine
+flint
+schist
+gneiss
+polyethylene
+polypropylene
+pvc
+polystyrene
+polycarbonate
+acrylic
+nylon
+teflon
+abs plastic
+pet plastic
+polyurethane
+bakelite
+epoxy resin
+ldpe plastic
+oak
+mahogany
+pine
+cedar
+maple
+cherry
+walnut
+birch
+teak
+redwood
+hickory
+beech
+fir
+alabaster
+emerald
+amethyst
+opal
+garnet
+aquamarine
+peridot
+turquoise
+jade
+citrine
+onyx
+spruce
+sycamore
+elm
+alder
+poplar
+rosewood
+ebony
+hemlock
+chestnut
+larch
+polyethylene foam
+cellophane
+phenolic resin
+melamine
+acetal
+styrofoam
+polyimide
+dolomite
+rhyolite
+pumice
+tuff
+conglomerate
+breccia
+diorite
+andesite
+siltstone
+shale
+lapis lazuli
+tourmaline
+tanzanite
+bloodstone
+amber
+alexandrite
+malachite
+spinel
+chrysoprase
+timber
+tar
+grout
+tar paper
+asphalt
+fiberglass
+ceramic
+terrazzo
+lumber
+galvanized steel
+stainless steel
+bronze
+pewter
+wrought iron
+duralumin
+solder
+inconel
+nichrome
+electrum
+titanium alloy
+zinc alloy
+molybdenum alloy
+tungsten carbide
+magnalium
+monel
+isotope
+tnt 
+trinitrotoluene
+c-4
+nitroglycerin
+rdx
+petn
+anfo
+semtex
+hmx
+flash powder
+amatol
+tetryl
+cyclonite
+picric acid
+lead azide
+mercury fulminate
+silver fulminate
+urea nitrate
+hexamine peroxide
+penthrite
+nitrocellulose
+lead styphnate
+chlorate mixtures
+triacetone triperoxide
+hexamethylene triperoxide diamine
+nitrostarch
+silver azide
+diazodinitrophenol
+hexanitrostilbene
+nitroguanidine
+ethylene glycol dinitrate
+picratol
+pentolite
+pyrodex
+dbx
+torpex
+baratol
+minol
+astrolite
+tovex
+detasheet
+octol
+ednatol
+primasheet
+amatex
+baratite
+hbx
+lx-14
+lx-17
+pbx
+hbx-1
+pbxn-109
+tetrytol
+hta-3
+ammonium picrate
+cordite
+nitramite
+pyrolite
+kinepak
+kenite
+ammonal
+cyclotol
+astrolite g
+formex p1
+redox
+plastex
+r-salt
+sodatol
+nitramon
+primacord
+surefire
+pyrolance
+nematocyst
+neurotoxin
+cytotoxin
+hemotoxin
+necrotoxin
+myotoxin
+cardiotoxin
+ion channel toxin
+enzymatic venom
+coagulant
+anticoagulant
+tritium
+clonium
+infernium
+thunderium
+explosium
+nitroglycerin 
+agitated neutron mass
+cytolytic toxin
+paralytic venom
+envenomated hair
+toxic secretion
+toxic spray
+virulent fluid
+potent phytotoxin
+venomous compound
+paralytic secretion
+neurotoxic saliva
+hemorrhagic toxin
+necrotic venom
+dermonecrotic poison
+cytotoxic venom
+hepatotoxin
+nephrotoxin
+myonecrotic toxin
+neuroparalytic toxin
+acetylcholinesterase inhibitor
+phospholipase a2 toxin
+proteolytic venom component
+procoagulant
+platelet aggregator
+irritant secretion
+noxious spray
+adhesive glue
+repellent odor
+chitinase
+venom enzyme
+digestive enzyme
+proteolytic enzyme
+lipolytic enzyme
+byssus
+bee wax
+ant acid
+formic acid
+propolis
+honeydew
+ant resin
+spider web adhesive
+paper pulp
+fungal biomass
+ant fungus
+termite fungus
+ambergris
+castor
+castoreum
+hyraceum
+musk
+urushiol
+phoratoxin
+batrachotoxin
+epibatidine
+maitotoxin
+palytoxin
+tetrodotoxin
+ciguatoxin
+gonyautoxins
+yessotoxins
+cyanogenic glycosides
+cardiac glycosides
+bufadienolides
+ouabain
+calcicludine
+deltamethrin
+antimicrobial peptides
+lectin
+bombykol
+seducin
+solenopsin
+venom allergen
+chitosan
+quercetin
+allantoin
+bufotenine
+serotonin
+histamine
+melittin
+apamin
+charybdotoxin
+dracula toxin
+crotamine
+phospholipase b
+hyaluronidase
+l-amino acid oxidase
+prophenoloxidase activators
+quinone tanning
+nicotine
+strychnine
+pyrrolizidine alkaloids
+grayanotoxins
+lolitrems
+pleuromutilin
+terpenoids
+furanosesquiterpenes
+biogenic amines
+siderophores
+azaspiracids
+pinnatoxins
+okadaic acid
+ryanodine
+imperacin
+lingzhine
+torreyanic acid
+allergen
+carcinogen
+teratogen
+endocrine disruptor
+phytoxin
+mycotoxin
+probiotic
+antigen
+vaccine
+gaia
+eden
+hormone
+enzyme
+gene
+embryotoxin
+immunosuppressant
+immunostimulant
+anxiolytic
+narcotic
+analgesic
+antipyretic
+anticonvulsant
+antihistamine
+antispasmodic
+antioxidant
+antimicrobial
+antibiotic
+antiviral
+brocade
+georgette
+muslin
+crepe
+taffeta
+voile
+chambray
+seersucker
+poplin
+corduroy
+burlap
+flannel
+lycra
+microfiber
+tartan
+gabardine
+batik
+damask
+terrycloth
+cotton
+wool
+linen
+polyester
+rayon
+spandex
+chiffon
+denim
+satin
+leather
+fleece
+tweed
+jersey
+cashmere
+organza
+tulle
+jewel
+sequin
+lace
+chenille
+spider silk
+heavy-metal
+doom-metal
+death-metal
+black-metal
+thrash-metal
+power-metal
+speed-metal
+groove-metal
+glam-metal
+progressive-metal
+symphonic-metal
+gothic-metal
+industrial-metal
+folk-metal
+viking-metal
+sludge-metal
+stoner-metal
+post-metal
+drone-metal
+alternative-metal
+nu-metal
+metalcore
+deathcore
+grindcore
+goregrind
+cybergrind
+deathgrind
+blackened-death-metal
+melodic-death-metal
+technical-death-metal
+brutal-death-metal
+symphonic-black-metal
+raw-black-metal
+depressive-black-metal
+blackgaze
+atmospheric-black-metal
+war-metal
+pagan-metal
+pirate-metal
+celtic-metal
+kawaii-metal
+djent
+mathcore
+crossover-thrash
+crust-punk
+death-'n'-roll
+doomcore
+epic-doom-metal
+funeral-doom-metal
+slamming-brutal-death-metal
+progressive-death-metal
+avant-garde-metal
+experimental-metal
+oriental-metal
+neoclassical-metal
+blackened-thrash-metal
+blackened-doom-metal
+blackened-crust
+blackened-grindcore
+hardcore-punk
+metalpunk
+southern-metal
+symphonic-power-metal
+battle-metal
+space-metal
+nintendocore
+pornogrind
+post-black-metal
+technical-metal
+trance-metal
+witch-house-metal
+wizard-rock
+grindie
+unblack-metal
+industrial-death-metal
+industrial-black-metal
+industrial-grindcore
+symphonic-death-metal
+death-doom-metal
+black-doom-metal
+stoner-doom-metal
+progressive-doom-metal
+drone-doom-metal
+doom-death-metal
+post-thrash
+nintendo-metal
+crustcore
+crustgrind
+mathgrind
+progressive-power-metal
+symphonic-gothic-metal
+industrial-doom-metal
+industrial-sludge-metal
+cyber-metal
+electronicore
+electronic-metal
+techno-metal
+synth-metal
+synthwave-metal
+visual-kei
+j-metal
+j-rock
+chiptune-metal
+video-game-metal
+geek-metal
+nerdcore-metal
+comedy-metal
+parody-metal
+shock-rock
+horror-metal
+dark-metal
+horror-punk
+gothic-rock
+deathrock
+teutonic-thrash-metal
+teutonic-power-metal
+swedish-death-metal
+swedish-black-metal
+swedish-melodic-death-metal
+finnish-death-metal
+finnish-black-metal
+finnish-doom-metal
+finnish-folk-metal
+finnish-gothic-metal
+finnish-melodic-death-metal
+brazilian-thrash-metal
+brazilian-death-metal
+brazilian-black-metal
+technical-thrash-metal
+progressive-thrash-metal
+melodic-thrash-metal
+melodic-metalcore
+technical-metalcore
+progressive-metalcore
+melodic-hardcore
+heavy-hardcore
+beatdown-hardcore
+screamo
+post-hardcore
+emo-metal
+emocore
+emotional-hardcore
+skramz
+metalstep
+dubstep-metal
+trap-metal
+rap-metal
+hip-hop-metal
+rapcore
+nu-metalcore
+alternative-metalcore
+grunge-metal
+desert-rock
+psychedelic-metal
+space-rock
+cosmic-metal
+astral-metal
+dungeon-synth
+fantasy-metal
+epic-metal
+barbarian-metal
+pirate-folk-metal
+pirate-black-metal
+sea-shanty-metal
+steampunk-metal
+western-metal
+spaghetti-western-metal
+historical-metal
+conceptual-metal
+storytelling-metal
+bard-metal
+folk-black-metal
+folk-death-metal
+folk-doom-metal
+folk-thrash-metal
+celtic-black-metal
+celtic-death-metal
+celtic-doom-metal
+celtic-thrash-metal
+medieval-metal
+medieval-folk-metal
+medieval-black-metal
+medieval-death-metal
+renaissance-metal
+baroque-metal
+classical-metal
+operatic-metal
+orchestral-metal
+ethereal-metal
+world-metal
+oriental-black-metal
+oriental-death-metal
+oriental-doom-metal
+arabian-metal
+middle-eastern-metal
+indian-metal
+japanese-metal
+chinese-metal
+korean-metal
+taiwanese-metal
+industrial
+industrial-rock
+industrial-dance
+industrial-hip-hop
+industrial-pop
+industrial-punk
+industrial-hardcore
+industrial-techno
+industrial-house
+electro-industrial
+ebm
+dark-electro
+aggrotech
+futurepop
+industrial-noise
+power-noise--music
+rhythmic-noise
+industrial-ambient
+dark-ambient
+death-industrial
+power-electronics
+martial-industrial
+industrial-folk
+neofolk
+apocalyptic-folk
+post-industrial
+cyber-industrial
+witch-house
+glitch
+idm
+trip-hop
+coldwave
+darkwave
+synthwave
+minimal-wave
+noisecore
+japanoise
+industrial-breakcore
+industrial-dubstep
+industrial-trance
+industrial-drum-and-bass
+industrial-gabber
+digital-hardcore
+industrial-jazz
+industrial-blues
+industrial-classical
+gothic-industrial
+industrial-shoegaze
+industrial-pop-punk
+industrial-psytrance
+experimental-industrial
+ambient-industrial
+space-industrial
+avant-garde-industrial
+industrial-surf
+industrial-reggae
+industrial-ska
+industrial-folk-metal
+industrial-stoner-metal
+industrial-progressive-metal
+industrial-symphonic-metal
+industrial-gothic-metal
+industrial-psybient
+industrial-witch-house
+industrial-trap
+industrial-vaporwave
+industrial-synthpop
+industrial-funk
+industrial-disco
+industrial-swing
+industrial-opera
+industrial-gospel
+industrial-country
+industrial-bluegrass
+industrial-celtic
+industrial-flamenco
+industrial-tango
+industrial-salsa
+industrial-samba
+industrial-bossa-nova
+industrial-reggaeton
+industrial-mariachi
+industrial-klezmer
+industrial-polka
+industrial-chiptune
+industrial-bitpop
+industrial-ska-punk
+industrial-horrorcore
+industrial-dub
+industrial-new-wave
+industrial-post-punk
+industrial-minimal-techno
+industrial-goa-trance
+industrial-tech-trance
+industrial-acid-techno
+industrial-acid-house
+industrial-breakbeat
+industrial-darkwave
+industrial-synthwave
+industrial-chillwave
+industrial-outrun
+industrial-vaportrap
+industrial-electroswing
+industrial-downtempo
+industrial-chillout
+industrial-chillstep
+industrial-lounge
+industrial-deep-house
+industrial-future-house
+industrial-garage
+industrial-2-step
+industrial-dub-techno
+industrial-progressive-house
+industrial-tech-house
+industrial-microhouse
+industrial-fidget-house
+industrial-funky-house
+industrial-tribal-house
+industrial-glitch-hop
+industrial-neurofunk
+industrial-jump-up
+industrial-liquid-funk
+industrial-hardstyle
+industrial-hard-trance
+industrial-hardcore-techno
+industrial-speedcore
+industrial-terrorcore
+industrial-extratone
+industrial-uk-hardcore
+industrial-happy-hardcore
+industrial-freeform-hardcore
+industrial-breakbeat-hardcore
+industrial-acid-breaks
+industrial-trip-hop
+industrial-big-beat
+industrial-moombahton
+industrial-zouk-bass
+industrial-kuduro
+industrial-gqom
+industrial-baile-funk
+industrial-funk-carioca
+industrial-tropical-house
+industrial-latin-house
+industrial-afro-house
+industrial-kwaito
+industrial-highlife
+industrial-makossa
+industrial-soukous
+active-rock
+adult-alternative
+afro-punk
+afro-rock
+album-oriented-rock
+alternative-country
+alternative-dance
+alternative-hip-hop
+alternative-rock
+anarcho-punk
+anti-folk
+anatolian-rock
+arena-rock
+art-punk
+art-rock
+baroque-pop
+baggy
+bandana-thrash
+bay-area-thrash-metal
+beach
+beat
+bent-edge
+bigbit
+biker-metal
+bisrock
+blues-rock
+boogie-rock
+british-folk-rock
+britpop
+britpop-revival
+bubblegum
+canterbury-sound
+cello-rock
+chillwave
+celtic-punk
+celtic-rock
+chicano-rock
+chamber-pop
+christian-alternative-rock
+christian-hardcore
+christian-metal
+christian-punk
+christian-rock
+classic-alternative
+classic-rock
+cock-rock
+college-rock
+comedy-rock
+country-rock
+cowpunk
+crunkcore
+dance-punk
+dance-rock
+dark-cabaret
+d-beat
+death-doom
+desert-blues
+dolewave
+dream-pop
+dunedin-sound
+electroclash
+electropunk
+electronic-rock
+emo
+emo-pop
+emo-revival
+emo-rap
+emoviolence
+ethereal-wave
+experimental-rock
+extreme-metal
+flamenco-rock
+florida-death-metal
+folk-punk
+folk-rock
+funk-metal
+funk-rock
+garage-punk
+garage-rock
+geek-rock
+glam-punk
+glam-rock
+gothabilly
+gothic-country
+grebo
+group-sounds
+grunge
+gypsy-punk
+hard-rock
+heartland-rock
+hyperpop
+indie-folk
+indie-pop
+indie-rock
+indietronica
+indorock
+instrumental-rock
+iranian-alternative-rock
+iranian-rock
+italian-occult-psychedelia
+jazz-fusion
+jangle-pop
+jersey-shore-sound
+kindie-rock
+krautrock
+latin-alternative
+latin-metal
+latin-rock
+lovers'-rock
+madchester
+mainstream-rock
+manila-sound
+math-rock
+medieval-folk-rock
+midwest-emo
+minneapolis-sound
+mod-revival
+modern-rock
+nardcore
+neoclassical-dark-wave
+neon-pop
+neo-prog
+neo-psychedelia
+new-rave
+new-wave
+noise-pop
+noise-rock
+no-wave
+nu-gaze
+occult-rock
+ostrock
+outlaw-country
+pagan-rock
+paisley-underground
+peace-punk
+pinoy-rock
+pop-metal
+pop-punk
+pop-rock
+post-britpop
+post-grunge
+post-punk
+post-rock
+power-ballad
+power-pop
+powerviolence
+progressive-pop
+progressive-rock
+progressive-radio-rock
+progressive-soul
+proto-prog
+protopunk
+psychedelic-folk
+psychedelic-funk
+psychedelic-pop
+psychedelic-rock
+psychedelic-soul
+psychobilly
+pub-rock-of-australia
+pub-rock-of-united-kingdom
+punk-blues
+punk-jazz
+punk-rap
+punk-rock
+punk-pathetique
+queercore
+raga-rock
+rap-rock
+reggae-rock
+red-dirt
+riot-grrrl
+rock-and-roll
+rocksteady
+rockabilly
+rock-in-opposition
+roots-rock
+sadcore
+samba-rock
+shaman-punk
+shoegaze
+ska-punk
+skate-punk
+slacker-rock
+slowcore
+soft-grunge
+soft-rock
+southern-rock
+straight-edge
+stoner-rock
+street-punk
+sufi-rock
+sunshine-pop
+surf
+swamp-pop
+swamp-rock
+synth-pop
+synth-punk
+taqwacore
+thrashcore
+time-lord-rock
+trallpunk
+trønder-rock
+tropicália
+tropical-rock
+tulsa-sound
+2-tone
+viking-rock
+wagnerian-rock
+wonky-pop
+worldbeat
+yacht-rock
+youth-crew
+zeuhl
+acid-rock
+easycore
+jazzcore
+krishnacore
+positive-hardcore
+sass
+skacore
+egg-punk
+nazi-punk
+scottish-gaelic-punk
+chicano-punk
+spanish-raw-punk
+melodic-punk
+latin-punk
+punk-metal
+ska-punk-and-ska-core
+synthpunk
+ambient
+ambient-dub
+ambient-industrial--music
+isolationism
+dreampunk
+illbient
+new-age
+neoclassical-new-age
+bass
+footwork
+future-bass
+kawaii-future-bass
+jungle-terror--music
+midtempo-bass
+trap-edm
+uk-bass
+wave
+hardwave
+breakbeat
+acid-breaks
+baltimore-club
+jersey-club
+philly-club
+big-beat
+breakbeat-hardcore
+darkcore
+hardcore-breaks--music
+broken-beat
+florida-breaks
+nu-skool-breaks
+progressive-breaks
+psychedelic-breakbeat--music
+chill-out
+downtempo
+psybient
+psydub
+trip-rock--music
+disco
+electro-disco
+hi-nrg
+eurobeat
+eurodance
+italo-dance
+italo-disco
+spacesynth
+space-disco
+eurodisco
+nu-disco
+post-disco
+boogie
+city-pop
+drum-and-bass
+darkstep
+drumfunk
+drumstep
+hardstep
+intelligent-drum-and-bass
+atmospheric-drum-and-bass--music
+jazzstep--music
+jump-up
+liquid-funk
+neurofunk
+sambass
+techstep
+dub
+dub-poetry
+dubtronica
+baggy-madchester
+electronic-pop
+dance-pop
+freestyle
+disco-polo
+sophisti-pop
+electropop
+cold-wave
+dark-wave
+neue-deutsche-todeskunst
+neue-deutsche-welle
+new-romantic
+electrogrind
+electronica
+folktronica
+live-electronic--music
+livetronica
+laptronica
+nu-jazz--music
+jazztronica
+progressive-electronic
+berlin-school--music
+kosmische-musik
+ethnic-electronica
+regional-edm
+asian-underground
+african-electronic-dance
+afrobeats
+azonto
+coupé-décalé
+kuduro
+mahraganat
+shangaan-electro
+budots
+changa-tuki
+dancehall-pop
+denpa
+guaracha
+funk-carioca
+funk-melody
+funk-ostentação
+proibidão
+rasteirinha
+merenhouse
+nortec
+rabòday
+rara-tech
+russ
+shamstep
+tecnocumbia
+tribal-guarachero
+experimental-electronic
+black-midi
+deconstructed-club
+drone
+electroacoustic--music
+acousmatic--music
+electroacoustic-improvisation
+musique-concrète
+soundscape
+microsound
+noise--music
+danger--music
+harsh-noise--music
+harsh-noise-wall
+power-noise
+plunderphonics
+sampledelia
+reductionism
+lowercase
+onkyokei
+funk-fusion-genres
+acid-jazz
+funktronica
+synth-funk
+ragga-jungle--music
+hard-dance
+hard-nrg
+hardstyle
+dubstyle
+euphoric-frenchcore
+euphoric-hardstyle
+rawstyle
+trapstyle
+jumpstyle
+lento-violento
+mákina
+hardcore
+bouncy-techno
+breakcore
+raggacore
+drum-'n'-core--music
+frenchcore
+gabber
+early-hardcore--music
+mainstream-hardcore
+happy-hardcore
+uk-hardcore
+industrial-hardcore--music
+j-core
+speedcore
+extratone
+flashcore
+splittercore
+hauntology
+hypnagogic-pop
+darksynth--music
+sovietwave
+vaporwave
+future-funk
+hardvapour
+mallsoft
+hip-hop-fusion-genres
+afroswing
+hipster-hop
+cloud-rap
+crunk
+snap--music
+glitch-hop--music
+instrumental-hip-hop
+lofi-hip-hop
+miami-bass
+mumble-rap
+trap
+afro-trap--music
+drill
+brooklyn-drill
+uk-drill
+latin-trap
+phonk
+drift-phonk
+plugg
+uk-trap
+house--music
+acid-house
+afro-house
+afro-tech
+amapiano
+kidandali
+ambient-house
+balearic-beat
+ballroom
+bass-house--music
+brazilian-bass
+slap-house
+blog-house
+chicago-hard-house
+chicago-house
+deep-house
+disco-house--music
+diva-house
+hardbag
+electro-house
+big-room-house
+future-rave
+complextro
+dutch-house
+fidget-house
+melbourne-bounce--music
+electro-swing
+eurohouse--music
+french-house
+funky-house
+future-house
+garage-house
+ghetto-house
+ghettotech
+juke-house
+gqom
+hip-house
+electro-hop
+italo-house
+jackin-house
+jazz-house
+kwaito
+latin-house
+melodic-house
+microhouse
+moombahcore
+moombahton
+moombahsoul--music
+new-jersey-sound
+outsider-house
+lo-fi-house
+progressive-house
+soulful-house
+stadium-house
+tech-house
+tribal-house
+tropical-house
+trouse
+uk-hard-house
+pumping-house
+hardbass
+poky--music
+scouse-house
+industrial-and-post-industrial
+electronic-body--music
+new-beat
+neue-deutsche-härte
+intelligent-dance--music
+algorave
+drill-'n'-bass
+r&b-and-soul-fusion-genres
+alternative-r&b
+contemporary-r&b
+neo-soul
+new-jack-swing
+acid-techno
+ambient-techno
+birmingham-sound
+bleep-techno
+detroit-techno
+dub-techno
+hard-techno--music
+free-tekno
+jungletek
+raggatek
+minimal-techno
+schaffel
+toytown-techno
+trance--music
+acid-trance
+balearic-trance
+dream-trance
+eurotrance--music
+hands-up
+goa-trance
+nitzhonot
+hard-trance
+progressive-trance--music
+psychedelic-trance
+dark-psytrance
+full-on
+minimal-psytrance--music
+progressive-psytrance
+suomisaundi
+tech-trance
+uplifting-trance
+vocal-trance
+uk-garage
+2-step-garage
+bassline
+breakstep
+dubstep
+brostep
+post-dubstep
+reggaestep
+riddim
+future-garage
+grime
+speed-garage
+uk-funky
+funkstep
+wonky
+video-game--music
+chiptune
+bitpop
+skweee
+fm-synthesis
+sequencer--music
+remix-derivatives
+chopped-and-screwed
+disco-edits
+nightcore
+tecno-brega
+weird-soundcloud
+art-pop
+balearic-pop
+crabcore
+country-rap
+distroid
+freak-folk
+guarachero
+incelcore
+jerkin'-music
+lo-fi-hip-hop
+noisegrind
+nu-rave
+seapunk
+shibuya-kei
+shitgaze
+sigilkore
+sinogrime
+slam-death-metal
+slowed-and-reverb
+snap
+avant-prog
+bardcore
+bedroom-pop
+bubblegum-bass
+cringe-pop
+cuddlecore
+dream-beat
+neon-pop-punk
+new-weird-america
+new-pop
+new-wave-of-new-wave
+outsidercore
+post-progressive
+proto-punk
+stibnium
+cuprum
+aurum
+plumbum
+hydrargyrum
+argentum
+stannum
+cadmia
+tuttia
+tutty
+calamine
+horn quicksilver
+horn mercury
+calx
+chalcanthum
+chrome orange
+chrome red
+paris yellow
+leipzig yellow
+cinnabar
+vermilion
+copper glance
+cuprite
+dutch white
+flowers antimony
+fool's gold
+fulminating silver
+fulminating gold
+gold hydrazide
+glass antimony
+horn silver
+argentum cornu
+luna cornea
+king's yellow
+lapis solaris
+bologna stone
+lead fume
+calx viva
+marcasite
+massicot
+minium
+naples yellow
+cassel yellow
+mercurius praecipitatus
+mosaic gold
+orpiment
+pearl white
+philosophers' wool
+nix alba
+white snow
+powder algaroth
+purple cassius
+realgar
+regulus antimony
+resin copper
+rouge
+crocus
+colcothar
+stibnite
+turpeth mineral
+white arsenic
+venetian white
+zaffre
+zinc blende
+glauber's salt
+sal alembroth
+sal petrae
+salt petra
+saltpetre
+nitrate potash
+common salt
+salt tartar
+salt hartshorn
+sal volatile
+tin salt
+red vitriol
+sweet vitriol
+spirit nitre
+aqua ragia
+spirit turpentine
+oil turpentine
+gum turpentine
+aqua tofani
+aqua vitae
+aqua vita
+spirit wine
+butter antimony
+oil antimony
+butter tin
+tartar oil
+tartar deliquium
+spirit vitriol
+spirit box
+pyroxylic spirit
+spiritus fumans
+spirit hartshorn
+spirit salt
+acidum salis
+marine acid air
+alkahest
+azoth
+blende
+flowers sulfur
+caustic wood alkali
+caustic marine alkali
+caustic volatile alkali
+gum arabic
+liver sulfur
+lapis infernalis
+pearlash
+milk sulfur
+lac sulphuris
+soda
+nitrum flammans
+sugar lead
+thion hudor
+alstroemeria
+amaryllis
+anemone
+angel's trumpet
+anthurium
+azalea
+baby's-breath
+begonia
+bellflower
+chinese bellflower
+bird of paradise
+black-eyed susan
+bleeding heart
+blueberry blossoms
+bougainvillea
+calla lily
+camellia
+carnation
+red carnation
+cerastium
+chamomile
+cherry blossoms
+chinese lantern
+chrysanthemum
+clivia
+clematis
+clover
+columbine
+cockscomb
+cornflower
+cosmos
+cymbidium
+daffodil
+dahlia
+daisy
+dimorphotheca
+dandelion
+dianthus
+dipsacaceae
+dusty miller
+edelweiss
+epiphyllum
+eustoma lisianthus
+flax
+forget-me-not
+forsythia
+four o'clock
+foxglove
+freesia
+fuchsia
+hawthorn plant
+hellebore
+hibiscus
+heliconia
+hollyhock
+hyacinth
+hydrangea
+genista
+gentiana
+geranium
+gerbera
+gladiolus
+gloriosa
+grass lily
+great burnet
+jasmine
+iris
+kalanchoe
+kerria japonica
+lantana
+larkspur
+lavender
+lilac
+lily
+tiger lily
+lily of the valley
+lisianthus
+magnolia
+marigold
+marsh marigold
+mimosa
+morning glory
+moonflower
+gourd blossom
+nemophila
+nigella
+oleander
+orange blossoms
+orchid
+oncidium
+osmanthus
+gold osmanthus
+pansy
+passion
+paulownia
+peach blossom
+pentas
+peony
+perennial
+periwinkle
+persian speedwell
+petunia
+pieris japonica
+plant
+lotus
+lily pad
+potted plant 
+plum blossoms
+plumeria
+poinsettia
+pomegranate
+poppy
+portulaca
+potato
+potentilla
+rafflesia
+ranunculus
+buttercup
+rapeseed blossoms
+red ginger
+reimu
+rhododendron
+rose
+black rose
+blue rose
+brown rose
+green rose
+grey rose
+orange rose
+pink rose
+purple rose
+red rose
+white rose
+yellow rose
+multicolored rose
+rudbeckia
+snapdragon
+snowbell
+snowdrop
+spathiphyllum
+spider lily
+strawberry blossoms
+sunflower
+thistle
+trumpet creeper
+tulip
+orange tulip
+pink tulip
+purple tulip
+red tulip
+white tulip
+yellow tulip
+water lily
+wisteria
+wolfsbane
+violet
+zinnia
+abelsonite
+abenakiite
+abernathyite
+abhurite
+abramovite
+abswurmbachite
+acanthite
+achávalite
+actinolite
+acuminite
+adamite
+adamsite
+adelite
+admontite
+aegirine
+aenigmatite
+aerinite
+aerugite
+aeschynite
+afghanite
+afwillite
+agardite
+agrellite
+agrinierite
+aguilarite
+aheylite
+ahlfeldite
+aikinite
+ajoite
+akaganéite
+akatoreite
+akdalaite
+åkermanite
+akhtenskite
+akimotoite
+akrochordite
+aksaite
+aktashite
+alabandite
+alacránite
+alamosite
+alarsite
+albite
+albrechtschraufite
+aldermanite
+aleksite
+alforsite
+algodonite
+aliettite
+allabogdanite
+allactite
+allanite
+allanpringite
+allargentum
+alleghanyite
+alloclasite
+alluaivite
+alluaudite
+almandine
+almarudite
+alsakharovite
+alstonite
+altaite
+althausite
+althupite
+altisite
+aluminite
+alunite
+alunogen
+amakinite
+amarantite
+amblygonite
+ameghinite
+amesite
+amicite
+amphibole
+analcime
+analcite
+anandite
+anapaite
+anatase
+ancylite
+andalusite
+andersonite
+andesine
+andorite
+andradite
+andyrobertsite
+anglesite
+anhydrite
+ankerite
+annabergite
+annite
+anorthite
+anorthoclase
+antarcticite
+anthonyite
+anthophyllite
+antigorite
+antitaenite
+antlerite
+apachite
+apatite
+aphthitalite
+apophyllite
+aragonite
+arcanite
+archerite
+arctite
+arcubisite
+ardaite
+arfvedsonite
+argentite
+argutite
+argyrodite
+armalcolite
+arsendescloizite
+arseniosiderite
+arsenoclasite
+arsenolite
+arsenopyrite
+arthurite
+artinite
+artroeite
+asbecasite
+ashburtonite
+ashoverite
+asisite
+astrophyllite
+atacamite
+athabascaite
+atheneite
+aubertite
+augelite
+augite
+aurichalcite
+auricupride
+aurostibite
+austinite
+autunite
+avicennite
+avogadrite
+awaruite
+axinite
+adamantine spar
+agate
+chalcedony
+chrysoberyl
+allingite
+amazonite 
+microcline
+ametrine
+ammolite
+amosite 
+asbestiform grunerite
+antozonite
+fluorite
+anyolite
+metamorphic rock
+zoisite
+hornblende
+aquamarine 
+beryl
+argentite 
+fibrous serpentine
+amphibole mineral
+auerlite 
+thorite
+avalite
+chromian illite
+aventurine
+babefphite
+babingtonite
+baddeleyite
+bakerite
+balangeroite
+banalsite
+bannisterite
+baotite
+bararite
+baratovite
+barrerite
+barstowite
+baryte
+barite
+barytocalcite
+bassanite
+bastnäsite
+baumhauerite
+bavenite
+bayldonite
+bayleyite
+bazzite
+becquerelite
+benitoite
+benstonite
+bentorite
+beraunite
+berborite
+bergenite
+berlinite
+berryite
+berthierite
+bertrandite
+beryllonite
+beudantite
+bicchulite
+biehlite
+bilibinskite
+bílinite
+billietite
+billwiseite
+biotite
+birnessite
+bischofite
+bismite
+bismuthinite
+bismutite
+bityite
+bixbyite
+blödite
+blossite
+bobfergusonite
+boehmite
+boleite
+boltwoodite
+bonaccordite
+boracite
+bornite
+botallackite
+botryogen
+boulangerite
+bournonite
+boussingaultite
+bowieite
+braggite
+brassite
+braunite
+brazilianite
+breithauptite
+brewsterite
+zeolite
+brezinaite
+brianite
+brianyoungite
+briartite
+bridgmanite
+brochantite
+brockite
+bromargyrite
+bromellite
+bronzite
+brookite
+brownleeite
+brownmillerite
+brucite
+brushite
+buddingtonite
+bukovite
+bukovskyite
+bultfonteinite
+bunsenite
+bustamite
+bystrite
+barbertonite
+polytype stichtite
+bauxite
+aluminium ore
+beckerite
+natural resin
+bentonite
+montmorillonite
+clays
+bixbite
+red gem variety beryl
+bowenite 
+brammallite
+illite
+brokenhillite
+buergerite 
+fluor-buergerite
+bursaite
+bytownite
+cabalzarite
+cabriite
+cacoxenite
+cadmoindite
+cadmoselite
+cadwaladerite
+cafarsite
+cafetite
+cahnite
+calaverite
+calciborite
+calcite
+calderite
+caledonite
+calumetite
+campigliaite
+canasite
+canavesite
+cancrinite
+canfieldite
+carletonite
+carlosruizite
+carlsbergite
+carminite
+carnallite
+carnotite
+carobbiite
+carpathite
+carpholite
+carrollite
+caryopilite
+cassiterite
+cattierite
+cavansite
+celadonite
+celestine
+celsian
+cerite
+cerussite
+cervandonite
+cervantite
+cesanite
+cesbronite
+chabazite
+chaidamuite
+chalcanthite
+chalcocite
+chalconatronite
+chalcophyllite
+chalcopyrite
+challacolloite
+chambersite
+chamosite
+changbaiite
+chaoite
+chapmanite
+charlesite
+charoite
+chatkalite
+chesterite
+chibaite
+childrenite
+chiolite
+chlorargyrite
+chlorite
+chloritoid
+chlormayenite
+chlorocalcite
+chloroxiphite
+chondrodite
+chrisstanleyite
+christite
+chromite
+chrysocolla
+chrysotile
+chvaleticeite
+clarkeite
+claudetite
+clausthalite
+clearcreekite
+cleusonite
+clinoclase
+clinohedrite
+clinohumite
+clinoptilolite
+clinozoisite
+clintonite
+cobaltite
+coccinite
+coconinoite
+coesite
+coffinite
+cohenite
+colemanite
+colimaite
+collinsite
+coloradoite
+columbite
+combeite
+conichalcite
+connellite
+cooperite
+copiapite
+corderoite
+cordierite
+corkite
+cornubite
+cornwallite
+cotunnite
+covellite
+coyoteite
+creedite
+cristobalite
+crocoite
+cronstedtite
+crookesite
+crossite
+cryolite
+cryptomelane
+cubanite
+cumengeite
+cummingtonite
+cupalite
+cuprosklodowskite
+cuprospinel
+curite
+cuspidine
+cyanotrichite
+cylindrite
+cymrite
+cyrilovite
+campylite
+mimetite
+carnelian 
+cementite 
+synthetic cohenite
+ceylonite 
+cryptocrystalline
+moganite
+chiastolite
+chlorastrolite
+pumpellyite
+chrysotile 
+cleveite
+uraninite
+clinochrysotile
+polytype chrysotile
+coltan
+crocidolite
+asbestiform riebeckite
+cymophane 
+danalite
+danburite
+datolite
+daubréeite
+daubréelite
+davemaoite
+davidite
+dawsonite
+delafossite
+delvauxite
+demesmaekerite
+derriksite
+descloizite
+devilline
+diaboleite
+diadochite
+diaspore
+dickite
+digenite
+dimorphite
+diopside
+dioptase
+djerfisherite
+djurleite
+dmitryivanovite
+dollaseite
+domeykite
+donnayite
+doyleite
+dresserite
+drysdallite
+duftite
+dumortierite
+dundasite
+dypingite
+dyscrasite
+dzhalindite
+delessite
+magnesian chamosite
+diallage 
+edenite
+edingtonite
+edscottite
+efremovite
+ekanite
+elaliite
+elbaite
+elkinstantonite
+emmonsite
+empressite
+enargite
+enstatite
+eosphorite
+ephesite
+epidote
+epsomite
+ericssonite
+erionite
+erythrite
+eskolaite
+esperite
+ettringite
+euchlorine
+euchroite
+euclase
+eucryptite
+eudialyte
+eudialyte group
+euxenite
+eveite
+evenkite
+eveslogite
+elsmoreite
+hydrokenoelsmoreite
+fabianite
+farneseite
+faujasite
+faustite
+fayalite
+olivine
+feldspar
+feldspathoid
+felsobányaite
+fengchengite
+ferberite
+fergusonite
+feroxyhyte
+ferrierite
+ferrihydrite
+ferrimolybdite
+ferro-actinolite
+ferrogedrite
+ferrohortonolite
+ferronigerite
+ferropericlase
+ferroselite
+fettelite
+fichtelite
+fingerite
+fletcherite
+fluckite
+fluellite
+fluoborite
+fluocerite
+fluor-liddicoatite
+fluor-uvite
+fluorapatite
+fluorapophyllite
+fluorcanasite
+fluorcaphite
+fluorellestadite
+fluororichterite
+fontarnauite
+forsterite
+fougèrite
+layered double hydroxide
+fourmarierite
+fraipontite
+francevillite
+franckeite
+frankamenite
+frankdicksonite
+frankhawthorneite
+franklinite
+franklinphilite
+freibergite
+freieslebenite
+fukuchilite
+fassaite
+ferrocolumbite
+ferrotantalite
+tantalite
+francolite
+gabrielite
+gadolinite
+gagarinite
+gahnite
+galaxite
+galkhaite
+gananite
+ganophyllite
+gaspeite
+gatehouseite
+gaylussite
+gedrite
+geerite
+gehlenite
+geigerite
+geikielite
+gembone
+geocronite
+georgerobinsonite
+germanite
+gersdorffite
+getchellite
+gibbsite
+gilalite
+gismondine
+glauberite
+glaucochroite
+glaucodot
+glauconite
+glaucophane
+gmelinite
+godovikovite
+goethite
+goldmanite
+gonnardite
+gordaite
+gormanite
+goslarite
+graftonite
+grandidierite
+grandreefite
+gratonite
+greenalite
+greenockite
+gregoryite
+greifensteinite
+greigite
+grossite
+grossular
+groutite
+grunerite
+guettardite
+gugiaite
+guilleminite
+gunningite
+guyanaite
+gwihabaite
+garnierite
+nickel ore
+gedanite
+fossilized resin
+glessite
+goshenite
+colorless beryl
+hafnon
+hagendorfite
+haggertyite
+haidingerite
+haiweeite
+håleniusite
+halite
+halloysite
+halotrichite
+hambergite
+hanksite
+hapkeite
+hardystonite
+harmotome
+hauerite
+hausmannite
+hauyne
+hawleyite
+haxonite
+hazenite
+heazlewoodite
+hectorite
+hedenbergite
+hellyerite
+hematite
+hemihedrite
+hemimorphite
+hemusite
+hendricksite
+heptasartorite
+herbertsmithite
+hercynite
+herderite
+hermannjahnite
+hessite
+heulandite
+hexaferrum
+hiärneite
+hibonite
+hidalgoite
+hilgardite
+hisingerite
+hodgkinsonite
+hoelite
+hollandite
+holmquistite
+homilite
+hopeite
+howlite
+hsianghualite
+hubeite
+hübnerite
+huemulite
+humite
+huntite
+hureaulite
+hutchinsonite
+huttonite
+hydroboracite
+hydrogrossular
+hydrohalite
+hydromagnesite
+hydrotalcite
+hydroxylapatite
+hydrozincite
+hatchettite
+paraffin wax
+heliodor
+heliotrope
+hessonite
+hiddenite
+spodumene
+hyalite
+hyalophane
+jaloallofane
+hypersthene
+ferrosilite
+enstatite–ferrosilite
+ianbruceite
+ichnusaite
+icosahedrite
+idrialite
+ikaite
+ilmenite
+ilsemannite
+ilvaite
+imogolite
+inderite
+indite
+inesite
+inyoite
+iodargyrite
+iranite
+ixiolite
+idocrase
+vesuvianite
+iolite
+gem-quality
+jacobsite
+jadarite
+jadeite
+jaffeite
+jalpaite
+jamesonite
+janggunite
+jarosewichite
+jarosite
+jennite
+jeremejevite
+jerrygibbsite
+jimthompsonite
+johannite
+johannsenite
+jôkokuite
+jolliffeite
+jonesite
+jordanite
+julgoldite
+junitoite
+jurbanite
+jadeite 
+nephrite
+jasper
+jeffersonite
+kaatialaite
+kadyrelite
+kaersutite
+kainite
+kainosite
+kalininite
+kalinite
+kalsilite
+kamacite
+kambaldaite
+kamiokite
+kampfite
+kankite
+kanoite
+kaolinite
+karlite
+kasolite
+kassite
+katayamalite
+kazakovite
+kegelite
+keilite
+kenhsuite
+kermesite
+kernite
+kesterite
+keyite
+khatyrkite
+kidwellite
+kieserite
+kinoite
+kleinite
+knebelite
+knorringite
+kobellite
+kochite
+kogarkoite
+kolbeckite
+kornerupine
+kosmochlor
+kostovite
+köttigite
+kovdorskite
+kratochvílite
+kremersite
+krennerite
+krieselite
+kröhnkite
+krotite
+krutaite
+krutovite
+kukharenkoite
+kuratite
+kurnakovite
+kutnohorite
+kyanite
+kyawthuite
+keilhauite
+titanite
+kerolite
+talc
+krantzite
+kunzite
+labradorite
+labyrinthite
+lanarkite
+langbeinite
+langite
+lansfordite
+lanthanite
+carbonate
+laplandite
+larnite
+laumontite
+laurionite
+laurite
+lautenthalite
+lautite
+lavendulan
+lawsonite
+lazulite
+lazurite
+leadhillite
+legrandite
+leifite
+leightonite
+lepidocrocite
+lepidolite
+letovicite
+leucite
+leucophanite
+leucophoenicite
+lévyne
+libethenite
+liebigite
+linarite
+lindgrenite
+linnaeite
+lipscombite
+liroconite
+lithiophilite
+livingstonite
+lizardite
+loellingite
+lonsdaleite
+loparite
+lópezite
+lorándite
+lorenzenite
+loveringite
+ludlamite
+ludwigite
+lulzacite
+lyonsite
+larimar
+pectolite
+lodestone
+lublinite
+macaulayite
+macdonaldite
+mackinawite
+madocite
+magadiite
+maghemite
+magnesioferrite
+magnesiohastingsite
+magnesiopascoite
+magnesite
+majorite
+malayaite
+manganite
+manganophyllite
+manganosite
+manganvesuvianite
+mansfieldite
+margaritasite
+margarite
+marialite
+maricite
+marrite
+marthozite
+mascagnite
+masuyite
+mathesiusite
+matlockite
+maucherite
+mawsonite
+mckelveyite
+meionite
+melanophlogite
+melanterite
+melilite
+mellite
+melonite
+mendipite
+mendozite
+meneghinite
+mereheadite
+merenskyite
+meridianiite
+merrillite
+mesolite
+messelite
+metacinnabar
+metatorbernite
+metazeunerite
+meyerhofferite
+miargyrite
+mica
+silicate mineral
+microlite
+miguelromeroite
+millerite
+millosevichite
+minnesotaite
+minyulite
+mirabilite
+mixite
+mohite
+mohrite
+moissanite
+molybdenite
+molybdite
+monazite
+monohydrocalcite
+monticellite
+clay mineral
+mooihoekite
+moolooite
+mordenite
+moschellandsbergite
+mosesite
+mottramite
+motukoreaite
+mullite
+mundite
+murdochite
+muscovite
+musgravite
+magnesiocummingtonite
+malacolite
+manganocolumbite
+manganotantalite
+mariposite
+phengite
+meerschaum
+sepiolite
+melanite 
+menilite
+milky quartz
+morganite
+nabalamprophyllite
+nabesite
+nacrite
+nadorite
+nagyágite
+nahcolite
+naldrettite
+nambulite
+narsarsukite
+natrolite
+natrophilite
+nekrasovite
+nelenite
+nenadkevichite
+nepheline
+népouite
+neptunite
+nichromite
+nickeline
+niedermayrite
+niningerite
+nissonite
+niter
+nitratine
+nobleite
+nontronite
+norbergite
+normandite
+northupite
+nosean
+nsutite
+nuragheite
+nyerereite
+tremolite
+niobite
+niobite-tantalite
+okenite
+oldhamite
+olgite
+olivenite
+olmiite
+omphacite
+oneillite
+oosterboschite
+oppenheimerite
+ordóñezite
+oregonite
+orthoclase
+osarizawaite
+osumilite
+otavite
+ottrelite
+otwayite
+oligoclase
+orthochrysotile
+pabstite
+painite
+palygorskite
+panethite
+panguite
+papagoite
+paragonite
+paralaurionite
+paramelaconite
+pararealgar
+paravauxite
+pargasite
+parisite
+parsonsite
+parthéite
+pascoite
+patrónite
+paulingite
+paulscherrerite
+pearceite
+pecoraite
+penfieldite
+penikisite
+penroseite
+pentagonite
+pentlandite
+perhamite
+periclase
+perite
+perovskite
+petalite
+petrovite
+petzite
+pezzottaite
+pharmacolite
+pharmacosiderite
+phenakite
+phillipsite
+phlogopite
+phoenicochroite
+phosgenite
+phosphophyllite
+phosphosiderite
+phosphuranylite
+pickeringite
+picropharmacolite
+piemontite
+pigeonite
+pinalite
+pinnoite
+piypite
+plagioclase
+plancheite
+plattnerite
+playfairite
+plumbogummite
+polarite
+pollucite
+polybasite
+polycrase
+polydymite
+polyhalite
+portlandite
+posnjakite
+poudretteite
+povondraite
+powellite
+prehnite
+proustite
+pseudobrookite
+pseudomalachite
+pseudowollastonite
+sorosilicate
+purpurite
+putnisite
+pyrargyrite
+pyrite
+pyrochlore
+pyrolusite
+pyromorphite
+pyrope
+pyrophanite
+pyrophyllite
+pyroxene
+pyroxferroite
+pyroxmangite
+pyrrhotite
+parachrysotile
+pelagosite
+pericline
+perlite
+volcanic glass
+phosphorite
+impure apatite
+pimelite
+pitchblende
+impure uraninite
+plessite
+taenite
+potassium alum
+potash alum
+qingsongite
+quenstedtite
+quetzalcoatlite
+quintinite
+qusongite
+rakovanite
+rambergite
+rameauite
+rammelsbergite
+rapidcreekite
+raslakite
+raspite
+rastsvetaevite
+reederite
+reedmergnerite
+reidite
+reinerite
+renierite
+rheniite
+rhodochrosite
+rhodonite
+rhodplumsite
+rhomboclase
+richterite
+rickardite
+riebeckite
+ringwoodite
+roaldite
+robertsite
+rodalquilarite
+romanèchite
+romeite
+rosasite
+roscoelite
+roselite
+rosenbergite
+rosickýite
+routhierite
+rozenite
+rubicline
+ruizite
+russellite
+rutherfordine
+rutile
+rynersonite
+rashleighite 
+rhodolite
+rock crystal
+rose quartz
+roumanite
+gem corundum
+sabatierite
+sabieite
+sabinaite
+sacrofanite
+safflorite
+saleeite
+saliotite
+salzburgite
+samarskite
+sampleite
+samsonite
+samuelsonite
+sanbornite
+saneroite
+sanguite
+sanidine
+santabarbaraite
+santite
+saponite
+sapphirine
+sarabauite
+sarcolite
+sarkinite
+sassolite
+satterlyite
+sauconite
+sborgite
+scapolite
+schäferite
+scheelite
+schizolite
+schmiederite
+schoepite
+schorl
+schreibersite
+schreyerite
+schröckingerite
+schwertmannite
+scolecite
+scorodite
+scorzalite
+scotlandite
+scrutinyite
+seamanite
+searlesite
+seeligerite
+segelerite
+seifertite
+sekaninaite
+seligmannite
+sellaite
+semseyite
+senarmontite
+sengierite
+sérandite
+serendibite
+serpentine
+serpierite
+sewardite
+shandite
+shattuckite
+shigaite
+shortite
+siderite
+siderophyllite
+siderotil
+siegenite
+silicate perovskite
+sillimanite
+simonellite
+simpsonite
+sincosite
+sinkankasite
+sinoite
+skaergaardite
+sklodowskite
+skutterudite
+smaltite
+smectite
+smithsonite
+sodalite
+soddyite
+sonolite
+sperrylite
+spertiniite
+spessartine
+sphalerite
+spherocobaltite
+spurrite
+stannite
+stannoidite
+staurolite
+steacyite
+stellerite
+stephanite
+stercorite
+stibarsen
+stibiconite
+stibiopalladinite
+stichtite
+stilbite
+stilleite
+stillwaterite
+stillwellite
+stilpnomelane
+stishovite
+stolzite
+strashimirite
+strengite
+stromeyerite
+strontianite
+struvite
+studenitsite
+studtite
+sturmanite
+stützite
+suanite
+suessite
+sugilite
+sursassite
+susannite
+sussexite
+svanbergite
+sweetite
+switzerite
+sylvanite
+sylvite
+synchysite
+syngenite
+szenicsite
+sard
+satinspar
+selenite
+simetite
+smoky quartz
+soda niter
+spectrolite
+spessartite
+sphene
+stantienite
+taaffeite
+tachyhydrite
+taikanite
+talmessite
+talnakhite
+tamarugite
+tangeite
+tantite
+tapiolite
+taranakite
+tarapacaite
+tarbuttite
+tausonite
+teallite
+tellurite
+tellurobismuthite
+temagamite
+tennantite
+tenorite
+tephroite
+terlinguaite
+teruggite
+tetradymite
+tetrahedrite
+tetrataenite
+thaumasite
+thenardite
+thermonatrite
+thiospinel group
+thomasclarkite
+thomsenolite
+thomsonite
+thorianite
+thortveitite
+tiemannite
+tienshanite
+tilleyite
+tinaksite
+tincalconite
+titanowodginite
+tobermorite
+todorokite
+tokyoite
+tongbaite
+torbernite
+tranquillityite
+trevorite
+tridymite
+triphylite
+triplite
+triploidite
+tripuhyite
+troilite
+tschermakite
+tschermigite
+tsumcorite
+tsumebite
+tugtupite
+tungstite
+tuperssuatsiaite
+tusionite
+tyrolite
+tyrrellite
+tyuyamunite
+thulite
+thuringite
+tsavorite
+grossularite garnet
+uralite
+uchucchacuaite
+uklonskovite
+ulexite
+ullmannite
+ulrichite
+ulvöspinel
+umangite
+umbite
+umohoite
+upalite
+uranocircite
+uranophane
+uranopilite
+urea
+uricite
+urusovite
+ussingite
+utahite
+uvarovite
+uytenbogaardtite
+vaesite
+valentinite
+valleriite
+vanadinite
+vanadiocarpholite
+vandenbrandeite
+vantasselite
+vanuralite
+variscite
+vaterite
+vauquelinite
+vauxite
+veatchite
+vermiculite
+villiaumite
+violarite
+vishnevite
+vivianite
+vladimirite
+vlasovite
+volborthite
+vuagnatite
+vulcanite
+wadsleyite
+wagnerite
+wairakite
+wakabayashilite
+wakefieldite
+walfordite
+wardite
+warikahnite
+warwickite
+wassonite
+water as a solid
+wattersite
+wavellite
+weddellite
+weeksite
+weilite
+weissite
+weloganite
+whewellite
+whiteite
+whitlockite
+willemite
+wiluite
+witherite
+wodginite
+wolframite
+wollastonite
+woodhouseite
+wöhlerite
+wulfenite
+wurtzite
+wüstite
+wyartite
+xanthiosite
+xanthoconite
+xanthoxenite
+xenophyllite
+xenotime
+xiangjiangite
+xieite
+xifengite
+xilingolite
+ximengite
+xingzhongite
+xitieshanite
+xocolatlite
+xocomecatlite
+xonotlite
+ye'elimite
+yingjiangite
+yoshiokaite
+yttrialite
+yttrogummite
+yttropyrochlore
+yugawaralite
+yuksporite
+zabuyelite
+zaccagnaite
+zaherite
+zaïrite
+zakharovite
+zanazziite
+zaratite
+zavaritskite
+zektzerite
+zellerite
+zemannite
+zeunerite
+zhanghengite
+zhangpeishanite
+zharchikhite
+zhemchuzhnikovite
+ziesite
+zimbabweite
+zincite
+zinclipscombite
+zincmelanterite
+zincobotryogen
+zincochromite
+zincolivenite
+zinkenite
+zinnwaldite
+zippeite
+zircon
+zirconolite
+zircophyllite
+zirkelite
+znucalite
+zorite
+zunyite
+zussmanite
+zykaite

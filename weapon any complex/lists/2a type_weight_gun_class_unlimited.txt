@@ -1,0 +1,15 @@
+light-class__
+medium-class__
+heavy-class__
+superheavy-class__
+ultraheavy-class__
+microscopic-class__
+nanoscale-class__
+microsize-class__
+naval-class__
+titan-class__
+celestial-class__
+cosmic-class__
+omniversal-class__
+pharmaceutical-class__
+cyberweapon-class__

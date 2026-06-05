@@ -1,0 +1,14 @@
+low camera angle,__
+high camera angle,__
+dutch camera angle,__
+tilted camera angle,__
+oblique camera angle,__
+overhead camera angle,__
+underneath camera angle,__
+eye-level camera angle,__
+fish-eye camera angle,__
+wide camera angle,__
+narrow camera angle,__
+reverse camera angle,__
+dramatic camera angle,__
+dynamic camera angle,__

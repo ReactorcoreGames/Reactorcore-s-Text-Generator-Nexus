@@ -1,0 +1,383 @@
+, cloudy weather__
+, rainy weather__
+, snowy weather__
+, stormy weather__
+, foggy weather__
+, misty weather__
+, overcast weather__
+, humid weather__
+, windy weather__
+, breezy weather__
+, gusty weather__
+, clear weather__
+, fair weather__
+, pleasant weather__
+, mild weather__
+, warm weather__
+, sunny weather__
+, bright weather__
+, scorching weather__
+, sweltering weather__
+, sultry weather__
+, tropical weather__
+, arid weather__
+, dry weather__
+, parched weather__
+, dusty weather__
+, dewy weather__
+, frosty weather__
+, icy weather__
+, freezing weather__
+, bitter weather__
+, brisk weather__
+, crisp weather__
+, frigid weather__
+, blizzard weather__
+, squall weather__
+, hail weather__
+, thunderstorm weather__
+, lightning weather__
+, tornado weather__
+, hurricane weather__
+, cyclone weather__
+, typhoon weather__
+, monsoon weather__
+, drought weather__
+, flood weather__
+, heatwave weather__
+, cold front weather__
+, low pressure weather__
+, high pressure weather__
+, atmospheric weather__
+, climatic weather__
+, meteorological weather__
+, explosions weather__
+, armageddon weather__
+, sunny weather__
+, clear weather__
+, partly cloudy weather__
+, cloudy weather__
+, overcast weather__
+, foggy weather__
+, misty weather__
+, hazy weather__
+, humid weather__
+, dewy weather__
+, damp weather__
+, moist weather__
+, muggy weather__
+, steamy weather__
+, sweaty weather__
+, drizzly weather__
+, sprinkling weather__
+, light rain weather__
+, showers weather__
+, rainy weather__
+, stormy weather__
+, thunderstorms weather__
+, downpour weather__
+, torrential rain weather__
+, heavy rain weather__
+, pouring rain weather__
+, bucketing down weather__
+, cats and dogs weather__
+, monsoon weather__
+, tropical storm weather__
+, hurricane weather__
+, cyclone weather__
+, typhoon weather__
+, gale weather__
+, windy weather__
+, breezy weather__
+, gusty weather__
+, blustery weather__
+, squally weather__
+, drafty weather__
+, wind-chill weather__
+, chilly weather__
+, cool weather__
+, cold weather__
+, freezing weather__
+, icy weather__
+, frosty weather__
+, sleety weather__
+, wintry weather__
+, snowy weather__
+, flurries weather__
+, snowfall weather__
+, blizzard weather__
+, whiteout weather__
+, snowstorm weather__
+, powdery weather__
+, slushy weather__
+, wet snow weather__
+, smoggy weather__
+, haze weather__
+, dusty weather__
+, dust storm weather__
+, sandstorm weather__
+, tornadic weather__
+, tornado weather__
+, waterspout weather__
+, hail weather__
+, hailstorm weather__
+, sunny spells weather__
+, heatwave weather__
+, indian summer weather__
+, mediterranean climate weather__
+, polar vortex weather__
+, el niño weather__
+, la niña weather__
+, marine layer weather__
+, orographic precipitation weather__
+, orographic lift weather__
+, atmospheric river weather__
+, atmospheric pressure weather__
+, barometric pressure weather__
+, low pressure weather__
+, high pressure weather__
+, warm front weather__
+, cold front weather__
+, occluded front weather__
+, stationary front weather__
+, isotherm weather__
+, isobar weather__
+, pressure gradient weather__
+, coriolis effect weather__
+, jet stream weather__
+, gulf stream weather__
+, trade winds weather__
+, prevailing winds weather__
+, doldrums weather__
+, horse latitudes weather__
+, polar easterlies weather__
+, westerlies weather__
+, monsoons weather__
+, harmattan weather__
+, haboob weather__
+, chinook weather__
+, föhn weathercosmic radiation phenomena__
+, solar wind phenomena__
+, zero gravity phenomena__
+, vacuum phenomena__
+, micrometeoroid phenomena__
+, magnetic field interaction phenomena__
+, space weather phenomena__
+, gamma ray bursts (grb) phenomena__
+, solar flare phenomena__
+, interstellar dust phenomena__
+, void phenomena__
+, asteroid/comet impact phenomena__
+, magnetosphere disruption phenomena__
+, intergalactic radiation phenomena__
+, plasma cloud phenomena__
+, gravitational anomaly phenomena__
+, dark matter and dark energy phenomena__
+, time dilation phenomena__
+, star radiation phenomena__
+, spacecraft orbital decay phenomena__
+, solar wind space weather__
+, solar flare space weather__
+, solar storm space weather__
+, cosmic rays space weather__
+, space weather space weather__
+, aurora space weather__
+, geomagnetic storm space weather__
+, radiation belt space weather__
+, plasma wave space weather__
+, magnetosphere space weather__
+, ionosphere space weather__
+, thermosphere space weather__
+, exosphere space weather__
+, corona space weather__
+, interplanetary magnetic field space weather__
+, interplanetary shock wave space weather__
+, planetary bow shock space weather__
+, magnetopause space weather__
+, heliosphere space weather__
+, heliosheath space weather__
+, cosmic dust space weather__
+, micrometeoroids space weather__
+, space debris space weather__
+, orbital debris space weather__
+, meteoroids space weather__
+, comets space weather__
+, asteroids space weather__
+, planetesimals space weather__
+, interplanetary medium space weather__
+, interstellar medium space weather__
+, planetary atmosphere space weather__
+, atmospheric escape space weather__
+, atmospheric drag space weather__
+, atmospheric reentry space weather__
+, aerobraking space weather__
+, aerocapture space weather__
+, space junk space weather__
+, kessler syndrome space weather__
+, space situational awareness space weather__
+, collision avoidance space weathercosmic radiation phenomena__
+, solar wind phenomena__
+, zero gravity phenomena__
+, vacuum phenomena__
+, micrometeoroid phenomena__
+, magnetic field interaction phenomena__
+, space weather phenomena__
+, gamma ray bursts (grb) phenomena__
+, solar flare phenomena__
+, interstellar dust phenomena__
+, void phenomena__
+, asteroid/comet impact phenomena__
+, magnetosphere disruption phenomena__
+, intergalactic radiation phenomena__
+, plasma cloud phenomena__
+, ionized gas phenomena__
+, nebula radiation phenomena__
+, magnetic field fluctuations__
+, gas density variations__
+, dust cloud phenomena__
+, electromagnetic storms__
+, shockwave phenomena__
+, chemical composition fluctuations__
+, astrochemical phenomena__
+, nebular turbulence phenomena__
+, stellar wind phenomena__
+, radiation pressure phenomena__
+, nebula magnetic reconnection phenomena__
+, ultraviolet radiation phenomena__
+, protoplanetary disk phenomena__
+, photoionization phenomena__
+, plasma waves phenomena__
+, turbulent gas clumps__
+, star formation phenomena__
+, nebula winds phenomena__
+, interstellar medium deep space weather__
+, molecular clouds deep space weather__
+, ionized gas deep space weather__
+, neutral hydrogen deep space weather__
+, hydrogen alpha deep space weather__
+, emission nebulae deep space weather__
+, reflection nebulae deep space weather__
+, dark nebulae deep space weather__
+, protoplanetary disks deep space weather__
+, planetary nebulae deep space weather__
+, supernova remnants deep space weather__
+, interstellar dust deep space weather__
+, cosmic microwave background deep space weather__
+, cosmic rays deep space weather__
+, x-ray emissions deep space weather__
+, gamma-ray bursts deep space weather__
+, quasars deep space weather__
+, black holes deep space weather__
+, active galactic nuclei deep space weather__
+, gravitational lensing deep space weather__
+, redshift deep space weather__
+, blueshift deep space weather__
+, interstellar extinction deep space weather__
+, interstellar absorption lines deep space weather__
+, interstellar scintillation deep space weather__
+, gravitational waves deep space weather__
+, dark matter deep space weather__
+, dark energy deep space weather__
+, cosmic inflation deep space weather__
+, cosmic strings deep space weather__
+, cosmic voids deep space weather__
+, large-scale structure deep space weather__
+, cosmological constant deep space weather__
+, hubble flow deep space weather__
+, hubble's law deep space weather__
+, large-scale streaming deep space weather__
+, cosmic velocity web deep space weather__
+, cosmic filament deep space weather__
+, cosmic sheet deep space weather__
+, cosmic cluster deep space weather__
+, cosmic supercluster deep space weather__
+, cosmic bubble deep space weather__
+, cosmic foam deep space weatherhigh pressure phenomena__
+, low pressure phenomena__
+, cave phenomena__
+, atmospheric cave conditions phenomena__
+, subterranean fog phenomena__
+, seismic activity phenomena__
+, tectonic activity__
+, volcanic activity__
+, underground gas seepage phenomena__
+, pressure wave phenomena__
+, mudslide phenomena__
+, cave-in phenomena__
+, dust collapsing phenomena__
+, cave structure phenomena__
+, water pressure changes phenomena__
+, tidal surge phenomena__
+, underground volcanic eruption phenomena__
+, cavernous wind drafts phenomena__
+, water table fluctuation phenomena__
+, underground river flooding phenomena__
+, salt dome phenomena__
+, subterranean lava flow phenomena__
+, cave air circulation phenomena__
+, aquifer recharge phenomena__
+, gas venting phenomena__
+, methane gas phenomena__
+, carbon dioxide outgassing phenomena__
+, silt deposition phenomena__
+, underground thermal vent phenomena__
+, subterranean seismic waves phenomena__
+, ice sheet melting phenomena__
+, colder underground phenomena__
+, fumarole phenomena__
+, steam phenomena__
+, underground gas vents phenomena__
+, volcanic area phenomena__
+, high pressure phenomena__
+, low pressure phenomena__
+, seismic activity phenomena__
+, mudslide phenomena__
+, tidal surge phenomena__
+, aquifer recharge phenomena__
+, salt dome phenomena__
+, cave air circulation phenomena__
+, water table fluctuation phenomena__
+, underground volcanic eruption phenomena__
+, silt deposition phenomenahigh pressure phenomena__
+, low pressure phenomena__
+, hydrothermal vent phenomena__
+, deep-sea current phenomena__
+, tidal phenomena__
+, submarine volcanic activity phenomena__
+, bioluminescent glow phenomena__
+, seismic activity phenomena__
+, submarine current wind phenomena__
+, saltwater fog phenomena__
+, thermocline phenomena__
+, deep-sea hydrothermal circulation phenomena__
+, submerged fog banks phenomena__
+, mudslide phenomena__
+, tidal surge phenomena__
+, underwater volcanic eruption phenomena__
+, benthic storm phenomena__
+, storms on the ocean floor phenomena__
+, combined seismic methane activity__
+, deepwater upwelling phenomena__
+, submarine avalanche phenomena__
+, aquifer recharge phenomena__
+, brine pool phenomena__
+, salt dome phenomena__
+, submerged river flooding phenomena__
+, subaquatic lightning phenomena__
+, tidal current phenomena__
+, undersea trench phenomena__
+, iceberg calving phenomena__
+, silt cloud phenomena__
+, sediment phenomena__
+, underwater currents phenomena__
+, high pressure phenomena__
+, low pressure phenomena__
+, seismic activity phenomena__
+, mudslide phenomena__
+, tidal surge phenomena__
+, aquifer recharge phenomena__
+, salt dome phenomena__
+, cave air circulation phenomena__
+, water table fluctuation phenomena__
+, underground volcanic eruption phenomena__
+, silt deposition phenomena__

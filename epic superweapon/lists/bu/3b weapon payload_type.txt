@@ -1,0 +1,1218 @@
+laser
+plasma
+napalm
+flame
+tesla
+electro
+thermo
+cryo
+bio
+pyro
+hydro
+aero
+geo
+bio
+chem
+nuclear
+magneto
+gravito
+radio
+signal
+chrono warp
+chrono erasure
+neuro
+lightning
+zap
+memory erasure
+hypnosis
+trance
+mind control
+pacification
+sleep
+amnesia
+enslavement
+sedative
+inebriation
+intoxication
+restraint
+stasis
+capture
+brainwash
+assimilation
+transformation
+polymorphing
+fear
+sonar
+anxiety
+delirium
+energy vortex
+whirlpool
+cyclone
+hurricane
+typhoon
+vortex
+radiant
+inferno
+blizzard
+hurricane
+cyclone
+typhoon
+lunar dust
+jovian gas
+solar material
+solar flare
+rift
+gravity vortex
+pyre
+infernal
+thorazine
+paralysis
+void
+entropy
+chaos
+ember
+gamma radiation
+beta radiation
+alpha radiation
+neutron
+positron
+ion
+phaser
+plasma
+tachyon
+graviton
+ether
+antimatter
+dark matter
+solar
+lunar
+cosmic
+astral
+cyber
+synth
+neuro
+cyber
+holo
+electrostatic
+circuit
+data
+viral
+photon
+laser
+crystal
+steel
+copper
+silver
+gold
+mercury
+cobalt
+ember
+obsidian
+basalt
+moss
+vine
+root
+thorn
+wind
+ash
+sand
+steam
+flame
+frost
+shock
+venom
+acid
+rust
+blast
+demon
+holy
+unholy
+angel
+aether
+smoke
+shadow
+light
+arcane
+nullification 
+blaze
+ember
+spark
+iron
+lead
+wood
+stone
+electro
+thermo
+cryo
+bio
+pyro
+hydro
+aero
+geo
+chem
+plasma
+sound
+sonic
+toxic
+grav
+rad
+magneto
+illumination
+psionic
+hard light
+ultrasonic
+thermoacoustic
+petrification
+vitrification
+gelatinization
+saponification
+mummification
+mineralization
+fossilization
+polymerization
+ossification
+metallization 
+carbonization
+plasterification
+ichorification
+ceramification
+encrustation
+lithification
+calcification 
+crystallization 
+transmutation
+translocation
+nullification
+infatuation
+zombification
+ferrofluid
+stupor
+confusion
+enrage
+stupidification
+dark-fire
+hair
+fur
+fluff
+sugar
+ichor
+ambrosia
+candy
+cotton candy
+fire-ice
+earth-wind-fire-water
+harmless
+love
+cupid
+spark
+biomass
+snow
+wax
+brine
+firecracker
+firework
+alchemical
+gunpowder
+propane
+anti-freeze
+cast iron
+chaff
+flak
+voltage
+magma
+stun
+scrap
+portal
+noise
+gravity
+sonic
+ultrasonic
+flux
+microwave
+energy
+toxin
+stone
+mass
+signal
+mineral
+energy
+nuclear
+radiation
+light
+illumination
+confetti
+glitter
+birdseed
+pepper
+salt
+cinnamon
+lubricant
+laundry detergent
+toilet cleaner
+fabric softener
+coffee beans
+shampoo
+dish soap
+deodorant
+cream
+mayonaise
+ketchup
+money
+coin
+oats
+wheat
+soylent
+mustard
+coconut
+pineapple
+honeymelon
+honey
+popcorn
+magma
+cantaloupe
+grapefruit
+banana
+aggressive music
+eerie music
+uplifting music
+sad music
+ambient music
+intense music
+relaxing music
+romantic music
+dark music
+watermelon
+peanuts
+almonds
+hazel nuts
+butter
+vinegar
+sunflower seed
+flax seeds
+pumpkin seed
+raisin
+milk
+hummus
+pesto
+vegemite
+mozarella
+cheddar
+parmesan
+feta
+caramel
+lotion
+olive
+chilli
+lego
+nutella
+dough
+syrup
+strawberry jam
+strawberry
+lingonberry
+raspberry
+blueberry
+turpentine
+bleach
+baking soda
+grease
+epoxy
+spit
+floral
+seed
+grass
+hay
+nectar
+cement
+cloning
+fusion
+photon
+shock
+radium
+electron
+graviton
+positron
+tachyon
+neutron
+gluon
+paint
+dark matter
+anti matter
+dimensional
+singularity
+nullwave
+viral
+virus
+bacteria
+bacterial
+plague
+ion
+force
+x-ray
+black hole
+zero-point
+egg
+fungus
+spore
+biohazard
+mutant
+mutagen
+dynamite
+thunder
+acid
+ammonia
+blight
+flesh
+sinew
+gore
+meat
+marrow
+fat
+skin
+tissue
+muscle
+cartilage
+cryo
+blood
+bone
+rot
+mold
+fungal
+urine
+fecal
+sweat
+bile
+vomit
+inferno
+perfume
+cologne
+neutronium
+depleted uranium
+tungsten
+crystal
+stone
+rock
+sand
+gravity well
+thermobaric
+glass
+plastic
+nanoswarm
+concussion
+chemical reaction
+fuel-air
+thermobaric
+pyrotechnic
+pyroshock
+asteroid
+space junk
+meteorite
+comet 
+silicate
+lava
+sulfur
+magnetar
+pulsar
+quasar
+neutron star
+singularity
+black hole
+hawking radiation
+wormhole
+dark matter
+dark energy
+antimatter
+solar flare
+coronal mass ejection
+protostar
+red giant
+white dwarf
+brown dwarf
+blue giant
+supergiant
+hypergiant
+binary star
+variable star
+t tauri star
+wolf-rayet star
+cepheid variable star
+supernova
+hypernova
+galactic core
+stellar cluster
+galactic halo
+stellar wind
+x-ray
+ultraviolet
+infrared
+radio wave
+microwave
+neutrino
+cosmic ray
+stellar remnant
+big bang
+thermonuclear
+temgrav
+void
+reality disruption
+chaos
+vacuum
+fuel air
+mutagen
+stasis
+temporal
+chrono
+smoke
+steam
+ink
+petroleum
+gasoline
+diesel
+glue
+super glue
+water
+oil
+crude oil
+fuel
+concrete
+rebar
+methane
+asbestos
+kerosene
+psionic
+thermite
+coal
+diamond
+nanocarbon
+phase
+phaser
+biomass
+biofuel
+mucus
+sewage
+trash
+filth
+medical
+pharmaceutical
+drug
+stimulant
+stim
+organism
+garbage
+nuclear waste
+medical waste
+industrial waste
+military waste
+aerospace waste
+construction waste
+tnt
+quake
+tranquilizer
+tranq
+heat
+thermal
+thermic
+white phosphorus
+seismic
+power
+nerve
+biocide
+herbicide
+pesticide
+parasiticide
+microbicide
+germicide
+fungicide
+algaecide
+insecticide
+reptilicide
+virucide
+mammalicide
+piscicide
+molluscicide
+phytocide
+faunacide
+protozoacide
+crustacide
+coelenterocide
+sporicide
+larvicide
+echinocide
+acaricide
+photocide
+xenocide
+radiocide
+thermocide
+cryocide
+electrocide
+geocide
+furrycide
+avicide
+pollution
+floricide 
+ovicide
+silvicide
+lithocide
+gemicide
+energocide
+weedicide
+vermicide
+arboricide
+mariticide
+ichthyocide
+phycocide 
+repellent
+attractant
+lure
+pheromone
+kairomone
+allomone
+deterrent
+detergent
+soap
+surfactant
+emulsifier
+disinfectant
+sanitizer
+deodorizer
+solvent
+sterilant
+nitro
+poison
+napalm
+hydrazine
+hydrogen
+resin
+clay
+quartz
+graphene
+ammonia
+rubber
+silicone
+silk
+helium
+nitrogen
+hydrogen
+helium
+lithium
+beryllium
+boron
+carbon
+nitrogen
+oxygen
+fluorine
+neon
+sodium
+magnesium
+aluminium
+silicon
+phosphorus
+sulfur
+chlorine
+argon
+potassium
+calcium
+scandium
+titanium
+formaldehyde
+dioxin
+steam
+nature
+soul
+bug
+critter
+avian
+fish
+reptile
+mammal
+aerogel
+ember
+smoke
+psychoactive
+amanita
+cordyceps
+gemstone
+teleportatium
+repellium
+vanadium
+chromium
+manganese
+iron
+cobalt
+nickel
+copper
+zinc
+gallium
+germanium
+arsenic
+selenium
+bromine
+krypton
+rubidium
+strontium
+yttrium
+zirconium
+niobium
+molybdenum
+technetium
+ruthenium
+rhodium
+palladium
+silver
+cadmium
+indium
+tin
+antimony
+tellurium
+iodine
+xenon
+cesium
+barium
+lanthanum
+cerium
+praseodymium
+neodymium
+promethium
+samarium
+europium
+gadolinium
+terbium
+dysprosium
+holmium
+erbium
+thulium
+ytterbium
+lutetium
+hafnium
+tantalum
+tungsten
+rhenium
+osmium
+iridium
+platinum
+gold
+mercury
+thallium
+lead
+bismuth
+polonium
+astatine
+radon
+francium
+radium
+actinium
+thorium
+protactinium
+uranium
+neptunium
+plutonium
+elerium
+luminite
+orichalcum 
+prometheum 
+vibranium 
+unobtainium 
+dilithium 
+eternium 
+adamantium 
+mythril
+black powder
+potassium nitrate
+charcoal
+sulfur
+aluminum powder
+magnesium powder
+strontium nitrate
+barium nitrate
+copper compounds
+titanium powder
+potassium perchlorate
+sodium nitrate
+calcium carbonate
+shellac
+dextrin
+marble
+granite
+quartz
+bamboo
+cork
+linoleum
+terracotta
+porcelain
+steel
+aluminum
+brass
+copper
+iron
+zinc
+nickel
+granite
+marble
+limestone
+sandstone
+slate
+basalt
+quartzite
+soapstone
+travertine
+obsidian
+flint
+schist
+gneiss
+chalk
+polyethylene
+polypropylene
+pvc
+polystyrene
+polycarbonate
+acrylic
+nylon
+teflon
+abs plastic
+pet plastic
+polyurethane
+bakelite
+epoxy resin
+silicone
+ldpe plastic
+oak
+mahogany
+pine
+cedar
+maple
+cherry
+walnut
+birch
+teak
+ash
+redwood
+bamboo
+hickory
+beech
+fir
+alabaster
+diamond
+ruby
+sapphire
+emerald
+amethyst
+topaz
+opal
+garnet
+aquamarine
+peridot
+turquoise
+jade
+pearl
+citrine
+onyx
+spruce
+sycamore
+elm
+alder
+poplar
+rosewood
+ebony
+hemlock
+chestnut
+larch
+polyethylene foam
+cellophane
+phenolic resin
+melamine
+vinyl
+acetal
+styrofoam
+polyimide
+dolomite
+rhyolite
+pumice
+tuff
+conglomerate
+breccia
+diorite
+andesite
+siltstone
+shale
+lapis lazuli
+tourmaline
+moonstone
+tanzanite
+bloodstone
+amber
+alexandrite
+malachite
+spinel
+chrysoprase
+stone
+sand
+timber
+tar
+gypsum
+grout
+tar paper
+copper
+lead
+clay
+concrete
+cement
+asphalt
+plywood
+fiberglass
+glass
+ceramic
+terrazzo
+plaster
+steel
+aluminum
+lumber
+rubber
+galvanized steel
+steel
+stainless steel
+bronze
+brass
+pewter
+cast iron
+wrought iron
+duralumin
+solder
+inconel
+nichrome
+electrum
+rust
+titanium alloy
+zinc alloy
+molybdenum alloy
+tungsten carbide
+magnalium
+monel
+speed
+dynamite
+isotope
+tnt 
+trinitrotoluene
+c-4
+nitroglycerin
+rdx
+petn
+anfo
+ammonium nitrate
+fuel oil
+semtex
+hmx
+black powder
+gunpowder
+flash powder
+amatol
+tetryl
+cyclonite
+picric acid
+lead azide
+mercury fulminate
+silver fulminate
+urea nitrate
+hexamine peroxide
+penthrite
+nitrocellulose
+lead styphnate
+chlorate mixtures
+triacetone triperoxide
+hexamethylene triperoxide diamine
+nitrostarch
+silver azide
+diazodinitrophenol
+hexanitrostilbene
+nitroguanidine
+ethylene glycol dinitrate
+picratol
+pentolite
+pyrodex
+dbx
+torpex
+baratol
+minol
+astrolite
+tovex
+detasheet
+emulsion
+octol
+ednatol
+primasheet
+amatex
+baratite
+hbx
+lx-14
+lx-17
+pbx
+torpex
+hbx-1
+pbxn-109
+tetrytol
+hta-3
+pentolite
+ammonium picrate
+cordite
+nitramite
+pyrolite
+kinepak
+kenite
+ammonal
+cyclotol
+astrolite g
+formex p1
+redox
+plastex
+r-salt
+sodatol
+nitramon
+primacord
+surefire
+pyrolance
+venom
+poison
+toxin
+nematocyst
+neurotoxin
+cytotoxin
+hemotoxin
+necrotoxin
+myotoxin
+cardiotoxin
+ion channel toxin
+enzymatic venom
+coagulant
+anticoagulant
+tritium
+deuterium
+Ferrofluid
+Clonium
+Infernium
+Thunderium
+Explosium
+Nitroglycerin 
+Agitated Neutron Mass
+cytolytic toxin
+paralytic venom
+envenomated hair
+toxic secretion
+toxic spray
+virulent fluid
+potent phytotoxin
+venomous compound
+paralytic secretion
+neurotoxic saliva
+hemorrhagic toxin
+necrotic venom
+dermonecrotic poison
+cytotoxic venom
+hepatotoxin
+nephrotoxin
+myotoxin
+myonecrotic toxin
+neuroparalytic toxin
+acetylcholinesterase inhibitor
+phospholipase a2 toxin
+proteolytic venom component
+procoagulant
+anticoagulant
+platelet aggregator
+ink
+slime
+irritant secretion
+noxious spray
+adhesive glue
+repellent odor
+chitinase
+venom enzyme
+digestive enzyme
+proteolytic enzyme
+lipolytic enzyme
+silk
+gossamer
+byssus
+bee wax
+ant acid
+formic acid
+propolis
+honeydew
+ant resin
+spider web adhesive
+paper pulp
+fungal biomass
+ant fungus
+termite fungus
+ambergris
+castor
+castoreum
+hyraceum
+musk
+urushiol
+phoratoxin
+batrachotoxin
+epibatidine
+maitotoxin
+palytoxin
+tetrodotoxin
+ciguatoxin
+gonyautoxins
+yessotoxins
+cyanogenic glycosides
+cardiac glycosides
+bufadienolides
+ouabain
+calcicludine
+plutonium
+deltamethrin
+allomone
+kairomone
+antimicrobial peptides
+lectin
+pheromone
+bombykol
+seducin
+solenopsin
+venom allergen
+chitosan
+quercetin
+allantoin
+bufotenine
+serotonin
+histamine
+melittin
+apamin
+charybdotoxin
+dracula toxin
+crotamine
+phospholipase b
+hyaluronidase
+l-amino acid oxidase
+prophenoloxidase activators
+quinone tanning
+prussic acid
+nicotine
+strychnine
+pyrrolizidine alkaloids
+grayanotoxins
+lolitrems
+pleuromutilin
+terpenoids
+furanosesquiterpenes
+biogenic amines
+siderophores
+azaspiracids
+pinnatoxins
+okadaic acid
+ryanodine
+imperacin
+lingzhine
+torreyanic acid
+allergen
+mutagen
+carcinogen
+teratogen
+neurotoxin
+endocrine disruptor
+phytoxin
+mycotoxin
+probiotic
+antigen
+vaccine
+toxin
+dna
+gaia
+eden
+hormone
+enzyme
+gene
+embryotoxin
+hemotoxin
+cardiotoxin
+nephrotoxin
+hepatotoxin
+immunosuppressant
+immunostimulant
+anxiolytic
+sedative
+stimulant
+narcotic
+analgesic
+antipyretic
+anticonvulsant
+antihistamine
+antispasmodic
+antioxidant
+antimicrobial
+antibiotic
+antiviral
+gossamer
+brocade
+georgette
+muslin
+crepe
+taffeta
+voile
+chambray
+seersucker
+poplin
+corduroy
+burlap
+flannel
+lycra
+microfiber
+tartan
+gabardine
+batik
+damask
+terrycloth
+cotton
+silk
+wool
+linen
+polyester
+nylon
+rayon
+spandex
+acrylic
+velvet
+chiffon
+denim
+satin
+leather
+fleece
+tweed
+jersey
+cashmere
+organza
+tulle
+cotton
+silk
+gossamer
+wool
+linen
+satin
+velvet
+chiffon
+polyester
+nylon
+rayon
+spandex
+cashmere
+tentacle
+latex
+pearl
+jewel
+gem
+sequin
+lace
+denim
+corduroy
+flannel
+fleece
+jersey
+muslin
+organza
+tulle
+voile
+tweed
+chenille

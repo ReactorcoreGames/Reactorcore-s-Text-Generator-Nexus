@@ -1,0 +1,643 @@
+has a color grading effect,__
+has a exposure adjustment effect,__
+has a contrast enhancement effect,__
+has a hue shift effect,__
+has a saturation boost effect,__
+has a tinting effect,__
+has a desaturation effect,__
+has a gaussian blur effect,__
+has a sharpen effect,__
+has a edge detection effect,__
+has a noise reduction effect,__
+has a grain effect,__
+has a posterization effect,__
+has a cartoon effect,__
+has a mosaic filter effect,__
+has a displacement mapping effect,__
+has a warp transformation effect,__
+has a twirl distortion effect,__
+has a wave deformation effect,__
+has a color halftoning effect,__
+has a pixelation effect,__
+has a tile mosaic effect,__
+has a radial blur effect,__
+has a fisheye lens effect,__
+has a embossing effect,__
+has a texturize effect,__
+has a denoise effect,__
+has a de-interlacing effect,__
+has a dithering effect,__
+has a solarization effect,__
+has a infrared effect,__
+has a lomo effect,__
+has a cross processing effect,__
+has a soft focus effect,__
+has a soft glow effect,__
+has a orton effect,__
+has a sabattier effect,__
+has a double exposure effect,__
+has a photomontage effect,__
+has a lensbaby effect,__
+has a bokeh effect,__
+has a light painting effect,__
+has a ghosting effect,__
+has a panning effect,__
+has a zoom blur effect,__
+has a motion streak effect,__
+has a light trails effect,__
+has a slow shutter speed effect,__
+has a starburst effect,__
+has a chromatic aberration effect,__
+has a vignette effect,__
+has a bloom effect,__
+has a depth of field effect,__
+has a motion blur effect,__
+has a lens flare effect,__
+has a light leak effect,__
+has a high dynamic range effect,__
+has a hdr effect,__
+has a flare overlay effect,__
+has a light wrap effect,__
+has a optical flares effect,__
+has a light ray effects,__
+has a glare effects,__
+has a diffraction gratings effect,__
+has a moire patterns effect,__
+has a depth map generation effect,__
+has a parallax effect,__
+has a bump map creation effect,__
+has a turbulence effect,__
+has a fractal noise generation effect,__
+has a particle system generation effect,__
+has a caustics simulation effect,__
+has a refraction effects,__
+has a reflection mapping effect,__
+has a environment mapping effect,__
+has a fresnel effects,__
+has a specular highlights effect,__
+has a anisotropic specularity effect,__
+has a ambient occlusion effect,__
+has a global illumination effect,__
+has a subsurface scattering effect,__
+has a ray tracing effect,__
+has a photon mapping effect,__
+has a radiosity effect,__
+has a path tracing effect,__
+has a bidirectional reflectance distribution function effect,__
+has a brdf effect,__
+has a cook-torrance model effect,__
+has a oren-nayar model effect,__
+has a blinn-phong model effect,__
+has a lambertian model effect,__
+has a fresnel equations effect,__
+has a snell's law effect,__
+has a beer's law effect,__
+has a hosek-wilkie model effect,__
+has a schlick's approximation effect,__
+has a phong shading effect,__
+has a gouraud shading effect,__
+has a flat shading effect,__
+has a backlighting technique,__,__
+has a blending technique,__,__
+has a bloom technique,__,__
+has a bokeh technique,__,__
+has a caustics technique,__,__
+has a chiaroscuro technique,__,__
+has a chromatic aberration technique,__,__
+has a chromatic aberration abuse technique,__,__
+has a diffraction spikes technique,__,__
+has a depth of field technique,__,__
+has a dithering technique,__,__
+has a drop shadow technique,__,__
+has a emphasis lines technique,__,__
+has a film grain technique,__,__
+has a foreshortening technique,__,__
+has a gradient technique,__,__
+has a halftone technique,__,__
+has a double exposure technique,__,__
+has a lens flare technique,__,__
+has a lens flare abuse technique,__,__
+has a motion blur technique,__,__
+has a motion lines technique,__,__
+has a multiple monochrome technique,__,__
+has a optical illusion technique,__,__
+has a anaglyph technique,__,__
+has a stereogram technique,__,__
+has a scanlines technique,__,__
+has a silhouette technique,__,__
+has a speed lines technique,__,__
+has a vignetting technique,__,__
+has a flaws technique,__,__
+has a flaw technique,__,__
+has a artifacts technique,__,__
+has a gif artifacts technique,__,__
+has a jpeg artifacts technique,__,__
+has a glaze artifacts technique,__,__
+has a aliasing technique,__,__
+has a scan artifacts technique,__,__
+has a bleed through technique,__,__
+has a crease technique,__,__
+has a vhs artifacts technique,__,__
+has a bad aspect ratio technique,__,__
+has a blurry technique,__,__
+has a censored technique,__,__
+has a uncensored technique,__,__
+has a decensored technique,__,__
+has a censorship technique,__,__
+has a derivative work technique,__,__
+has a photo-referenced technique,__,__
+has a reference photo technique,__,__
+has a reference work technique,__,__
+has a screenshot redraw technique,__,__
+has a duplicate technique,__,__
+has a pixel-perfect duplicate technique,__,__
+has a artistic error technique,__,__
+has a bad reflection technique,__,__
+has a extra digits technique,__,__
+has a typo technique,__,__
+has a lossless-lossy technique,__,__
+has a lossy-lossless technique,__,__
+has a image macro technique,__,__
+has a md5 mismatch technique,__,__
+has a moire technique,__,__
+has a third-party edit technique,__,__
+has a detexted technique,__,__
+has a hard-translated technique,__,__
+has a nude filter technique,__,__
+has a poorly drawn technique,__,__
+has a anatomical nonsense technique,__,__
+has a bad anatomy technique,__,__
+has a bad feet technique,__,__
+has a bad hands technique,__,__
+has a bad proportions technique,__,__
+has a quality technique,__,__
+has a ranguage technique,__,__
+has a resized technique,__,__
+has a downscaled technique,__,__
+has a image sample technique,__,__
+has a upscaled technique,__,__
+has a reversed technique,__,__
+has a rotated technique,__,__
+has a solid color thumbnail technique,__,__
+has a unmoving pattern technique,__,__
+has a watermark technique,__,__
+has a third-party watermark technique,__,__
+has a web address technique,__,__
+has a extraction technique,__,__
+has a transform image effect,__
+has a free transform image effect,__
+has a scale image effect,__
+has a rotate image effect,__
+has a skew image effect,__
+has a distort image effect,__
+has a perspective image effect,__
+has a polar coordinates image effect,__
+has a spherize image effect,__
+has a zigzag image effect,__
+has a wave image effect,__
+has a ocean ripple image effect,__
+has a pinch image effect,__
+has a twirl image effect,__
+has a ripple image effect,__
+has a shear image effect,__
+has a glass image effect,__
+has a liquify image effect,__
+has a displace image effect,__
+has a diffuse glow image effect,__
+has a diffuse image effect,__
+has a prism image effect,__
+has a color emboss image effect,__
+has a crystallize image effect,__
+has a emboss image effect,__
+has a texture image effect,__
+has a craquelure image effect,__
+has a leather image effect,__
+has a canvas image effect,__
+has a rough pastels image effect,__
+has a mosaic tiles image effect,__
+has a texturizer image effect,__
+has a stained glass image effect,__
+has a cutout image effect,__
+has a dry brush image effect,__
+has a film grain image effect,__
+has a grain image effect,__
+has a mosaic image effect,__
+has a patchwork image effect,__
+has a pixelate image effect,__
+has a pointillize image effect,__
+has a sumi-e image effect,__
+has a underpainting image effect,__
+has a weave image effect,__
+has a blur image effect,__
+has a gaussian blur image effect,__
+has a motion blur image effect,__
+has a box blur image effect,__
+has a shape blur image effect,__
+has a surface blur image effect,__
+has a smart blur image effect,__
+has a lens blur image effect,__
+has a radial blur image effect,__
+has a angle blur image effect,__
+has a field blur image effect,__
+has a iris blur image effect,__
+has a tilt-shift image effect,__
+has a path blur image effect,__
+has a spin blur image effect,__
+has a glass blur image effect,__
+has a noise image effect,__
+has a add noise image effect,__
+has a despeckle image effect,__
+has a median image effect,__
+has a dust & scratches image effect,__
+has a color halftone image effect,__
+has a poster edges image effect,__
+has a find edges image effect,__
+has a stylize image effect,__
+has a trace contour image effect,__
+has a glowing edges image effect,__
+has a solarize image effect,__
+has a threshold image effect,__
+has a invert image effect,__
+has a gradient map image effect,__
+has a selective color image effect,__
+has a channel mixer image effect,__
+has a equalize image effect,__
+has a auto levels image effect,__
+has a posterize image effect,__
+has a difference clouds image effect,__
+has a watercolor image effect,__
+has a colored pencil image effect,__
+has a crosshatch image effect,__
+has a halftone pattern image effect,__
+has a halftone screen image effect,__
+has a minimum image effect,__
+has a maximum image effect,__
+has a midtones image effect,__
+has a difference image effect,__
+has a exclusion image effect,__
+has a darken only image effect,__
+has a lighten only image effect,__
+has a hue image effect,__
+has a saturation image effect,__
+has a color image effect,__
+has a luminosity image effect,__
+has a add layer mask image effect,__
+has a subtract layer mask image effect,__
+has a intersect layer mask image effect,__
+has a apply image image effect,__
+has a color grading effect,__
+has a exposure adjustment effect,__
+has a contrast enhancement effect,__
+has a hue shift effect,__
+has a saturation boost effect,__
+has a tinting effect,__
+has a desaturation effect,__
+has a high dynamic range effect,__
+has a gaussian blur effect,__
+has a sharpen effect,__
+has a edge detection effect,__
+has a noise reduction effect,__
+has a grain effect,__
+has a posterization effect,__
+has a cartoon effect,__
+has a mosaic filter effect,__
+has a displacement mapping effect,__
+has a warp transformation effect,__
+has a twirl distortion effect,__
+has a wave deformation effect,__
+has a color halftoning effect,__
+has a pixelation effect,__
+has a tile mosaic effect,__
+has a radial blur effect,__
+has a fisheye lens effect,__
+has a embossing effect,__
+has a texturize effect,__
+has a denoise effect,__
+has a de-interlacing effect,__
+has a dithering effect,__
+has a solarization effect,__
+has a infrared effect,__
+has a lomo effect,__
+has a cross processing effect,__
+has a soft focus effect,__
+has a soft glow effect,__
+has a orton effect,__
+has a sabattier effect,__
+has a double exposure effect,__
+has a photomontage effect,__
+has a lensbaby effect,__
+has a bokeh effect,__
+has a light painting effect,__
+has a ghosting effect,__
+has a panning effect,__
+has a zoom blur effect,__
+has a motion streak effect,__
+has a light trails effect,__
+has a slow shutter speed effect,__
+has a starburst effect,__
+has a chromatic aberration effect,__
+has a vignette effect,__
+has a bloom effect,__
+has a depth of field effect,__
+has a motion blur effect,__
+has a lens flare effect,__
+has a light leak effect,__
+has a flare overlay effect,__
+has a light wrap effect,__
+has a optical flares effect,__
+has a god rays effect,__
+has a light ray effects,__
+has a glare effects,__
+has a diffraction gratings effect,__
+has a moire patterns effect,__
+has a depth map generation effect,__
+has a parallax effect,__
+has a bump map creation effect,__
+has a turbulence effect,__
+has a fractal noise generation effect,__
+has a particle system generation effect,__
+has a caustics simulation effect,__
+has a refraction effects,__
+has a reflection mapping effect,__
+has a environment mapping effect,__
+has a fresnel effects,__
+has a specular highlights effect,__
+has a anisotropic specularity effect,__
+has a ambient occlusion effect,__
+has a global illumination effect,__
+has a subsurface scattering effect,__
+has a ray tracing effect,__
+has a photon mapping effect,__
+has a radiosity effect,__
+has a path tracing effect,__
+has a bidirectional reflectance distribution function effect,__
+has a cook-torrance model effect,__
+has a oren-nayar model effect,__
+has a blinn-phong model effect,__
+has a lambertian model effect,__
+has a fresnel equations effect,__
+has a snell's law effect,__
+has a beer's law effect,__
+has a hosek-wilkie model effect,__
+has a schlick's approximation effect,__
+has a phong shading effect,__
+has a gouraud shading effect,__
+has a flat shading effect,__
+has a anti-aliasing image effect,__
+has a edge preservation image effect,__
+has a color quantization image effect,__
+has a texture synthesis image effect,__
+has a temporal coherence image effect,__
+has a noise reduction image effect,__
+has a detail enhancement image effect,__
+has a dehaloing image effect,__
+has a chromatic aberration reduction image effect,__
+has a artifact removal image effect,__
+has a linear interpolation image effect,__
+has a quadratic interpolation image effect,__
+has a cubic interpolation image effect,__
+has a lagrange polynomial image effect,__
+has a radial basis function interpolation image effect,__
+has a wavelet transform image effect,__
+has a convolution kernels image effect,__
+has a subpixel refinement image effect,__
+has a gradient domain upsampling image effect,__
+has a high-frequency compensation image effect,__
+has a backlighting image effect,__
+has a blending image effect,__
+has a bloom image effect,__
+has a bokeh image effect,__
+has a caustics image effect,__
+has a chiaroscuro image effect,__
+has a chromatic aberration image effect,__
+has a chromatic aberration abuse image effect,__
+has a diffraction spikes image effect,__
+has a depth of field image effect,__
+has a dithering image effect,__
+has a drop shadow image effect,__
+has a emphasis lines image effect,__
+has a foreshortening image effect,__
+has a gradient image effect,__
+has a halftone image effect,__
+has a double exposure image effect,__
+has a lens flare image effect,__
+has a lens flare abuse image effect,__
+has a motion lines image effect,__
+has a multiple monochrome image effect,__
+has a optical illusion image effect,__
+has a anaglyph image effect,__
+has a stereogram image effect,__
+has a scanlines image effect,__
+has a silhouette image effect,__
+has a speed lines image effect,__
+has a vignetting image effect,__
+uses a sharp focus,__
+uses a crisp subject,__
+uses a clear subject,__
+uses a focal subject,__
+uses a dominant subject,__
+uses a isolated subject,__
+uses a pure subject,__
+uses a main focus,__
+uses a prominent subject,__
+uses a singular subject,__
+uses a central subject,__
+uses a defined subject,__
+uses a unambiguous subject,__
+uses a foreground focus,__
+uses a neutral background,__
+uses a minimalist background,__
+uses a uncluttered background,__
+uses a blurred background,__
+uses a soft background,__
+uses a simple background,__
+uses a clean background,__
+uses a muted background,__
+uses a complementary background,__
+uses a shallow depth of field,__
+uses a refined background,__
+uses a sparse background,__
+uses a subtle background,__
+uses a essential background,__
+uses a balanced framing,__
+uses a proportional framing,__
+uses a frame-fitting subject,__
+uses a natural scale,__
+uses a consistent scale,__
+uses a unified scale,__
+uses a full frame,__
+uses a no distortion,__
+uses a eye-level perspective,__
+uses a natural perspective,__
+uses a straight-on perspective,__
+uses a balanced angle,__
+uses a subtle angle,__
+uses a grounded perspective,__
+uses a clear viewpoint,__
+uses a unobstructed view,__
+uses a realistic angle,__
+uses a standard perspective,__
+uses a soft shadows,__
+uses a subtle shadows,__
+uses a natural shadows,__
+uses a balanced shadows,__
+uses a depth shadows,__
+uses a complementary shadows,__
+uses a highlighted features,__
+uses a balanced lighting,__
+uses a even lighting,__
+uses a subtle lighting,__
+uses a non-obstructive shadows,__
+uses a gentle lighting,__
+uses a refined lighting,__
+uses a consistent style,__
+uses a coherent style,__
+uses a unified style,__
+uses a harmonious style,__
+uses a thematic unity,__
+uses a visual harmony,__
+uses a seamless scene,__
+uses a cohesive elements,__
+uses a consistent tone,__
+uses a consistent color palette,__
+uses a natural flow,__
+uses a integrated elements,__
+uses a unified theme,__
+uses a smooth visuals,__
+uses a balanced composition,__
+uses a symmetrical composition,__
+uses a tight framing,__
+uses a focused framing,__
+uses a minimalist layout,__
+uses a clean composition,__
+uses a centered subject,__
+uses a uncluttered scene,__
+uses a negative space,__
+uses a geometric composition,__
+uses a harmonious composition,__
+uses a intricate detail,__
+uses a fine detail,__
+uses a crisp detail,__
+uses a defined detail,__
+uses a clear image,__
+uses a precise image,__
+uses a high definition,__
+uses a photorealistic detail,__
+uses a texture detail,__
+uses a macro detail,__
+uses a natural lighting,__
+uses a soft lighting,__
+uses a warm lighting,__
+uses a contrast lighting,__
+uses a neutral colors,__
+uses a rich colors,__
+uses a vibrant colors,__
+uses a monochromatic,__
+uses a complementary colors,__
+uses a muted colors,__
+uses a photographic lighting,__
+uses a cinematic lighting,__
+uses a accurate proportions,__
+uses a realistic scale,__
+uses a natural proportions,__
+uses a true-to-life scale,__
+uses a balanced scale,__
+uses a minimalistic layout,__
+uses a clean image,__
+uses a sharp and clear image,__
+uses a intricate details,__
+uses a detailed textures,__
+uses a fine details,__
+uses a crisp details,__
+uses a well-defined image,__
+uses a clear details,__
+uses a sharply focused subject,__
+uses a soft and even lighting,__
+uses a warm lighting tones,__
+uses a proper lighting contrast,__
+uses a balanced colors,__
+uses a neutral color tone,__
+uses a rich and vibrant colors,__
+uses a monochromatic color scheme,__
+uses a harmonious colors,__
+uses a correct proportions,__
+uses a proportionate subject,__
+uses a realistic scaling,__
+uses a realistic subject size,__
+uses a no excessive zooming,__
+uses a no stretching,__
+uses a subject fits frame,__
+uses a proportional subject,__
+uses a balanced element sizing,__
+uses a balanced camera angle,__
+uses a slight angle,__
+uses a no extreme angles,__
+uses a unobstructed viewpoint,__
+uses a balanced light and shadow,__
+uses a detailed shadows,__
+uses a highlighted key features,__
+uses a balanced illumination,__
+uses a natural scene flow,__
+uses a harmonious themes,__
+uses a consistent visual experience,__
+uses a theme-aligned components,__
+uses a cohesive content and mood,__
+uses a poorly cropped,__
+uses a bad composition,__
+uses a off-center,__
+uses a awkward proportions,__
+uses a misaligned elements,__
+uses a blurry focus,__
+uses a overexposed image,__
+uses a underexposed image,__
+uses a washed-out colors,__
+uses a clashing colors,__
+uses a harsh lighting,__
+uses a bad anatomy,__
+uses a unrealistic shadows,__
+uses a wrong perspective,__
+uses a distorted proportions,__
+uses a unbalanced composition,__
+uses a out of focus,__
+uses a poor color contrast,__
+uses a pixelated image,__
+uses a low resolution,__
+uses a lacking detail,__
+uses a too much negative space,__
+uses a inconsistent lighting,__
+uses a poor depth perception,__
+uses a confusing perspective,__
+uses a awkward angles,__
+uses a rough edges,__
+uses a overly stylized,__
+uses a disjointed elements,__
+uses a unnatural poses,__
+uses a no clear focal point,__
+uses a chaotic layout,__
+uses a too many distracting details,__
+uses a unrefined lines,__
+uses a flat image,__
+uses a unrealistic textures,__
+uses a poor contrast,__
+uses a random elements,__
+uses a too much clutter,__
+uses a lack of depth,__
+uses a unsymmetrical design,__
+uses a over-saturation,__
+uses a under-saturation,__
+uses a unnatural shadows,__
+uses a cluttered background,__
+uses a no visual flow,__
+uses a smear vaseline all over the image,__
+uses a extreme jpg artifacts,__
+uses a horrible unusable quality,__
+uses a off-putting color palette,__
+uses a random trash on top of image,__
+uses a add too many watermarks,__
+uses a spam kitchy logos all over the time,__
+uses a obstructing reflections in the image,__
+uses a crappy crayon drawing,__
+uses a random gibberish text,__
+uses a unnatural lighting effects,__
+uses a surreal elements,__
+uses a clashing art styles,__

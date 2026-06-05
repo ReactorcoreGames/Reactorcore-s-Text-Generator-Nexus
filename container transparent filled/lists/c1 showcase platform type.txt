@@ -1,0 +1,50 @@
+on a shelf__
+on a counter__
+on a stand__
+on a display__
+on a shelf__
+on a platform__
+on a surface__
+on a pedestal__
+on a tray__
+on a bench__
+on a box__
+on a stage__
+on a podium__
+on a cart__
+on a rack__
+on a crate__
+on a base__
+on a block__
+on a case__
+on a mount__
+on a cushion__
+on a rack__
+on a drawer__
+on a floor mat__
+on a console__
+on a plinth__
+on a tablecloth__
+on a mat__
+on a rug__
+on a cart__
+on a pedestal stand__
+on a countertop__
+on a workbench__
+on a ledge__
+on a glass surface__
+on a tray table__
+on a display case__
+on a wooden plank__
+on a marble slab__
+on a glass shelf__
+on a ceramic plate__
+on a metal stand__
+on a wooden surface__
+on a paper mat__
+on a platform base__
+on a stone block__
+on a fabric cushion__
+on a leather case__
+on a drawer unit__
+on an easel__

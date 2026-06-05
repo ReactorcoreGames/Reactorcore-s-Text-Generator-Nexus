@@ -1,0 +1,6 @@
+hollow__
+filled__
+partially hollow__
+partially filled__
+completely hollow__
+completely filled__

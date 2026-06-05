@@ -1,0 +1,623 @@
+that has a burst feature.__
+that has a multi feature.__
+that has a assault feature.__
+that has a linear feature.__
+that has a buster feature.__
+that has a kill feature.__
+that has a ornate feature.__
+that has a bullpup feature.__
+that has a trench feature.__
+that has a mini feature.__
+that has a mini feature.__
+that has a mega feature.__
+that has a giga feature.__
+that has a tera feature.__
+that has a peta feature.__
+that has a yotta feature.__
+that has a micro feature.__
+that has a macro feature.__
+that has a mine feature.__
+that has a shot feature.__
+that has a hand feature.__
+that has a charge feature.__
+that has a charging feature.__
+that has a spread feature.__
+that has a flood feature.__
+that has a splurt feature.__
+that has a squirt feature.__
+that has a splash feature.__
+that has a shoot feature.__
+that has a cleaning feature.__
+that has a clearing feature.__
+that has a shapeshifting feature.__
+that has a frankenstein feature.__
+that has a surge feature.__
+that has a pump feature.__
+that has a eruption feature.__
+that has a flow feature.__
+that has a scram feature.__
+that has a stream feature.__
+that has a flow feature.__
+that has a torrent feature.__
+that has a scatter feature.__
+that has a flurry feature.__
+that has a spate feature.__
+that has a cascade feature.__
+that has a current feature.__
+that has a jet feature.__
+that has a spray feature.__
+that has a panic feature.__
+that has a rush feature.__
+that has a flux feature.__
+that has a swirl feature.__
+that has a bloom feature.__
+that has a vortex feature.__
+that has a target lock on feature.__
+that has a soft aimbot feature.__
+that has a hard aimbot feature.__
+that has a queued firing feature.__
+that has a merge shot feature.__
+that has a parry feature.__
+that has a counterattack feature.__
+that has a flight path correcting feature.__
+that has a multishot claw pattern feature.__
+that has a multishot x pattern feature.__
+that has a multishot box pattern feature.__
+that has a multishot sphere pattern feature.__
+that has a multishot wall pattern feature.__
+that has a multishot horizontal line pattern feature.__
+that has a multishot vertical line pattern feature.__
+that has a multishot diagonal line pattern feature.__
+that has a multishot triangle pattern feature.__
+that has a multishot wedge pattern feature.__
+that has a multishot dome pattern feature.__
+that has a multishot cone pattern feature.__
+that has a multishot circle pattern feature.__
+that has a multishot square pattern feature.__
+that has a multishot cylinder pattern feature.__
+that has a multishot tsunami pattern feature.__
+that has a conditional firing mechanism feature.__
+that has a code locked feature.__
+that has a gesture locked feature.__
+that has a voice locked feature.__
+that has a fingerprint locked feature.__
+that has a retina scan locked feature.__
+that has a iff locked feature.__
+that has a id locked feature.__
+that has a token locked feature.__
+that has a reverse shooting feature.__
+that has a quantum entangled multishot feature.__
+that has a electronic-warfare feature.__
+that has a electronic-countermeasure feature.__
+that has a electronic-counter-countermeasure feature.__
+that has a dual-wield feature.__
+that has a triple-wield feature.__
+that has a quad-wield feature.__
+that has a penta-wield feature.__
+that has a hexa-wield feature.__
+that has a octo-wield feature.__
+that has a dual-barrel feature.__
+that has a triple-barrel feature.__
+that has a quad-barrel feature.__
+that has a penta-barrel feature.__
+that has a hexa-barrel feature.__
+that has a octo-barrel feature.__
+that has a dual-shot feature.__
+that has a triple-shot feature.__
+that has a quad-shot feature.__
+that has a penta-shot feature.__
+that has a hexa-shot feature.__
+that has a octo-shot feature.__
+that has a dual-shot feature.__
+that has a twin-linked feature.__
+that has a triple-linked feature.__
+that has a quad-linked feature.__
+that has a penta-linked feature.__
+that has a hexa-linked feature.__
+that has a octo-linked feature.__
+that has a gatling feature.__
+that has a vertical-shot feature.__
+that has a vertical-launch feature.__
+that has a horizontal-shot feature.__
+that has a horizontal-launch feature.__
+that has a diagonal-shot feature.__
+that has a diagonal-launch feature.__
+that has a omnidirectional-shot feature.__
+that has a omnidirectional-launch feature.__
+that has a selective-fire feature.__
+that has a single-fire feature.__
+that has a multi-fire feature.__
+that has a cycling-fire feature.__
+that has a auto-fire feature.__
+that has a smart-fire feature.__
+that has a sawn-off feature.__
+that has a snubnosed feature.__
+that has a pepperbox feature.__
+that has a adaptive feature.__
+that has a smart feature.__
+that has a tracking feature.__
+that has a auto feature.__
+that has a semiauto feature.__
+that has a automatic feature.__
+that has a semi-automatic feature.__
+that has a double-action feature.__
+that has a lever-action feature.__
+that has a blowback feature.__
+that has a water-cooled feature.__
+that has a liquid-cooled feature.__
+that has a gas-cooled feature.__
+that has a air-cooled feature.__
+that has a cryo-cooled feature.__
+that has a microfluidic-cooled feature.__
+that has a superconductor-cooled feature.__
+that has a metamaterial-cooled feature.__
+that has a smart material-cooled feature.__
+that has a space radiator-cooled feature.__
+that has a heatsink-cooled feature.__
+that has a breech-loaded feature.__
+that has a delayed-blowback feature.__
+that has a electrically-powered feature.__
+that has a roller-locked feature.__
+that has a rotating-bolt feature.__
+that has a self-loading feature.__
+that has a auto-loader feature.__
+that has a pump-action feature.__
+that has a artillery feature.__
+that has a sniper feature.__
+that has a battle feature.__
+that has a combat feature.__
+that has a reconnaissance feature.__
+that has a swarm feature.__
+that has a pursuit-deterrent feature.__
+that has a area-denial feature.__
+that has a clockwork feature.__
+that has a covert feature.__
+that has a rail feature.__
+that has a storm feature.__
+that has a flash feature.__
+that has a rotary feature.__
+that has a retractable feature.__
+that has a mini feature.__
+that has a mega feature.__
+that has a super feature.__
+that has a ultra feature.__
+that has a hyper feature.__
+that has a omni feature.__
+that has a over feature.__
+that has a giga feature.__
+that has a tera feature.__
+that has a peta feature.__
+that has a yotta feature.__
+that has a maxi feature.__
+that has a uber feature.__
+that has a machine feature.__
+that has a submachine feature.__
+that has a stand-off feature.__
+that has a surplus feature.__
+that has a limited-edition feature.__
+that has a starter feature.__
+that has a elite feature.__
+that has a deadlock feature.__
+that has a deadlock-breaker feature.__
+that has a bolt-action feature.__
+that has a user-pulling feature.__
+that has a reverse-recoil feature.__
+that has a modular feature.__
+that has a break-action feature.__
+that has a bullpup feature.__
+that has a flared-muzzle feature.__
+that has a lever-action feature.__
+that has a ornate feature.__
+that has a antique feature.__
+that has a firelock feature.__
+that has a caplock feature.__
+that has a flintlock feature.__
+that has a matchlock feature.__
+that has a ported-barrel feature.__
+that has a autonomous feature.__
+that has a hypervelocity feature.__
+that has a emergency feature.__
+that has a hold-out feature.__
+that has a chain feature.__
+that has a defence feature.__
+that has a protective feature.__
+that has a precision feature.__
+that has a marksman feature.__
+that has a hunting feature.__
+that has a war feature.__
+that has a security feature.__
+that has a binary feature.__
+that has a bombast feature.__
+that has a riot feature.__
+that has a crowd-control feature.__
+that has a belt-fed feature.__
+that has a hacker feature.__
+that has a harvester feature.__
+that has a teleporter feature.__
+that has a point-defense feature.__
+that has a shielded feature.__
+that has a armored feature.__
+that has a turbo feature.__
+that has a pivot feature.__
+that has a hinge feature.__
+that has a periscope feature.__
+that has a sensor feature.__
+that has a detector feature.__
+that has a scrambler feature.__
+that has a capacitor-driven feature.__
+that has a capacitor-assisted feature.__
+that has a interceptor feature.__
+that has a stealth feature.__
+that has a concealed feature.__
+that has a maintenance feature.__
+that has a probing feature.__
+that has a tele-operated feature.__
+that has a booby-trapped feature.__
+that has a jury-rigged feature.__
+that has a safety-overriden feature.__
+that has a satellite feature.__
+that has a orbiting feature.__
+that has a tamper-resistant feature.__
+that has a theft-protected feature.__
+that has a liquid-cooled feature.__
+that has a oil-cooled feature.__
+that has a gas-vented feature.__
+that has a heat-vented feature.__
+that has a backblast-vented feature.__
+that has a sideblast-vented feature.__
+that has a thermoelectric-cooled feature.__
+that has a phase-change-cooled feature.__
+that has a immersion-cooled feature.__
+that has a vapor-chamber-cooled feature.__
+that has a heat-pipe-cooled feature.__
+that has a radiative-cooled feature.__
+that has a cryogenic-cooled feature.__
+that has a nanofluid-cooled feature.__
+that has a magnetically-cooled feature.__
+that has a superconductor-cooled feature.__
+that has a photon-cooled feature.__
+that has a radiator-cooled feature.__
+that has a cryo-pump-cooled feature.__
+that has a air-cooled feature.__
+that has a water-cooled feature.__
+that has a refrigerant-cooled feature.__
+that has a peltier-cooled feature.__
+that has a liquid-nitrogen-cooled feature.__
+that has a liquid-helium-cooled feature.__
+that has a thermoelectric-cooled feature.__
+that has a heat-sink-cooled feature.__
+that has a forced-air-cooled feature.__
+that has a passive-air-cooled feature.__
+that has a evaporative-cooled feature.__
+that has a mist-cooled feature.__
+that has a ice-cooled feature.__
+that has a solid-state-cooled feature.__
+that has a acoustic-cooled feature.__
+that has a magnetic-refrigeration-cooled feature.__
+that has a thermoacoustic-cooled feature.__
+that has a tamper-proof feature.__
+that has a self-adjusting feature.__
+that has a biometrically-locked feature.__
+that has a scout feature.__
+that has a prototype feature.__
+that has a single-shot feature.__
+that has a recoilless feature.__
+that has a pop-up feature.__
+that has a makeshift feature.__
+that has a rental feature.__
+that has a gardening feature.__
+that has a cooking feature.__
+that has a high-capacity feature.__
+that has a motorized feature.__
+that has a solar-zone feature.__
+that has a lunar-zone feature.__
+that has a jovian-zone feature.__
+that has a aquatic-zone feature.__
+that has a hydro-zone feature.__
+that has a deepsea-zone feature.__
+that has a desert-zone feature.__
+that has a jungle-zone feature.__
+that has a winter-zone feature.__
+that has a swamp-zone feature.__
+that has a urban-zone feature.__
+that has a lava-zone feature.__
+that has a tunnel-zone feature.__
+that has a subterranean-zone feature.__
+that has a high-pressure-zone feature.__
+that has a mining-zone feature.__
+that has a garden-zone feature.__
+that has a farm-zone feature.__
+that has a industrial-zone feature.__
+that has a excavation-zone feature.__
+that has a demolition-zone feature.__
+that has a manufacturing-zone feature.__
+that has a culinary-zone feature.__
+that has a orbital-zone feature.__
+that has a orbital-ring-zone feature.__
+that has a nebula-cloud-zone feature.__
+that has a deep-space-zone feature.__
+that has a all-weather feature.__
+that has a rain-penetrating feature.__
+that has a snow-penetrating feature.__
+that has a storm-resistant feature.__
+that has a fog-piercing feature.__
+that has a wind-stabilized feature.__
+that has a ice-resistant feature.__
+that has a temperature-regulated feature.__
+that has a humidity-adaptive feature.__
+that has a pressure-sensitive feature.__
+that has a hail-resistant feature.__
+that has a lightning-shielded feature.__
+that has a heat-resistant feature.__
+that has a cold-resistant feature.__
+that has a humidity-resistant feature.__
+that has a corrosion-resistant feature.__
+that has a dust-storm feature.__
+that has a sandstorm-resistant feature.__
+that has a tornado-resistant feature.__
+that has a hurricane-resistant feature.__
+that has a monsoon-ready feature.__
+that has a flood-penetrating feature.__
+that has a thunderstorm-ready feature.__
+that has a typhoon-resistant feature.__
+that has a cyclone-resistant feature.__
+that has a drought-adaptive feature.__
+that has a avalanche-resistant feature.__
+that has a mudslide-resistant feature.__
+that has a gale-force feature.__
+that has a blizzard-proof feature.__
+that has a lightning-conductive feature.__
+that has a thermal-insulated feature.__
+that has a uv-protected feature.__
+that has a infrared-resistant feature.__
+that has a solar-flare-resistant feature.__
+that has a microburst-resistant feature.__
+that has a weatherproof feature.__
+that has a climate-adaptive feature.__
+that has a severe-weather feature.__
+that has a extreme-temperature feature.__
+that has a cold-weather feature.__
+that has a hot-weather feature.__
+that has a freezing-rain feature.__
+that has a sleet-proof feature.__
+that has a wind-shear feature.__
+that has a wind-tunnel-tested feature.__
+that has a thermal-barrier feature.__
+that has a wind-guided feature.__
+that has a temperature-adaptive feature.__
+that has a frost-resistant feature.__
+that has a thaw-stable feature.__
+that has a de-icing feature.__
+that has a weather-resistant feature.__
+that has a uv-resistant feature.__
+that has a glare-reducing feature.__
+that has a solar-radiation-resistant feature.__
+that has a weather-adaptive feature.__
+that has a erosion-resistant feature.__
+that has a soil-stabilized feature.__
+that has a wind-blast feature.__
+that has a lightning-conductive feature.__
+that has a heavy-rain feature.__
+that has a heavy-snow feature.__
+that has a heavy-wind feature.__
+that has a high-altitude feature.__
+that has a low-altitude feature.__
+that has a mild-weather feature.__
+that has a extreme-weather	 feature.__
+that has a tropical-zone feature.__
+that has a desert-zone feature.__
+that has a arctic-zone feature.__
+that has a polar-zone feature.__
+that has a subtropical-zone feature.__
+that has a temperate-zone feature.__
+that has a equatorial-zone feature.__
+that has a tropical-cyclone-zone feature.__
+that has a rainforest-zone feature.__
+that has a savanna-zone feature.__
+that has a mountain-zone feature.__
+that has a valley-zone feature.__
+that has a coastal-zone feature.__
+that has a maritime-zone feature.__
+that has a continental-zone feature.__
+that has a mediterranean-zone feature.__
+that has a wetland-zone feature.__
+that has a permafrost-zone feature.__
+that has a ice-cap-zone feature.__
+that has a alpine-zone feature.__
+that has a canyon-zone feature.__
+that has a plateau-zone feature.__
+that has a prairie-zone feature.__
+that has a steppe-zone feature.__
+that has a tundra-zone feature.__
+that has a taiga-zone feature.__
+that has a marshland-zone feature.__
+that has a hazard-zone feature.__
+that has a waste-zone feature.__
+that has a swamp-zone feature.__
+that has a riparian-zone feature.__
+that has a heliospheric-zone feature.__
+that has a chromospheric-zone feature.__
+that has a thermospheric-zone feature.__
+that has a exospheric-zone feature.__
+that has a stratospheric-zone feature.__
+that has a tropospheric-zone feature.__
+that has a mesospheric-zone feature.__
+that has a astrobiological-zone feature.__
+that has a planetary-ring-zone feature.__
+that has a exoplanetary-weather-zone feature.__
+that has a xenotech feature.__
+that has a spiritech feature.__
+that has a spacetech feature.__
+that has a hypertech feature.__
+that has a biotech feature.__
+that has a futuretech feature.__
+that has a nanotech feature.__
+that has a quantatech feature.__
+that has a chromatech feature.__
+that has a gravitech feature.__
+that has a warptech feature.__
+that has a cybertech feature.__
+that has a neurotech feature.__
+that has a chronotech feature.__
+that has a cryotech feature.__
+that has a atmotech feature.__
+that has a geotech feature.__
+that has a vibrotech feature.__
+that has a cosmotech feature.__
+that has a astrotech feature.__
+that has a firetech feature.__
+that has a aquatech feature.__
+that has a steamtech feature.__
+that has a aerotech feature.__
+that has a tundratech feature.__
+that has a jungletech feature.__
+that has a snowtech feature.__
+that has a desertech feature.__
+that has a veritech feature.__
+that has a lavatech feature.__
+that has a swamptech feature.__
+that has a crystaltech feature.__
+that has a embertech feature.__
+that has a electrotech feature.__
+that has a venomtech feature.__
+that has a radtech feature.__
+that has a acidtech feature.__
+that has a astraltech feature.__
+that has a phantomtech feature.__
+that has a voidtech feature.__
+that has a nebulatech feature.__
+that has a solartech feature.__
+that has a joviantech feature.__
+that has a lunartech feature.__
+that has a tunneltech feature.__
+that has a deepspacetech feature.__
+that has a orbitaltech feature.__
+that has a miningtech feature.__
+that has a gardentech feature.__
+that has a farmtech feature.__
+that has a excavationtech feature.__
+that has a demolitiontech feature.__
+that has a fabricationtech feature.__
+that has a hazardtech feature.__
+that has a wastetech feature.__
+that has a stealthtech feature.__
+that has a lasertech feature.__
+that has a mechtech feature.__
+that has a battletech feature.__
+that has a wartech feature.__
+that has a digitech feature.__
+that has a holotech feature.__
+that has a neurotech feature.__
+that has a synthtech feature.__
+that has a psytech feature.__
+that has a woodtech feature.__
+that has a arcatech feature.__
+that has a magnetotech feature.__
+that has a lumitech feature.__
+that has a chemtech feature.__
+that has a hydrotech feature.__
+that has a thermotech feature.__
+that has a ultratech feature.__
+that has a axial feature.__
+that has a gimballed feature.__
+that has a fabrication feature.__
+that has a snub feature.__
+that has a extended feature.__
+that has a long feature.__
+that has a short feature.__
+that has a wide feature.__
+that has a bulk feature.__
+that has a fat feature.__
+that has a bolt-action feature.__
+that has a recoil-mitigated feature.__
+that has a recoil-diffused feature.__
+that has a crossfire feature.__
+that has a elasto feature.__
+that has a assembly feature.__
+that has a disguised feature.__
+that has a explodable feature.__
+that has a doglock feature.__
+that has a flintlock feature.__
+that has a matchlock feature.__
+that has a snaphance feature.__
+that has a snaplock feature.__
+that has a wheellock feature.__
+that has a folding feature.__
+that has a combination feature.__
+that has a disposable feature.__
+that has a survival feature.__
+that has a tracker feature.__
+that has a salvo feature.__
+that has a barrage feature.__
+that has a civilian-edition feature.__
+that has a ai-assisted feature.__
+that has a ai-driven feature.__
+that has a aimbot-enabled feature.__
+that has a siege feature.__
+that has a training feature.__
+that has a mountain gear feature.__
+that has a marine gear feature.__
+that has a rainforest gear feature.__
+that has a urban gear feature.__
+that has a beach gear feature.__
+that has a forest gear feature.__
+that has a winter gear feature.__
+that has a summer gear feature.__
+that has a hiking gear feature.__
+that has a camping gear feature.__
+that has a climbing gear feature.__
+that has a survival gear feature.__
+that has a diving gear feature.__
+that has a fishing gear feature.__
+that has a sailing gear feature.__
+that has a snow gear feature.__
+that has a cold weather gear feature.__
+that has a hot weather gear feature.__
+that has a trekking gear feature.__
+that has a wilderness gear feature.__
+that has a safari gear feature.__
+that has a expedition gear feature.__
+that has a polar gear feature.__
+that has a tropical gear feature.__
+that has a alpine gear feature.__
+that has a coastal gear feature.__
+that has a river gear feature.__
+that has a swamp gear feature.__
+that has a high-altitude gear feature.__
+that has a lowland gear feature.__
+that has a bushcraft gear feature.__
+that has a cavern gear feature.__
+that has a outback gear feature.__
+that has a urban exploration gear feature.__
+that has a underwater gear feature.__
+that has a ice climbing gear feature.__
+that has a sand dune gear feature.__
+that has a volcano gear feature.__
+that has a glacier gear feature.__
+that has a canyon gear feature.__
+that has a randomized parameter internal ammunition forge feature.__
+that has a randomized parameter internal composite ammunition assembler feature.__
+that has a variable parameter internal ammunition forge feature.__
+that has a variable parameter internal composite ammunition assembler feature.__
+that has a rapid-fire feature.__
+that has a low firerate feature.__
+that has a high firerate feature.__
+that has a slow reload feature.__
+that has a fast reload feature.__
+that has a slow recharge feature.__
+that has a fast recharge feature.__
+that has a small firing delay feature.__
+that has a big firing delay feature.__
+that has a low max energy feature.__
+that has a low capacity feature.__
+that has a high capacity feature.__
+that has a high max energy feature.__
+that has a low spread feature.__
+that has a high spread feature.__
+that has a stackable feature.__
+that has a timer activated autofiring feature.__
+that has a random interval autofiring feature.__
+that has a set interval autofire feature.__
+that has a variable interval autofiring feature.__
+that has a low power feature.__
+that has a high power feature.__

@@ -1,0 +1,54 @@
+underwater sea
+underwater ocean
+underwater lake
+oceanic trench
+abyssal plain
+seamount
+hydrothermal vent
+upwelling zone
+underwater canyon
+pelagic zone
+neritic zone
+coral reef
+kelp forest
+seagrass meadow
+submarine canyon
+rift valley
+continental shelf
+black smoker
+midocean ridge
+epipelagic zone
+mesopelagic zone
+bathypelagic zone
+hadal zone
+subsurface ocean
+cryovolcanic vent
+plume vent
+brine pocket
+thin ice crust
+seabed hydrothermal vent
+ice canopy
+cryo-fissure 
+ice geyser
+underwater
+underwater biome
+underwater oceanic trench
+underwater abyssal plain
+underwater seamount
+underwater hydrothermal vent
+underwater upwelling zone
+underwater underwater canyon
+underwater pelagic zone
+underwater neritic zone
+underwater coral reef
+underwater kelp forest
+underwater seagrass meadow
+underwater submarine canyon
+underwater rift valley
+underwater continental shelf
+underwater black smoker
+underwater midocean ridge
+underwater epipelagic zone
+underwater mesopelagic zone
+underwater bathypelagic zone
+underwater hadal zone

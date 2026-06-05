@@ -1,0 +1,31 @@
+character face (cropped close up face only framing),__
+character portrait (from face to shoulders cropped framing),__
+character upper body (from face down to torso cropped framing),__
+character lower body (from below neck down to torso cropped framing),__
+character cowboy shot (from face down to thighs cropped framing),__
+character feet out of frame (from face down to knee cropped framing),__
+character full body (whole body visible),__
+character wide shot (whole body from somewhat far away),__
+character very wide shot (zoomed out, whole body seen from very far away),__
+character close-up,__
+character cut-in,__
+character split crop,__
+character cropped image,__
+character cropped legs,__
+character cropped torso,__
+character cropped arms,__
+character cropped shoulders,__
+character cropped head,__
+character multiple views,__
+character profile,__
+character ass focus,__
+character back focus,__
+character chest focus,__
+character eye focus,__
+character foot focus,__
+character hand focus,__
+character hip focus,__
+character navel focus,__
+character pectoral focus,__
+character solo focus,__
+character thigh focus,__

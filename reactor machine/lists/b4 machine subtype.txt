@@ -1,0 +1,706 @@
+crusher__
+shredder__
+furnace__
+incinerator__
+smelter__
+recycler__
+compactor__
+grinder__
+pulverizer__
+separator__
+mixer__
+blender__
+agitator__
+reactor__
+distiller__
+evaporator__
+dryer__
+cooler__
+chiller__
+freezer__
+heater__
+boiler__
+condenser__
+filter__
+sieve__
+screener__
+centrifuge__
+decanter__
+clarifier__
+press__
+extruder__
+molder__
+caster__
+forge__
+hammer__
+stamper__
+punch__
+shear__
+bender__
+welder__
+soldering station__
+brazer__
+cutter__
+lathe__
+mill__
+drill__
+planer__
+sander__
+polisher__
+buffer__
+honer__
+lapper__
+electroplater__
+etcher__
+coater__
+sprayer__
+painter__
+varnisher__
+laminator__
+printer__
+scanner__
+copier__
+plotter__
+router__
+engraver__
+assembler__
+disassembler__
+packager__
+sealer__
+labeler__
+wrapper__
+palletizer__
+conveyor__
+elevator__
+crane__
+hoist__
+lift__
+pump__
+compressor__
+blower__
+fan__
+ventilator__
+generator__
+transformer__
+rectifier__
+inverter__
+battery charger__
+control panel__
+switchboard__
+breaker box__
+distribution panel__
+power supply__
+oscillator__
+amplifier__
+transmitter__
+receiver__
+antenna__
+sensor__
+detector__
+analyzer__
+meter__
+gauge__
+monitor__
+recorder__
+logger__
+computer__
+server__
+switch__
+firewall__
+database__
+archive__
+backup system__
+alarm system__
+security system__
+camera system__
+access control system__
+lighting system__
+hvac system__
+plumbing system__
+sprinkler system__
+drainage system__
+ventilation system__
+filtration system__
+purification system__
+sterilizer__
+autoclave__
+washer__
+ironer__
+folder__
+stacker__
+counter__
+sorter__
+dispenser__
+vending machine__
+atm__
+kiosk__
+shredding bin__
+recycling bin__
+waste container__
+dust collector__
+fume extractor__
+scrubber__
+neutralizer__
+decontaminator__
+dehumidifier__
+humidifier__
+ozonator__
+ionizer__
+digester__
+fermenter__
+bioreactor__
+composter__
+pyrolyzer__
+gasifier__
+electrolyzer__
+aspirator__
+ball mill__
+bead mill__
+belt press__
+biofilter__
+blast furnace__
+brick machine__
+briquetter__
+calciner__
+carbonator__
+cell disruptor__
+cip system__
+clay extruder__
+coagulator__
+coalescer__
+colorimeter__
+combustion chamber__
+concrete mixer__
+continuous mixer__
+cooling tower__
+cryogenic freezer__
+cyclone separator__
+debarker__
+decolorizer__
+degasser__
+demineralizer__
+dewatering press__
+die caster__
+differential reflux still__
+disc filter__
+dissolver__
+electrostatic precipitator__
+emulsifier__
+enrober__
+evaporative cooler__
+extrusion press__
+fabric filter__
+fat extractor__
+flash dryer__
+flocculator__
+fluid bed dryer__
+foam fractionator__
+fractionating column__
+freeze dryer__
+fruit press__
+gel electrophoresis unit__
+granulator__
+gravimetric feeder__
+grist mill__
+hammer mill__
+heat exchanger__
+high shear mixer__
+homogenizer__
+hydrocyclone__
+hydrolyzer__
+impact crusher__
+induction furnace__
+ion exchanger__
+jet mill__
+juicer__
+kiln__
+kneader__
+leach tank__
+liquid-liquid extractor__
+magnetic separator__
+malt mill__
+membrane filter__
+metal detector__
+micronizer__
+industrial microwave oven__
+mixer-settler__
+nitrogen generator__
+oil separator__
+optical sorter__
+oven__
+pasteurizer__
+pellet mill__
+percolator__
+ph controller__
+plasma torch__
+pneumatic conveyor__
+polymer reactor__
+pot still__
+powder coating system__
+pressure filter__
+process controller__
+propeller mixer__
+pug mill__
+pulp digester__
+pyrolysis reactor__
+radio frequency dryer__
+refrigerated centrifuge__
+reverse osmosis unit__
+ribbon blender__
+roll crusher__
+rotary dryer__
+rotary kiln__
+sandblaster__
+scale__
+screw conveyor__
+seam welder__
+sedimentation tank__
+seed treater__
+shaft kiln__
+silo__
+sludge dryer__
+solvent recovery system__
+sonicator__
+spray dryer__
+steam generator__
+steam sterilizer__
+stripper__
+sublimator__
+sugar crystallizer__
+tank farm__
+thermal oxidizer__
+thickener__
+tile press__
+tray dryer__
+tumbling barrel__
+ultracentrifuge__
+ultrasonic cleaner__
+vacuum degasser__
+vacuum filter__
+vacuum furnace__
+vacuum pump__
+vibrating screen__
+viscometer__
+volumetric feeder__
+wastewater treatment machine__
+water softener__
+weigh feeder__
+wet scrubber__
+wine press__
+wire drawing machine__
+wood chipper__
+x-ray machine__
+zeolite reactor__
+zinc plating system__
+zone refiner__
+acoustic agglomerator__
+air classifier__
+algae scrubber machine__
+anaerobic digester machine__
+baghouse__
+balling drum__
+billet mill__
+bio-oxidation reactor__
+blending silo__
+blow molding machine__
+bonding machine__
+bore welder__
+cable granulator__
+capacitance level sensor__
+carbon adsorber__
+cartridge filter__
+industrial catalytic converter__
+caustic scrubber__
+cell counter__
+ceramic filter__
+chemical dosing system__
+chute feeder__
+clarification tank__
+clean room portable unit__
+coating pan__
+coil winder__
+color sorter machine__
+combustion analyzer__
+component placement machine__
+contaminant monitor__
+core shooter__
+corrugated pipe machine__
+cracking furnace__
+crimping machine__
+cryogenic grinder__
+curtain coater__
+cutting plotter__
+deaerator__
+deburring machine__
+deflashing machine__
+demineralization unit__
+desalination unit__
+diagnostic tester__
+diamond wire saw__
+die cutting machine__
+diffusion furnace__
+digital printing press__
+direct drive servo__
+dispensing robot__
+dissolved oxygen meter__
+distillation column control__
+drag chain conveyor__
+dross processing system__
+edge grinder__
+electric arc furnace__
+electrodialysis unit__
+electron beam welder__
+electrostatic sprayer__
+embossing machine__
+end mill sharpener__
+energy recovery ventilator__
+extrusion coater__
+fiber optic splicer__
+flame hardening system__
+flow cytometer__
+flotation cell__
+foam generator__
+forming press__
+frequency inverter__
+friction welder__
+gas chromatograph__
+gear hobber__
+gel permeation chromatograph__
+glue spreader__
+grain dryer__
+graphite furnace__
+grout pump__
+guillotine cutter__
+hairpin bender__
+hardness tester__
+high-pressure homogenizer__
+hydration reactor__
+hydraulic press brake__
+hypochlorite generator__
+image analyzer__
+impulse sealer__
+induction hardening system__
+ink mixer__
+infrared dryer__
+injection molding machine__
+interlock system__
+ion implanter__
+jig grinder__
+laser ablation system__
+laser cutter__
+leaf filter__
+level transmitter__
+luminescence spectrometer__
+magnetic resonance imager__
+mass spectrometer__
+material handler__
+measuring machine__
+metal etcher__
+metal forming machine__
+microfluidic reactor__
+mixing nozzle__
+moisture analyzer__
+motion controller__
+nozzle dryer__
+optical comparator__
+oxygen concentrator__
+ozone generator__
+paint mixer__
+particle size analyzer__
+pharmaceutical mixer__
+photoelectric sensor__
+planetary mixer__
+plasma etcher__
+plastic welder__
+polishing lathe__
+powder blender__
+power analyzer__
+precision grinder__
+pressure regulator__
+process gas analyzer__
+programmable logic controller__
+proportioning pump__
+pulp refiner__
+punch press__
+radiation monitor__
+raman spectrometer__
+rapid prototyping machine__
+industrial 3d printer__
+reactor controller__
+reciprocating compressor__
+reflow oven__
+resin mixer__
+rheometer__
+riveting machine__
+robot arm__
+rock crusher__
+roll forming machine__
+rotary valve__
+rubber mill__
+salt bath furnace__
+sample preparation system__
+scanning electron microscope__
+scara robot__
+screw extruder__
+seal tester__
+seam tracker__
+sensor calibration system__
+sheet metal bender__
+shot peening machine__
+shrink tunnel__
+sieve shaker__
+signal generator__
+slitting machine__
+industrial smoke detector__
+softener controller__
+soil sterilizer__
+soldering robot__
+solution mixer__
+spark erosion machine__
+spectrophotometer__
+spin coater__
+spiral classifier__
+spray booth__
+spreader bar__
+sputtering system__
+stacker crane__
+stamping press__
+static mixer__
+steam boiler controller__
+strain gauge amplifier__
+stretcher leveler__
+surface grinder__
+surge tank__
+suspension mixer__
+sweeper__
+switchgear__
+tachometer__
+tapping machine__
+tensile tester__
+thermal imager__
+thread rolling machine__
+through-feed grinder__
+time-of-flight mass spectrometer__
+tinning machine__
+torque tester__
+tracking system__
+transformer tester__
+tube bender__
+turbine flow meter__
+ultrasonic flow meter__
+vacuum arc remelting furnace__
+vacuum distillation unit__
+valve actuator__
+vapor degreaser__
+vibration analyzer__
+viscosity controller__
+voltage regulator__
+vortex mixer__
+wash tank__
+water chiller controller__
+water jet cutter__
+weigh belt feeder__
+weld positioner__
+well pump__
+wheel balancer__
+wire bonder__
+wire edm machine__
+wire feeder__
+wood lathe__
+x-ray diffractometer__
+yarn winder__
+yield point tester__
+zero discharge system machine__
+zone melting apparatus__
+zeta potential analyzer__
+zwick testing machine__
+universal testing machine__
+refiner__
+sintering unit__
+concentrator__
+oxidizer__
+dehydrator__
+crusher mill__
+slag processor__
+grit classifier__
+vacuum chamber__
+desalter__
+froth separator__
+eddy current separator__
+rod mill__
+impact mill__
+ultrafine grinder__
+roller mill__
+pelletizer__
+tablet press__
+embosser__
+sheeter__
+die cutter__
+slitter__
+rewinder__
+corrugator__
+chipper__
+sawmill__
+edger__
+veneer lathe__
+hot press__
+cold press__
+moulder__
+calender__
+embrittler__
+annealer__
+tempering unit__
+quenching unit__
+pickling unit__
+galvanizer__
+anodizer__
+electropolisher__
+etching unit__
+photoresist processor__
+chemical vapor depositor__
+physical vapor depositor__
+sputtering unit__
+e-beam lithography system__
+plasma cutter__
+wire edm__
+die sinker edm__
+ultrasonic welder__
+induction heater__
+arc furnace__
+reverberatory furnace__
+cupola furnace__
+converter__
+desulfurizer__
+coking unit__
+hydrocracker__
+catalytic cracker__
+reformer__
+isomerization unit__
+alkylation unit__
+polymerization reactor__
+pyrolysis unit__
+carbonizer__
+liquefaction unit__
+air separation unit__
+cryogenic distiller__
+membrane separator__
+pressure swing adsorber__
+molecular sieve unit__
+fuel cell stack__
+heat recovery steam generator__
+waste heat boiler__
+steam turbine generator__
+gas scrubber__
+stripping column__
+absorption column__
+adsorption dryer__
+ion exchange unit__
+degasifier__
+chlorinator__
+ozonation unit__
+uv sterilizer__
+autoclave sterilizer__
+ultrafiltration system__
+reverse osmosis system__
+nanofiltration unit__
+bioscrubber__
+sludge digester__
+ash conditioner__
+slag granulator__
+slag crusher__
+bag filter__
+bucket elevator__
+vibratory feeder__
+loss-in-weight feeder__
+belt weigher__
+twin-screw extruder__
+trommel screen__
+disc screen__
+finger screen__
+density separator__
+spiral separator__
+grizzly feeder__
+plate feeder__
+rotary feeder__
+apron feeder__
+screw feeder__
+double-arm mixer__
+plow blender__
+high-shear mixer__
+twin-shaft mixer__
+counterflow mixer__
+batch mixer__
+vacuum mixer__
+fluidized bed dryer__
+paddle dryer__
+drum dryer__
+band dryer__
+tunnel dryer__
+convection oven__
+infrared heater__
+microwave processor__
+induction melter__
+laser sintering system__
+electron beam furnace__
+plasma furnace__
+ultrasonic homogenizer__
+lyophilizer__
+supercritical extractor__
+carbon capture unit__
+gas scrubber tower__
+wet electrostatic precipitator__
+dry electrostatic precipitator__
+wet granulator__
+dry granulator__
+compounding extruder__
+film extruder__
+fiber spinning machine__
+textile calender__
+textile tenter__
+heat setting machine__
+mercerizer__
+singeing machine__
+rope washer__
+jigger dyeing machine__
+padder__
+foulard__
+jet dyeing machine__
+beam dyeing machine__
+garment washing machine__
+enzyme washer__
+stone washer__
+sandblasting chamber__
+grit blasting machine__
+centrifugal casting machine__
+continuous casting machine__
+investment casting furnace__
+lost foam casting unit__
+die casting machine__
+sand reclamation unit__
+vibratory stress relief unit__
+induction hardener__
+carburizing furnace__
+nitriding furnace__
+carbonitriding furnace__
+thermochemical reactor__
+solid-state battery processor__
+thin film deposition unit__
+diamond growth reactor__
+ion beam etching system__
+etch stripping unit__
+mask aligner__
+photoresist coater__
+dip coater__
+vacuum chamber oven__
+arc plasma cutter__
+electron beam cutter__
+fiber laser cutter__
+thermal deburring unit__
+microfiltration system__
+filter press__
+belt filter press__
+plate and frame filter press__
+candle filter__
+vacuum belt filter__
+hyperbaric filter__
+belt thickener__

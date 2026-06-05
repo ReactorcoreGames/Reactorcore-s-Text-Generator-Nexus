@@ -1,0 +1,504 @@
+made from neosteel__
+made from titanium-x__
+made from carbide alloy__
+made from chromium steel__
+made from vibra-alloy__
+made from plasteel__
+made from cerametal__
+made from nanosteel__
+made from titanium-carbide__
+made from cyber-alloy__
+made from starlite__
+made from carbon fiber reinforced titanium__
+made from molybdenum alloy__
+made from armatite__
+made from durasteel__
+made from flexi-steel__
+made from nanoceramic__
+made from bio-ceramic__
+made from silica aerogel__
+made from ceraglass__
+made from polyceramic__
+made from hexaceramic__
+made from alumina ceramic__
+made from fiberglass composite__
+made from metalloceramic__
+made from graphene composite__
+made from carbon nanotube polymer__
+made from plasma-infused polymer__
+made from kevlar-titanium composite__
+made from polykevlar__
+made from duralumin polymer__
+made from silicone-tungsten composite__
+made from neopolymer__
+made from elastosteel__
+made from techno-plastic__
+made from synth-bone__
+made from bio-nanite gel__
+made from hyper-plasma__
+made from energy crystal__
+made from liquid metal__
+made from quantum alloy__
+made from photonic mesh__
+made from neon-vibranium__
+made from plasma-weave__
+made from nano-foam__
+made from psychoactive alloy__
+made from plasmaprene__
+made from aramid fiber__
+made from reactive gel__
+made from holo-glass__
+made from ionite__
+made from phased plasma__
+made from hypercarbon__
+made from quantum filament__
+made from electro-metal__
+made from luminite__
+made from tesla-coil alloy__
+made from magneto-plasma__
+made from tachyon steel__
+made from void crystal__
+made from bio-alloy__
+made from organic metal__
+made from chitin composite__
+made from bionanite__
+made from synthe-sinew__
+made from mycelium fiber__
+made from bioplasma__
+made from genetically modified spider silk__
+made from organic kevlar__
+made from living metal__
+made from psi-steel__
+made from cryo-fiber__
+made from ectoplasmic alloy__
+made from aetherium__
+made from neuro-weave__
+made from warp steel__
+made from phase-shift polymer__
+made from void alloy__
+made from stasis metal__
+made from quantum foam__
+made from mercurite__
+made from venusite__
+made from territe__
+made from lunite__
+made from aresite__
+made from phobite__
+made from deimite__
+made from juvite__
+made from ionite__
+made from europite__
+made from ganysite__
+made from callosite__
+made from saturnite__
+made from tiselite__
+made from rhesite__
+made from iapalloy__
+made from uranite__
+made from mirandite__
+made from arielite__
+made from umbrilloy__
+made from oberonan__
+made from neptulite__
+made from tritite__
+made from plutite__
+made from charonium__
+made from eridanite__
+made from cerilloy__
+made from pallenite__
+made from hydrite__
+made from neixite__
+made from andromedan__
+made from perseian__
+made from triangulite__
+made from cygnsotope__
+made from cassiopeium__
+made from auriganium__
+made from gemilloy__
+made from cancrite__
+made from leoite__
+made from virgite__
+made from libryte__
+made from scorpion steel__
+made from ophiulloy__
+made from sagittarium__
+made from capricite__
+made from aquariun__
+made from piscian blend__
+made from aritesite__
+made from taurillium__
+made from orionite__
+made from eridianloy__
+made from centaurion__
+made from luputite__
+made from coronium__
+made from serpentium__
+made from ophiuchite__
+made from herculian alloy__
+made from lyranium__
+made from cygnite__
+made from pegasium__
+made from draconian steel__
+made from carinium__
+made from hydrite__
+made from apusium__
+made from chamaeleite__
+made from volantium__
+made from pyxidian alloy__
+made from antlium__
+made from pavonium__
+made from indium__
+made from grusium__
+made from phoenicite__
+made from sculporium__
+made from microscopium__
+made from telescopium__
+made from horologium__
+made from reticulum__
+made from fornacite__
+made from eridanian steel__
+made from columban alloy__
+made from blast-resistant__
+made from shock-resistant__
+made from waterproof__
+made from fireproof__
+made from impact-resistant__
+made from heat-resistant__
+made from shatterproof__
+made from scratch-resistant__
+made from corrosion-resistant__
+made from stain-resistant__
+made from windproof__
+made from rustproof__
+made from bulletproof__
+made from tamper-resistant__
+made from earthquake-resistant__
+made from uv-resistant__
+made from moisture-resistant__
+made from dustproof__
+made from weatherproof__
+made from leakproof__
+made from mildew-resistant__
+made from puncture-resistant__
+made from freeze-resistant__
+made from tear-resistant__
+made from slip-resistant__
+made from acid-resistant__
+made from chemical-resistant__
+made from oil-resistant__
+made from pressure-resistant__
+made from theft-resistant__
+made from decay-resistant__
+made from temperature-resistant__
+made from vermin-resistant__
+made from warp-resistant__
+made from fungus-resistant__
+made from insect-resistant__
+made from flame-retardant__
+made from soundproof__
+made from crush-resistant__
+made from fade-resistant__
+made from shockproof__
+made from chip-resistant__
+made from static-resistant__
+made from frost-resistant__
+made from wrinkle-resistant__
+made from mold-resistant__
+made from abrasion-resistant__
+made from fatigue-resistant__
+made from odor-resistant__
+made from pest-resistant__
+made from rot-resistant__
+made from slipproof__
+made from uv-protected__
+made from humidity-resistant__
+made from glare-resistant__
+made from magnetic-resistant__
+made from decay-proof__
+made from peel-resistant__
+made from boilproof__
+made from steam-resistant__
+made from blister-resistant__
+made from flex-resistant__
+made from ozone-resistant__
+made from bacteria-resistant__
+made from deformation-resistant__
+made from alkali-resistant__
+made from solvent-resistant__
+made from tarnish-resistant__
+made from burst-resistant__
+made from bio-resistant__
+made from hydro-resistant__
+made from scuff-resistant__
+made from stainproof__
+made from chemical-proof__
+made from light-resistant__
+made from crushproof__
+made from warp-proof__
+made from termite-resistant__
+made from sag-resistant__
+made from decayproof__
+made from shrink-resistant__
+made from dent-resistant__
+made from sag-proof__
+made from puncture-proof__
+made from biodegradation-resistant__
+made from age-resistant__
+made from thermal-resistant__
+made from germ-resistant__
+made from ignition-resistant__
+made from rupture-resistant__
+made from wear-resistant__
+made from glare-proof__
+made from condensation-resistant__
+made from compression-resistant__
+made from mildew-proof__
+made from solvent-proof__
+made from flameproof__
+made from vibration-resistant__
+made from rust-resistant__
+made from submersion-proof__
+made from deformation-proof__
+made from blister-proof__
+made from splinter-resistant__
+made from chemical-repellent__
+made from acid-proof__
+made from alkali-proof__
+made from fungus-proof__
+made from bacterial-proof__
+made from bio-proof__
+made from hydro-proof__
+made from static-proof__
+made from fatigue-proof__
+made from puncture-resistant__
+made from corrosion-proof__
+made from wearproof__
+made from tamper-proof__
+made from pressure-proof__
+made from bacteria-proof__
+made from vermin-proof__
+made from dent-proof__
+made from burst-proof__
+made from condensation-proof__
+made from degradation-resistant__
+made from neon-lit__
+made from cyber-enhanced__
+made from bio-augmented__
+made from hologram-protected__
+made from ai-integrated__
+made from mind-linked__
+made from tech-fused__
+made from cyber-resistant__
+made from neural-connected__
+made from drone-patrolled__
+made from nanotech-embedded__
+made from quantum-encrypted__
+made from bio-synthetic__
+made from exo-skeletal__
+made from mech-assisted__
+made from cyber-hardened__
+made from data-secured__
+made from gene-modded__
+made from virtual-reality-enhanced__
+made from augmented-reality__
+made from cybernetic__
+made from laser-proof__
+made from plasmid-infused__
+made from biotech__
+made from neuro-stimulated__
+made from hyperlinked__
+made from cyber-forged__
+made from synthetic-skinned__
+made from bio-engineered__
+made from digi-protected__
+made from optic-enhanced__
+made from bio-digital__
+made from cyber-secured__
+made from quantum-stabilized__
+made from nano-reinforced__
+made from holo-projected__
+made from cyber-synced__
+made from data-encrypted__
+made from virtual-optimized__
+made from neural-interface__
+made from sub-dermal__
+made from tech-shielded__
+made from cyber-immune__
+made from mech-armored__
+made from data-resistant__
+made from sensory-augmented__
+made from pulse-resistant__
+made from neuro-enhanced__
+made from bio-cybernetic__
+made from tech-infused__
+made from cyber-fortified__
+made from holo-augmented__
+made from neural-hardened__
+made from cyber-tuned__
+made from bio-integrated__
+made from data-hardened__
+made from tech-optimized__
+made from cybernetically-enhanced__
+made from drone-optimized__
+made from ai-coordinated__
+made from virtual-synced__
+made from neuro-linked__
+made from cyber-reinforced__
+made from bio-adaptive__
+made from digi-linked__
+made from holo-secured__
+made from mech-enhanced__
+made from plasma-shielded__
+made from quantum-optimized__
+made from nano-secured__
+made from cyber-protected__
+made from neural-adapted__
+made from ai-driven__
+made from synthetic-enhanced__
+made from bio-shielded__
+made from cyber-adaptive__
+made from data-protected__
+made from tech-secured__
+made from virtual-enhanced__
+made from cyber-stabilized__
+made from bio-hardened__
+made from nano-enhanced__
+made from cyber-synaptic__
+made from data-integrated__
+made from neuro-optimized__
+made from holo-protected__
+made from cyber-bonded__
+made from ai-synchronized__
+made from quantum-secured__
+made from neural-integrated__
+made from cyber-safeguarded__
+made from bio-reinforced__
+made from data-stabilized__
+made from tech-reinforced__
+made from virtual-protected__
+made from neural-stabilized__
+made from holo-enhanced__
+made from cyber-embedded__
+made from bio-secured__
+made from nano-integrated__
+made from overpowered__
+made from invincible__
+made from unstoppable__
+made from unbeatable__
+made from indestructible__
+made from almighty__
+made from all-powerful__
+made from omnipotent__
+made from unmatched__
+made from unrivaled__
+made from supreme__
+made from dominant__
+made from superhuman__
+made from supernatural__
+made from godlike__
+made from titanic__
+made from colossal__
+made from mighty beyond measure__
+made from overwhelmingly powerful__
+made from unfathomably strong__
+made from unimaginably potent__
+made from unbelievably skilled__
+made from unearthly__
+made from mythical__
+made from legendary__
+made from strong__
+made from powerful__
+made from robust__
+made from vigorous__
+made from sturdy__
+made from durable__
+made from mighty__
+made from potent__
+made from forceful__
+made from tenacious__
+made from resilient__
+made from hardened__
+made from brawny__
+made from beefy__
+made from muscular__
+made from athletic__
+made from agile__
+made from fit__
+made from capable__
+made from competent__
+made from gifted__
+made from proficient__
+made from trained__
+made from well-prepared__
+made from adept__
+made from skilled__
+made from seasoned__
+made from futuristic__
+made from cyberpunk__
+made from sci-fi__
+made from science fiction__
+made from speculative__
+made from avant-garde__
+made from cutting-edge__
+made from advanced__
+made from innovative__
+made from vanguard__
+made from trailblazing__
+made from pioneering__
+made from visionary__
+made from contemporary__
+made from modern__
+made from postmodern__
+made from neo__
+made from neo-future__
+made from techno__
+made from technological__
+made from high-tech__
+made from ultramodern__
+made from sleek__
+made from streamlined__
+made from aerodynamic__
+made from cybernetic__
+made from bionic__
+made from synthetic__
+made from robotic__
+made from mechanized__
+made from computerized__
+made from technologized__
+made from techwear__
+made from cyberculture__
+made from cypherpunk__
+made from nanopunk__
+made from biopunk__
+made from postcyberpunk__
+made from radpunk__
+made from atompunk__
+made from steampunk__
+made from dieselpunk__
+made from cybernetic__
+made from mechanized__
+made from robotic__
+made from bionic__
+made from augmented__
+made from enhanced__
+made from prosthetic__
+made from synthetic__
+made from biomimetic__
+made from nano-fabricated__
+made from hydraulic__
+made from pneumatic__
+made from servomotor__
+made from actuated__
+made from polyceramic__
+made from cerametal__
+made from titanium-alloy__
+made from carbon-fiber__
+made from plasteel__
+made from holographic__
+made from luminescent__
+made from circuitry-laced__
+made from nano-tube__
+made from fractal-patterned__
+made from hexagonal-latticed__
+made from gyro-stabilized__
+made from sensor-tipped__

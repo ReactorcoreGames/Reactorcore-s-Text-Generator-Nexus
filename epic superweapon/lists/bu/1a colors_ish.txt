@@ -1,0 +1,11 @@
+reddish
+bluish
+greenish
+yellowish
+orangish
+purplish
+pinkish
+brownish
+blackish
+whitish
+grayish

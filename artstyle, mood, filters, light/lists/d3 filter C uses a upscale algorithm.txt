@@ -1,0 +1,68 @@
+uses a nearest neighbor upscaling algorithm,__
+uses a bilinear upscaling algorithm,__
+uses a bicubic upscaling algorithm,__
+uses a spline upscaling algorithm,__
+uses a mitchell-netravali upscaling algorithm,__
+uses a lanczos upscaling algorithm,__
+uses a gaussian resampling upscaling algorithm,__
+uses a catmull-rom upscaling algorithm,__
+uses a hermite resampling upscaling algorithm,__
+uses a cubic b-spline upscaling algorithm,__
+uses a hq2x upscaling algorithm,__
+uses a xbrz upscaling algorithm,__
+uses a super2xsai upscaling algorithm,__
+uses a eagle upscaling algorithm,__
+uses a scale2x upscaling algorithm,__
+uses a scale3x upscaling algorithm,__
+uses a scale4x upscaling algorithm,__
+uses a rotsprite upscaling algorithm,__
+uses a depixelizer upscaling algorithm,__
+uses a anime4k upscaling algorithm,__
+uses a waifu2x upscaling algorithm,__
+uses a real-esrgan upscaling algorithm,__
+uses a enhanced super-resolution gan upscaling algorithm,__
+uses a esrgan upscaling algorithm,__
+uses a srgan upscaling algorithm,__
+uses a super-resolution gan upscaling algorithm,__
+uses a dfdnet upscaling algorithm,__
+uses a deep face super-resolution upscaling algorithm,__
+uses a edvr upscaling algorithm,__
+uses a enhanced deformable video restoration upscaling algorithm,__
+uses a ganpaint studio upscaling algorithm,__
+uses a swinir upscaling algorithm,__
+uses a image restoration transformer upscaling algorithm,__
+uses a pixel shuffle upscaling algorithm,__
+uses a topaz gigapixel ai upscaling algorithm,__
+uses a fsr upscaling algorithm,__
+uses a fast super-resolution upscaling algorithm,__
+uses a nedi upscaling algorithm,__
+uses a new edge-directed interpolation upscaling algorithm,__
+uses a a-patch match upscaling algorithm,__
+uses a vector quantization upscaling algorithm,__
+uses a fourier transform upscaling algorithm,__
+uses a adaptive interpolation upscaling algorithm,__
+uses a neural texture synthesis upscaling algorithm,__
+uses a patchmatch upscaling algorithm,__
+uses a pyramid-based interpolation upscaling algorithm,__
+uses a edge-adaptive upscaling algorithm,__
+uses a svp upscaling algorithm,__
+uses a smooth video project upscaling algorithm,__
+uses a ai-driven frame interpolation upscaling algorithm,__
+uses a dain upscaling algorithm,__
+uses a depth-aware video frame interpolation upscaling algorithm,__
+uses a rife upscaling algorithm,__
+uses a real-time intermediate flow estimation upscaling algorithm,__
+uses a anime4k ultra upscaling algorithm,__
+uses a nnedi3 upscaling algorithm,__
+uses a neural network edge-directed interpolation 3 upscaling algorithm,__
+uses a frame doubling upscaling algorithm,__
+uses a motion-adaptive interpolation upscaling algorithm,__
+uses a advmame scale upscaling algorithm,__
+uses a epx upscaling algorithm,__
+uses a eagle pixel scaling upscaling algorithm,__
+uses a sabr upscaling algorithm,__
+uses a kreed's scaling algorithm,__
+uses a omniscale upscaling algorithm,__
+uses a rotational scaling matrix upscaling algorithm,__
+uses a median filter upscaling algorithm,__
+uses a smart edge smooth upscaling algorithm,__

@@ -1,0 +1,283 @@
+they're found inside of a ammunition box container__
+they're found inside of a ammo can container__
+they're found inside of a cartridge box container__
+they're found inside of a firearm magazine container__
+they're found inside of a speedloader container__
+they're found inside of a case container__
+they're found inside of a casing container__
+they're found inside of a shell container__
+they're found inside of a clip container__
+they're found inside of a sack container__
+they're found inside of a bag container__
+they're found inside of a pouch container__
+they're found inside of a wallet container__
+they're found inside of a clasp container__
+they're found inside of a purse container__
+they're found inside of a compartment container__
+they're found inside of a pocket container__
+they're found inside of a satchel container__
+they're found inside of a knapsack container__
+they're found inside of a backpack container__
+they're found inside of a rucksack container__
+they're found inside of a duffel bag container__
+they're found inside of a sea bag container__
+they're found inside of a footlocker container__
+they're found inside of a chest container__
+they're found inside of a trunk container__
+they're found inside of a coffre container__
+they're found inside of a bin container__
+they're found inside of a hopper container__
+they're found inside of a silo container__
+they're found inside of a reservoir container__
+they're found inside of a tank container__
+they're found inside of a vat container__
+they're found inside of a barrel container__
+they're found inside of a keg container__
+they're found inside of a cask container__
+they're found inside of a hogshead container__
+they're found inside of a tun container__
+they're found inside of a bucket container__
+they're found inside of a pail container__
+they're found inside of a can container__
+they're found inside of a tin container__
+they're found inside of a jar container__
+they're found inside of a vial container__
+they're found inside of a ampoule container__
+they're found inside of a phial container__
+they're found inside of a flask container__
+they're found inside of a bottle container__
+they're found inside of a jug container__
+they're found inside of a crate container__
+they're found inside of a box container__
+they're found inside of a carton container__
+they're found inside of a package container__
+they're found inside of a bundle container__
+they're found inside of a roll container__
+they're found inside of a tube container__
+they're found inside of a cylinder container__
+they're found inside of a pipe container__
+they're found inside of a sleeve container__
+they're found inside of a sheath container__
+they're found inside of a wrapper container__
+they're found inside of a envelope container__
+they're found inside of a folder container__
+they're found inside of a binder container__
+they're found inside of a net container__
+they're found inside of a mesh bag container__
+they're found inside of a cage container__
+they're found inside of a basket container__
+they're found inside of a trough container__
+they're found inside of a feeder container__
+they're found inside of a tray container__
+they're found inside of a dish container__
+they're found inside of a bowl container__
+they're found inside of a plate container__
+they're found inside of a cup container__
+they're found inside of a mug container__
+they're found inside of a saucer container__
+they're found inside of a casket container__
+they're found inside of a urn container__
+they're found inside of a reliquary container__
+they're found inside of a capsule container__
+they're found inside of a pellet container__
+they're found inside of a beaker container__
+they're found inside of a test tube container__
+they're found inside of a crucible container__
+they're found inside of a funnel container__
+they're found inside of a shaker container__
+they're found inside of a sifter container__
+they're found inside of a holster container__
+they're found inside of a scabbard container__
+they're found inside of a quiver container__
+they're found inside of a bandolier container__
+they're found inside of a belt container__
+they're found inside of a accordion case container__
+they're found inside of a gig bag container__
+they're found inside of a portfolio container__
+they're found inside of a sketchbook container__
+they're found inside of a tupperware container__
+they're found inside of a lunchbox container__
+they're found inside of a storage container__
+they're found inside of a drawer container__
+they're found inside of a cabinet container__
+they're found inside of a wardrobe container__
+they're found inside of a closet container__
+they're found inside of a server rack container__
+they're found inside of a safe container__
+they're found inside of a vault container__
+they're found inside of a pillbox container__
+they're found inside of a apothecary jar container__
+they're found inside of a tea caddy container__
+they're found inside of a spice rack container__
+they're found inside of a salt shaker container__
+they're found inside of a pepper grinder container__
+they're found inside of a salt cellar container__
+they're found inside of a sugar bowl container__
+they're found inside of a humidor container__
+they're found inside of a display case container__
+they're found inside of a showcase container__
+they're found inside of a glovebox container__
+they're found inside of a console container__
+they're found inside of a dash container__
+they're found inside of a dashboard container__
+they're found inside of a baggage compartment container__
+they're found inside of a under seat storage container__
+they're found inside of a overhead bin container__
+they're found inside of a cargo hold container__
+they're found inside of a shipping container__
+they're found inside of a locker container__
+they're found inside of a mailbox container__
+they're found inside of a packet container__
+they're found inside of a pot container__
+they're found inside of a planter container__
+they're found inside of a raised bed container__
+they're found inside of a garden bed container__
+they're found inside of a hydroponics system container__
+they're found inside of a compost bin container__
+they're found inside of a recycling bin container__
+they're found inside of a garbage can container__
+they're found inside of a dumpster container__
+they're found inside of a landfill container__
+they're found inside of a virtual inventory container__
+they're found inside of a dimensional pocket container__
+they're found inside of a inventory slot container__
+they're found inside of a bag of holding container__
+they're found inside of a gap container__
+they're found inside of a crevasse container__
+they're found inside of a crack container__
+they're found inside of a pit container__
+they're found inside of a hold container__
+they're found inside of a depression container__
+they're found inside of a excavation container__
+they're found inside of a burrow container__
+they're found inside of a hole container__
+they're found inside of a cavity container__
+they're found inside of a chamber container__
+they're found inside of a atrium container__
+they're found inside of a alcove container__
+they're found inside of a nook container__
+they're found inside of a corner container__
+they're found inside of a hanging organizer container__
+they're found inside of a jewelry box container__
+they're found inside of a treasure chest container__
+they're found inside of a lockbox container__
+they're found inside of a first-aid kit container__
+they're found inside of a pencil box container__
+they're found inside of a tool box container__
+they're found inside of a storage unit container__
+they're found inside of a shelving unit container__
+they're found inside of a file cabinet container__
+they're found inside of a ice chest container__
+they're found inside of a cooler container__
+they're found inside of a tackle box container__
+they're found inside of a briefcase container__
+they're found inside of a diaper bag container__
+they're found inside of a tote bag container__
+they're found inside of a garment bag container__
+they're found inside of a laundry basket container__
+they're found inside of a laundry hamper container__
+they're found inside of a mail sack container__
+they're found inside of a shipping box container__
+they're found inside of a gift box container__
+they're found inside of a shoe box container__
+they're found inside of a watch box container__
+they're found inside of a hat box container__
+they're found inside of a suitcase container__
+they're found inside of a golf bag container__
+they're found inside of a bowling bag container__
+they're found inside of a camera bag container__
+they're found inside of a laptop bag container__
+they're found inside of a cosmetic bag container__
+they're found inside of a makeup bag container__
+they're found inside of a purse organizer container__
+they're found inside of a medicine cabinet container__
+they're found inside of a spice jar container__
+they're found inside of a tea pot container__
+they're found inside of a coffee canister container__
+they're found inside of a grain silo container__
+they're found inside of a grain elevator container__
+they're found inside of a fish tank container__
+they're found inside of a ice box container__
+they're found inside of a a bin liner container__
+they're found inside of a shopping cart container__
+they're found inside of a tote box container__
+they're found inside of a tiffin box container__
+they're found inside of a vacuum bag container__
+they're found inside of a wash tub container__
+they're found inside of a waste basket container__
+they're found inside of a weapons case container__
+they're found inside of a wine rack container__
+they're found inside of a ice tray container__
+they're found inside of a cake tin container__
+they're found inside of a cool bag container__
+they're found inside of a caddy container__
+they're found inside of a calabash container__
+they're found inside of a creel container__
+they're found inside of a crock container__
+they're found inside of a drum container__
+they're found inside of a glove compartment container__
+they're found inside of a handbag container__
+they're found inside of a hay rack container__
+they're found inside of a hutch container__
+they're found inside of a seed tray container__
+they're found inside of a shopping bag container__
+they're found inside of a snack box container__
+they're found inside of a tool pouch container__
+they're found inside of a travel case container__
+they're found inside of a water bottle container__
+they're found inside of a wax paper container__
+they're found inside of a wick container__
+they're found inside of a pantry container__
+they're found inside of a attic container__
+they're found inside of a basement container__
+they're found inside of a ammo rack container__
+they're found inside of a ammunition depot container__
+they're found inside of a armory container__
+they're found inside of a magazine well container__
+they're found inside of a belt feed mechanism container__
+they're found inside of a linked ammunition box container__
+they're found inside of a grenade pouch container__
+they're found inside of a magazine pouch container__
+they're found inside of a cartridge belt container__
+they're found inside of a ammunition vest container__
+they're found inside of a chest rig container__
+they're found inside of a battle belt container__
+they're found inside of a drop leg pouch container__
+they're found inside of a rifle case container__
+they're found inside of a pistol case container__
+they're found inside of a munitions bunker container__
+they're found inside of a powder magazine container__
+they're found inside of a detonator box container__
+they're found inside of a explosives locker container__
+they're found inside of a field ammunition supply point container__
+they're found inside of a forward operating base ammunition storage container__
+they're found inside of a sea container__
+they're found inside of a iso container__
+they're found inside of a conex box container__
+they're found inside of a ammunition storage container__
+they're found inside of a ammunition trailer container__
+they're found inside of a mortar round container__
+they're found inside of a artillery shell container__
+they're found inside of a storage container__
+they're found inside of a shelf container__
+they're found inside of a rack container__
+they're found inside of a torpedo rack container__
+they're found inside of a gun safe container__
+they're found inside of a weapons locker container__
+they're found inside of a ammo crate stencil location container__
+they're found inside of a padlocked footlocker container__
+they're found inside of a barricade container__
+they're found inside of a ammunition cache container__
+they're found inside of a bury site container__
+they're found inside of a hidden compartment container__
+they're found inside of a false bottom container__
+they're found inside of a concealment furniture container__
+they're found inside of a ammunition transport vehicle container__
+they're found inside of a armored vehicle internal storage container__
+they're found inside of a hovercraft internal storage container__
+they're found inside of a aircraft ammunition bay container__
+they're found inside of a ammunition hoist container__
+they're found inside of a saddlebag container__
+they're found inside of a ammunition train container__
+they're found inside of a mechanized ammunition carrier container__
+they're found inside of a ammunition supply truck container__

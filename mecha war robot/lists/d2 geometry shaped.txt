@@ -1,0 +1,498 @@
+slim shaped__
+slender shaped__
+skinny shaped__
+thin shaped__
+narrow shaped__
+lean shaped__
+svelte shaped__
+willowy shaped__
+lanky shaped__
+wiry shaped__
+gaunt shaped__
+emaciated shaped__
+skeletal shaped__
+slinky shaped__
+slimline shaped__
+slim-fit shaped__
+streamlined shaped__
+tapered shaped__
+slight shaped__
+narrow-gauge shaped__
+narrow-bodied shaped__
+petite shaped__
+diminutive shaped__
+dainty shaped__
+tiny shaped__
+small shaped__
+little shaped__
+miniature shaped__
+mini shaped__
+compact shaped__
+squat shaped__
+dumpy shaped__
+stubby shaped__
+short shaped__
+truncated shaped__
+snub-nosed shaped__
+dense shaped__
+close-packed shaped__
+tightly-packed shaped__
+cramped shaped__
+confined shaped__
+restricted shaped__
+constricted shaped__
+narrowed shaped__
+shrunken shaped__
+shrunk shaped__
+reduced shaped__
+lessened shaped__
+diminished shaped__
+shortened shaped__
+curtailed shaped__
+abbreviated shaped__
+minimized shaped__
+minuscule shaped__
+wide shaped__
+broad shaped__
+expansive shaped__
+spacious shaped__
+roomy shaped__
+ample shaped__
+generous shaped__
+abundant shaped__
+copious shaped__
+bountiful shaped__
+plentiful shaped__
+capacious shaped__
+voluminous shaped__
+vast shaped__
+immense shaped__
+enormous shaped__
+gigantic shaped__
+colossal shaped__
+gargantuan shaped__
+monumental shaped__
+mammoth shaped__
+massive shaped__
+huge shaped__
+bulky shaped__
+heavy shaped__
+ponderous shaped__
+weighty shaped__
+unwieldy shaped__
+awkward shaped__
+clumsy shaped__
+cumbersome shaped__
+round shaped__
+circular shaped__
+spherical shaped__
+rotund shaped__
+rounded shaped__
+curved shaped__
+convex shaped__
+concave shaped__
+orbicular shaped__
+ovoid shaped__
+elliptical shaped__
+egg-shaped shaped__
+oblong shaped__
+oval shaped__
+elongated shaped__
+cylindrical shaped__
+columnar shaped__
+tubular shaped__
+hollow shaped__
+barrel-shaped shaped__
+pear-shaped shaped__
+apple-shaped shaped__
+hourglass-shaped shaped__
+bell-shaped shaped__
+funnel-shaped shaped__
+mushroom-shaped shaped__
+teardrop-shaped shaped__
+heart-shaped shaped__
+crescent-shaped shaped__
+star-shaped shaped__
+pentagonal shaped__
+hexagonal shaped__
+octagonal shaped__
+polygonal shaped__
+triangular shaped__
+square shaped__
+rectangular shaped__
+prismatic shaped__
+pyramidal shaped__
+conical shaped__
+frustum shaped__
+truncated cone shaped__
+parabolic shaped__
+hyperbolic shaped__
+catenary shaped__
+helical shaped__
+spiral shaped__
+wavy shaped__
+undulating shaped__
+serpentine shaped__
+meandering shaped__
+curvilinear shaped__
+angular shaped__
+straight shaped__
+linear shaped__
+rectilinear shaped__
+radial shaped__
+bilateral shaped__
+symmetrical shaped__
+asymmetrical shaped__
+rhomboid shaped__
+trapezoidal shaped__
+quadrilateral shaped__
+heptagonal shaped__
+nonagonal shaped__
+decagonal shaped__
+hendecagonal shaped__
+dodecagonal shaped__
+tridecagonal shaped__
+tetradecagonal shaped__
+pentadecagonal shaped__
+hexadecagonal shaped__
+heptadecagonal shaped__
+octadecagonal shaped__
+enneadecagonal shaped__
+icosagonal shaped__
+icosahedral shaped__
+tetrahedral shaped__
+cubic shaped__
+cuboidal shaped__
+rectangular prism shaped__
+pentagonal prism shaped__
+hexagonal prism shaped__
+octagonal prism shaped__
+dodecagonal prism shaped__
+rhombicuboctahedral shaped__
+truncated icosahedral shaped__
+snub dodecahedral shaped__
+chiral icosahedral shaped__
+semiregular polyhedron shaped__
+archimedean solid shaped__
+catalan solid shaped__
+johnson solid shaped__
+deltahedron shaped__
+disdyakis triacontahedron shaped__
+truncated icosidodecahedron shaped__
+rhombicosidodecahedron shaped__
+truncated cuboctahedron shaped__
+snub cube shaped__
+snub dodecahedron shaped__
+truncated dodecadodecahedron shaped__
+small rhombicosidodecahedron shaped__
+great rhombicosidodecahedron shaped__
+great icosahedron shaped__
+great stellated dodecahedron shaped__
+great dodecahedron shaped__
+great icosidodecahedron shaped__
+great stellated icosahedron shaped__
+cone shaped__
+platonic solids shaped__
+tetrahedron shaped__
+cube shaped__
+octahedron shaped__
+dodecahedron shaped__
+icosahedron shaped__
+prism shaped__
+pyramid shaped__
+orb shaped__
+stellations shaped__
+small stellated dodecahedron shaped__
+stellated octahedron shaped__
+torus shaped__
+mobius strip shaped__
+klein bottle shaped__
+circle  shaped__
+crescent  shaped__
+arrow  shaped__
+heptagon shaped__
+hexagon shaped__
+octagon shaped__
+pentagon shaped__
+rectangle shaped__
+diamond shaped__
+triangle  shaped__
+star shaped__
+asterisk shaped__
+red star shaped__
+spoken star shaped__
+pentagram shaped__
+druze star shaped__
+inverted pentagram shaped__
+hexagram  shaped__
+star of david  shaped__
+heptagram  shaped__
+octagram  shaped__
+star of lakshmi shaped__
+enneagram  shaped__
+decagram  shaped__
+hendecagram  shaped__
+dodecagram shaped__
+circle shaped__
+triangle shaped__
+sphere shaped__
+ellipse shaped__
+rhombus shaped__
+trapezoid shaped__
+parallelogram shaped__
+cylinder shaped__
+crescent shaped__
+hexagram shaped__
+octagram shaped__
+nonagon shaped__
+decagon shaped__
+hendecagon shaped__
+quad shaped__
+scalene shaped__
+isosceles shaped__
+equilateral shaped__
+parabola shaped__
+hyperbola shaped__
+polyhedron shaped__
+chevron shaped__
+kite shaped__
+annulus shaped__
+triskelion shaped__
+cross shaped__
+ovaloid shaped__
+hemisphere shaped__
+arch shaped__
+sector shaped__
+segment shaped__
+lune shaped__
+ring shaped__
+wedge shaped__
+tesseract shaped__
+polytope shaped__
+knot shaped__
+stellated polyhedron shaped__
+lens shaped__
+hypercube shaped__
+hyperboloid shaped__
+ellipsoid shaped__
+lattice shaped__
+prismatoid shaped__
+hypersphere shaped__
+bipyramid shaped__
+antiprism shaped__
+spheroid shaped__
+triquetra shaped__
+tetrahemihexahedron shaped__
+hexahedron shaped__
+zonohedron shaped__
+monogon shaped__
+digon shaped__
+trapezium shaped__
+polygram shaped__
+enneagram shaped__
+decagram shaped__
+hemiellipsoid shaped__
+semicircle shaped__
+oblate shaped__
+prolate shaped__
+toroid shaped__
+superellipse shaped__
+deltoid shaped__
+vortex shaped__
+scutoid shaped__
+reuleaux triangle shaped__
+reuleaux polygon shaped__
+annular shaped__
+crescendo shaped__
+teardrop shaped__
+bullet shaped__
+quadrant shaped__
+bowtie shaped__
+triangloid shaped__
+cardioid shaped__
+hypotrochoid shaped__
+hypocycloid shaped__
+epicycloid shaped__
+spiral segment shaped__
+lemniscate shaped__
+archimedean spiral shaped__
+golden spiral shaped__
+nautilus shape shaped__
+mandorla shaped__
+hypotrochoidal shaped__
+epitrochoid shaped__
+trochoid shaped__
+parabolic curve shaped__
+spherical cap shaped__
+helix shaped__
+bezier curve shaped__
+loxodrome shaped__
+folium shaped__
+cloverleaf shaped__
+spindle shaped__
+hyperbolic paraboloid shaped__
+peano curve shaped__
+superquadric shaped__
+kidney shape shaped__
+trefoil shaped__
+yin-yang shaped__
+astroid shaped__
+cassini oval shaped__
+cycloid shaped__
+rose curve shaped__
+maurer rose shaped__
+epispiral shaped__
+hourglass shaped__
+quadrifolium shaped__
+lemniscate of bernoulli shaped__
+möbius band shaped__
+hyperbolic sector shaped__
+deltohedron shaped__
+spherical segment shaped__
+circular sector shaped__
+circular segment shaped__
+henneberg surface shaped__
+scherk surface shaped__
+monkey saddle shaped__
+cross-section shaped__
+gyroid shaped__
+tesseract net shaped__
+star polygon shaped__
+polygonal chain shaped__
+polyhedral compound shaped__
+polyhedral stellations shaped__
+polychoron shaped__
+tessellation shaped__
+bicone shaped__
+bicylinder shaped__
+bicentric polygon shaped__
+triaxial ellipsoid shaped__
+vesica piscis shaped__
+hourglass figure shaped__
+cross-lattice shaped__
+convex polytope shaped__
+sierpinski triangle shaped__
+apollonian gasket shaped__
+menger sponge shaped__
+toric section shaped__
+spiral staircase shaped__
+diagonal lattice shaped__
+butterfly curve shaped__
+dupin cyclide shaped__
+pentafoil shaped__
+hypersphere cross-section shaped__
+spherical spiral shaped__
+starburst shaped__
+quincunx shaped__
+orbiform shaped__
+envelope curve shaped__
+vivianis curve shaped__
+bicentric quadrilateral shaped__
+circle packing shaped__
+conchoid shaped__
+tricorn shaped__
+dandelin sphere shaped__
+goursat surface shaped__
+guimard curve shaped__
+harmonograph shaped__
+truncated pyramid shaped__
+steinmetz solid shaped__
+peirce quincuncial projection shaped__
+flower of life shaped__
+cairo tiling shaped__
+superformula shape shaped__
+dihedral shaped__
+gable roof shaped__
+mirrored arch shaped__
+butterfly loop shaped__
+möbius strip twist shaped__
+tiling pentagon shaped__
+mandelbrot set shaped__
+apollonian circle shaped__
+octafoil shaped__
+tetrakaidecahedron shaped__
+concentric circles shaped__
+gnomon shaped__
+spiral galaxy shape shaped__
+curlicue fractal shaped__
+hexaflexagon shaped__
+mandelbox shaped__
+fermats spiral shaped__
+hemihelix shaped__
+boerdijk-coxeter helix shaped__
+spidron shaped__
+annular sector shaped__
+lobed star shaped__
+angular spiral shaped__
+star cross shaped__
+klein quartic shaped__
+dual polytope shaped__
+cuboctahedron shaped__
+truncated tetrahedron shaped__
+triaxial hexagonal grid shaped__
+borromean rings shaped__
+epitrochoidal curve shaped__
+ribbon knot shaped__
+cantor dust shaped__
+enneagram star shaped__
+cubic parabola shaped__
+rhombohedron shaped__
+hyperbolic tiling shaped__
+triakis tetrahedron shaped__
+stellated dodecahedron shaped__
+hyperbolic dodecahedron shaped__
+cissoid shaped__
+astroid curve shaped__
+bicentric hexagon shaped__
+lemma curve shaped__
+pappus chain shaped__
+logarithmic spiral shaped__
+platonic solid shaped__
+tetracube shaped__
+yurt roof shaped__
+hyperbolic polygon shaped__
+menger sponge curve shaped__
+koch snowflake shaped__
+twisted cube shaped__
+hexafoil shaped__
+cubic knot shaped__
+truncated icosahedron shaped__
+rhombic dodecahedron shaped__
+nested polygon shaped__
+deltoidal hexecontahedron shaped__
+perforated cube shaped__
+lorenz attractor shaped__
+pascals limaçon shaped__
+double helix shaped__
+scutoid shape shaped__
+necker cube shaped__
+toroidal spiral shaped__
+pyramid frustum shaped__
+reentrant polygon shaped__
+möbius antiprism shaped__
+polyomino shaped__
+nephroid shaped__
+dodecafoil shaped__
+toroidal helix shaped__
+gyroid surface shaped__
+pseudo-rhombicuboctahedron shaped__
+crossed square shaped__
+complex spiral shaped__
+nested hexagon shaped__
+penrose tiling shaped__
+geodesic dome shaped__
+hyperbolic funnel shaped__
+jordan curve shaped__
+heptagram shaped__
+snub polyhedron shaped__
+harmonic tiling shaped__
+spherical icosahedron shaped__
+pythagorean spiral shaped__
+helicoid shaped__
+anamorphic grid shaped__
+toroidal tiling shaped__
+quadratic curve shaped__
+right angle spiral shaped__
+non-euclidean torus shaped__
+triambic icosahedron shaped__
+radial grid shaped__

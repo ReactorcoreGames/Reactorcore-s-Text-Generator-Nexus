@@ -1,0 +1,160 @@
+neosteel material__
+titanium-x material__
+carbide alloy material__
+chromium steel material__
+vibra-alloy material__
+plasteel material__
+cerametal material__
+nanosteel material__
+titanium-carbide material__
+cyber-alloy material__
+starlite material__
+carbon fiber reinforced titanium material__
+molybdenum alloy material__
+armatite material__
+durasteel material__
+flexi-steel material__
+nanoceramic material__
+bio-ceramic material__
+silica aerogel material__
+ceraglass material__
+polyceramic material__
+hexaceramic material__
+alumina ceramic material__
+fiberglass composite material__
+metalloceramic material__
+graphene composite material__
+carbon nanotube polymer material__
+plasma-infused polymer material__
+kevlar-titanium composite material__
+polykevlar material__
+duralumin polymer material__
+silicone-tungsten composite material__
+neopolymer material__
+elastosteel material__
+techno-plastic material__
+synth-bone material__
+bio-nanite gel material__
+hyper-plasma material__
+energy crystal material__
+liquid metal material__
+quantum alloy material__
+photonic mesh material__
+neon-vibranium material__
+plasma-weave material__
+nano-foam material__
+psychoactive alloy material__
+plasmaprene material__
+aramid fiber material__
+reactive gel material__
+holo-glass material__
+ionite material__
+phased plasma material__
+hypercarbon material__
+quantum filament material__
+electro-metal material__
+luminite material__
+tesla-coil alloy material__
+magneto-plasma material__
+tachyon steel material__
+void crystal material__
+bio-alloy material__
+organic metal material__
+chitin composite material__
+bionanite material__
+synthe-sinew material__
+mycelium fiber material__
+bioplasma material__
+genetically modified spider silk material__
+organic kevlar material__
+living metal material__
+psi-steel material__
+cryo-fiber material__
+ectoplasmic alloy material__
+aetherium material__
+neuro-weave material__
+warp steel material__
+phase-shift polymer material__
+void alloy material__
+stasis metal material__
+quantum foam material__
+mercurite material__
+venusite material__
+territe material__
+lunite material__
+aresite material__
+phobite material__
+deimite material__
+juvite material__
+ionite material__
+europite material__
+ganysite material__
+callosite material__
+saturnite material__
+tiselite material__
+rhesite material__
+iapalloy material__
+uranite material__
+mirandite material__
+arielite material__
+umbrilloy material__
+oberonan material__
+neptulite material__
+tritite material__
+plutite material__
+charonium material__
+eridanite material__
+cerilloy material__
+pallenite material__
+hydrite material__
+neixite material__
+andromedan material__
+perseian material__
+triangulite material__
+cygnsotope material__
+cassiopeium material__
+auriganium material__
+gemilloy material__
+cancrite material__
+leoite material__
+virgite material__
+libryte material__
+scorpion steel material__
+ophiulloy material__
+sagittarium material__
+capricite material__
+aquariun material__
+piscian blend material__
+aritesite material__
+taurillium material__
+orionite material__
+eridianloy material__
+centaurion material__
+luputite material__
+coronium material__
+serpentium material__
+ophiuchite material__
+herculian alloy material__
+lyranium material__
+cygnite material__
+pegasium material__
+draconian steel material__
+carinium material__
+hydrite material__
+apusium material__
+chamaeleite material__
+volantium material__
+pyxidian alloy material__
+antlium material__
+pavonium material__
+indium material__
+grusium material__
+phoenicite material__
+sculporium material__
+microscopium material__
+telescopium material__
+horologium material__
+reticulum material__
+fornacite material__
+eridanian steel material__
+columban alloy material__

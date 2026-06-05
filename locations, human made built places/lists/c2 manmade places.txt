@@ -1,0 +1,1548 @@
+park__
+farmland__
+orchard__
+vineyard__
+plantation__
+garden__
+urban__
+suburban__
+rural__
+pasture__
+greenhouse__
+industrial__
+agricultural__
+recreational__
+residential__
+commercial__
+quarry__
+mine__
+canal__
+reservoir__
+landfill__
+dump__
+golf course__
+ski resort__
+arboretum__
+zoo__
+botanical garden__
+theme park__
+aquaculture__
+solar farm__
+wind farm__
+oil field__
+stadium__
+factory__
+harbor__
+airport__
+road__
+railway__
+dockyard__
+marina__
+power plant__
+dam__
+sewage treatment plant__
+sports complex__
+urban plaza__
+pavilion__
+marketplace__
+high-rise building__
+shopping mall__
+wastewater treatment__
+reclaimed land__
+urban farm__
+biome dome__
+amusement park__
+cinematic studio__
+conference center__
+observatory__
+data center__
+residential complex__
+town square__
+city park__
+subway system__
+highway__
+toll road__
+commercial district__
+business park__
+convention center__
+cyber city__
+eco-village__
+pedestrian zone__
+science park__
+technopolis__
+spaceport__
+cyber district__
+energy grid__
+smart city__
+urban sprawl__
+financial district__
+cultural district__
+innovation hub__
+transit station__
+artificial island__
+underground city__
+floating city__
+vertical farm__
+agricultural terrace__
+algal pond__
+fish farm__
+hydroelectric plant__
+bioenergy plant__
+ecopark__
+biodome__
+urban jungle__
+rooftop garden__
+stormwater basin__
+vertical forest__
+peri-urban area__
+civic center__
+art district__
+green corridor__
+bioengineering lab__
+aquaponics facility__
+vertical aquaponics farm__
+urban ecosystem__
+permaculture farm__
+recycling center__
+green roof__
+biodiversity park__
+eco-industrial park__
+renewable energy park__
+biochar facility__
+greenhouse gas capture facility__
+urban heat island__
+smart grid city__
+transportation hub__
+innovation district__
+artisan quarter__
+water treatment facility__
+environmental research station__
+cultural heritage site__
+high-tech campus__
+integrated farming system__
+regenerative farm__
+green construction zone__
+carbon-neutral community__
+urban redevelopment zone__
+energy-efficient district__
+urban renewal area__
+mixed-use development__
+low-impact development__
+car-free zone__
+solar district__
+eco-friendly building__
+blue zone longevity community__
+wildlife overpass__
+bird sanctuary__
+wildlife corridor__
+flood control basin__
+stormwater management area__
+infiltration basin__
+levee system__
+embankment__
+artificial lagoon__
+eco-restoration area__
+wildlife rehabilitation center__
+riverbank restoration area__
+decontamination zone__
+agroforestry farm__
+composting facility__
+sustainable fishery__
+bioenergy farm__
+urban agriculture zone__
+rain garden__
+permeable pavement zone__
+alternative energy zone__
+urban wilderness__
+habitat restoration area__
+coastal defense system__
+sea wall__
+smart agriculture area__
+green wall__
+solar farm complex__
+urban greenbelt__
+water recycling plant__
+carbon sequestration area__
+organic farm__
+synthetic biosphere__
+weather modification zone__
+artificial beach__
+biosphere reserve__
+waste-to-energy plant__
+biomass plant__
+renewable energy hub__
+low-emission zone__
+eco-district__
+urban retrofit area__
+flood mitigation zone__
+climate resilient community__
+eco-friendly industrial park__
+agricultural innovation zone__
+smart water grid__
+water-sensitive urban design area__
+green infrastructure network__
+circular economy district__
+habitat compensation area__
+low-carbon zone__
+wildlife friendly farming area__
+community supported agriculture area__
+green urban corridor__
+agroecology zone__
+eco-transport hub__
+green tourism area__
+renewable energy village__
+urban forest park__
+blue-green corridor__
+pollution control facility__
+ecological footprint reduction area__
+water-saving landscape__
+sustainable timber plantation__
+green business park__
+floating solar farm__
+underwater habitat__
+artificial reef__
+hydrogen plant__
+methane capture facility__
+synthetic meadow__
+stormwater retention pond__
+electric vehicle charging station__
+urban cool island__
+pollution absorption zone__
+artificial glacier__
+smart forest__
+floating farm__
+energy-efficient office park__
+vertical neighborhood__
+urban agricultural tower__
+desalination plant__
+smart irrigation system__
+electric grid balancing area__
+eco-village cluster__
+sustainable shipping port__
+green industrial zone__
+bioclimatic building area__
+renewable resource park__
+urban microclimate area__
+adaptive reuse district__
+smart city core__
+blue carbon project__
+net-zero energy community__
+low-water landscaping zone__
+high-efficiency transit system__
+zero-waste zone__
+climate-neutral city area__
+environmental education center__
+green retrofit zone__
+eco-restoration site__
+urban afforestation area__
+sustainable mobility hub__
+green innovation hub__
+eco-efficient housing__
+integrated water management system__
+geothermal plant__
+community garden network__
+smart farming district__
+artificial biosphere__
+renewable energy campus__
+zero-emissions zone__
+sustainable development area__
+low-impact building zone__
+climate-resilient agriculture zone__
+ground zero crater__
+badlands__
+dead zone__
+ruins__
+quarantine zone__
+desolation__
+scorched earth__
+fallout zone__
+ghost town__
+no man's land__
+scrapheap__
+junkyard__
+derelict__
+toxic wasteland__
+radioactive zone__
+blighted land__
+forgotten city__
+cinder fields__
+burnt forest__
+collapsed cityscape__
+erosion plains__
+industrial ruins__
+sealed off sector__
+plague zone__
+overgrown ruins__
+shattered landscape__
+smog zone__
+abandoned mine__
+ruined factory__
+forsaken territory__
+sunken city__
+war zone__
+hazardous waste dump__
+doomed land__
+cracked earth__
+abandoned outpost__
+skeletal remains__
+salvage yard__
+exclusion zone__
+post-apocalyptic city__
+deserted village__
+chemical spill site__
+pestilence area__
+evacuated area__
+wreckage__
+tech ruins__
+neon district__
+mega city__
+cyber slums__
+corporate enclave__
+holo-arcade__
+dystopian streets__
+data fortress__
+hacker's den__
+synthetic jungle__
+augmentation clinic__
+digital wasteland__
+underground market__
+virtual reality hub__
+skywalk__
+sprawl__
+drone zone__
+ai-controlled sector__
+bio-dome__
+neon graveyard__
+techno-shantytown__
+energy district__
+cybernetics lab__
+augmented alley__
+cyber tower__
+electric city__
+robotic assembly line__
+hyperloop station__
+virtual slum__
+quantum zone__
+bio-industrial complex__
+nanotech facility__
+holo-street__
+neon slums__
+corporate ruins__
+hacked sector__
+neural network grid__
+virtual market__
+synth-forest__
+augmented reality zone__
+cyber skyscraper__
+digi-warehouse__
+encrypted zone__
+hologram plaza__
+virtual combat arena__
+neural district__
+biotech wasteland__
+cybernetic outpost__
+phase shift__
+pit__
+slag heap__
+terraced fields__
+rice paddies__
+wheat fields__
+corn fields__
+sunflower fields__
+hemp fields__
+flax fields__
+cotton fields__
+farm__
+ranch__
+apiary__
+fishery__
+village__
+town__
+city__
+metropolis__
+citadel__
+fortress__
+keep__
+castle__
+temple__
+shrine__
+monument__
+coliseum__
+arena__
+theater__
+library__
+academy__
+lighthouse__
+dock__
+port__
+shipyard__
+bridge__
+trail__
+aqueduct__
+sewer__
+cemetery__
+necropolis__
+mausoleum__
+crypt__
+ossuary__
+battlefield__
+siege camp__
+watchtower__
+barricade__
+encampment__
+experiment zone__
+quarantine area__
+breeding ground__
+migrating path__
+nesting grounds__
+hunting grounds__
+testing grounds__
+sanctuary__
+forest temple__
+haunted mansion__
+crystal cavern__
+volcano lair__
+underground tunnels__
+hospital__
+clinic__
+infirmary__
+med bay__
+sick bay__
+triage__
+surgery__
+operating room__
+examination room__
+recovery ward__
+therapy center__
+rehab facility__
+hospice__
+sanitarium__
+lazaret__
+dispensary__
+apothecary__
+pharmacy__
+biolab__
+biocontainment zone__
+biohazard facility__
+decontamination area__
+morgue__
+genetics lab__
+cryo vault__
+wellness center__
+spa__
+sanatorium__
+asylum__
+module__
+pod__
+vault__
+bunker__
+shelter__
+silo__
+tank__
+tower__
+habitat__
+colony__
+outpost__
+settlement__
+installation__
+complex__
+facility__
+station__
+base__
+headquarters__
+compound__
+enclave__
+depot__
+repository__
+barracks__
+quarters__
+dormitory__
+bunkhouse__
+reactor__
+fission plant__
+fusion reactor__
+hydroelectric dam__
+tidal generator__
+solar array__
+cooling tower__
+heat sink__
+gate__
+gatehouse__
+portcullis__
+chateau__
+palace__
+manor__
+estate__
+hacienda__
+farmstead__
+grange__
+stable__
+barn__
+grainery__
+hangar__
+garage__
+service bay__
+launch pad__
+landing pad__
+drydock__
+pier__
+wharf__
+terminal__
+air traffic control__
+hangar deck__
+flight deck__
+launch complex__
+landing field__
+traffic control__
+docking bay__
+hangar bay__
+shuttle bay__
+fighter bay__
+cargo bay__
+repair bay__
+refueling station__
+rearming station__
+refit depot__
+intersection__
+traffic circle__
+roundabout__
+cloverleaf__
+interchange__
+overpass__
+underpass__
+viaduct__
+causeway__
+industrial park__
+manufacturing hub__
+fabrication foundry__
+assembly line__
+processing refinery__
+smelter__
+forge__
+mill__
+factory complex__
+machining halls__
+workshops__
+dry docks__
+construction docks__
+mining rig__
+drill site__
+conveyor network__
+borehole__
+subterranean facility__
+subsurface complex__
+hypogeum__
+fuel plant__
+petro plant__
+ethanol plant__
+methanol plant__
+coal-gas plant__
+nuclear plant__
+bioshelter__
+biosphere__
+vivarium__
+conservatory__
+terrarium__
+aviary__
+aquarium__
+lookout__
+campanile__
+belfry__
+battery building__
+blockhouse__
+redoubt__
+bastion__
+rampart__
+bulwark__
+palisade__
+motte__
+barbican__
+drawbridge__
+bailey__
+heavy construction site__
+stone quarry__
+mineral mine__
+coal mine__
+mining pit__
+sinking pit__
+slag pile__
+smelting slag heap__
+terraced farming fields__
+rice cultivation fields__
+wheat farm__
+corn plantation__
+sunflower farm__
+hemp plantation__
+flax farm__
+cotton plantation__
+grazing pasture__
+agricultural farm__
+cattle ranch__
+horse ranch__
+agricultural plantation__
+grape vineyard__
+bee farm__
+beehive__
+sacred shrine__
+commemorative monument__
+sports arena__
+performance theater__
+public library__
+educational academy__
+astronomical observatory__
+coastal lighthouse__
+docking area__
+seaport__
+naval shipyard__
+pedestrian bridge__
+vehicular bridge__
+paved road__
+hiking trail__
+interstate highway__
+water supply aqueduct__
+sewage system__
+graveyard cemetery__
+ancient necropolis__
+family mausoleum__
+underground crypt__
+bone storage ossuary__
+historical battlefield__
+siege encampment__
+guard watchtower__
+defensive barricade__
+temporary military encampment__
+ruined forgotten city__
+research experiment zone__
+infectious disease quarantine__
+wildlife breeding ground__
+animal migration route__
+bird nesting grounds__
+wildlife hunting reserve__
+military testing grounds__
+wildlife sanctuary__
+submerged city__
+floating sky castle__
+ancient forest temple__
+ghostly mansion__
+crystal cave__
+frozen ice fortress__
+lava volcano lair__
+futuristic cyberpunk city__
+victorian steampunk city__
+magical garden__
+twilight dimension__
+heavenly palace__
+subterranean tunnels__
+ancient war battlefield__
+ruined forgotten temple__
+prehistoric ruins__
+magical forest__
+spooky haunted woods__
+haunted cursed ruins__
+meteorite crash site__
+ancient burial site__
+man-made environment__
+high-tech laboratory__
+derelict asylum__
+fallout bunker__
+lost citadel__
+limestone quarry__
+marble quarry__
+open-pit quarry__
+gold mine__
+diamond mine__
+copper mine__
+iron ore mine__
+gravel pit__
+sand pit__
+excavation pit__
+dairy farm__
+crop farm__
+vegetable farm__
+livestock farm__
+sheep ranch__
+tea plantation__
+rubber plantation__
+sugar cane plantation__
+salmon fishery__
+trout fishery__
+shellfish fishery__
+historical monument__
+war monument__
+public monument__
+obelisk monument__
+statue monument__
+galactic coliseum__
+underground coliseum__
+concert arena__
+battle arena__
+gladiator arena__
+e-sports arena__
+stage theater__
+movie theater__
+open-air theater__
+amphitheater__
+research library__
+private library__
+digital library__
+military academy__
+art academy__
+music academy__
+science academy__
+loading dock__
+repair dock__
+naval dock__
+cargo port__
+naval port__
+fishing port__
+space port__
+commercial shipyard__
+drydock shipyard__
+suspension bridge__
+cable-stayed bridge__
+stone arch bridge__
+railway bridge__
+dirt road__
+highway road__
+mountain trail__
+forest trail__
+bridle trail__
+main sewer__
+drainage sewer__
+storm sewer__
+industrial sewer__
+historic battlefield site__
+modern battlefield area__
+scientific experiment zone__
+technological experiment zone__
+medical quarantine area__
+contamination quarantine area__
+insect breeding ground__
+bird migrating path__
+animal migrating path__
+turtle nesting grounds__
+traditional hunting grounds__
+controlled hunting grounds__
+weapons testing grounds__
+vehicle testing grounds__
+ship dock__
+aircraft dock__
+sea port__
+bee apiary__
+public cemetery__
+private cemetery__
+foot trail__
+stasis chamber__
+healing grotto__
+sanatarium__
+runway__
+dome__
+pyramid__
+residential building__
+bungalow building__
+cottage building__
+cabin building__
+chalet building__
+mobile home building__
+trailer home building__
+pre-fab home building__
+yurt building__
+tiny house building__
+log cabin building__
+farmhouse building__
+a-frame cabin building__
+beach house building__
+vacation home building__
+villa building__
+manor house building__
+container home building__
+treehouse building__
+hobbit hole building__
+dome home building__
+earthship building__
+victorian house building__
+ranch house building__
+split-level home building__
+commercial building__
+industrial building__
+office building__
+storefront building__
+shop building__
+warehouse building__
+factory building__
+gas station building__
+restaurant building__
+diner building__
+drive-in building__
+quonset hut building__
+barracks building__
+guard post building__
+toll booth building__
+kiosk building__
+pavilion building__
+storage shed building__
+workshop building__
+greenhouse building__
+barn building__
+stable building__
+mill building__
+observatory building__
+lighthouse building__
+grain elevator building__
+transformer station building__
+telephone exchange building__
+water pumping station building__
+military building__
+defensive building__
+bunker building__
+blockhouse building__
+pillbox building__
+guard tower building__
+observation post building__
+sentry box building__
+command post building__
+radar station building__
+missile silo building__
+religious building__
+civic building__
+church building__
+chapel building__
+temple building__
+shrine building__
+mausoleum building__
+schoolhouse building__
+library building__
+museum building__
+town hall building__
+courthouse building__
+obelisk building__
+monolith building__
+statue building__
+arch building__
+gateway building__
+outhouse building__
+portable toilet building__
+ticket booth building__
+sculpture building__
+monument building__
+weather station building__
+research outpost building__
+radar dome building__
+air traffic control tower building__
+a lifeguard station building__
+a module building__
+pod building__
+tank building__
+hangar building__
+garage building__
+gatehouse building__
+apiary building__
+bioshelter building__
+biosphere building__
+vivarium building__
+cooling tower building__
+habitat building__
+grave shelter building__
+silo building__
+aquarium building__
+cylindar building__
+tower building__
+residential structure__
+bungalow structure__
+cottage structure__
+cabin structure__
+chalet structure__
+mobile home structure__
+trailer home structure__
+pre-fab home structure__
+yurt structure__
+tiny house structure__
+log cabin structure__
+farmhouse structure__
+a-frame cabin structure__
+beach house structure__
+vacation home structure__
+villa structure__
+manor house structure__
+container home structure__
+treehouse structure__
+hobbit hole structure__
+dome home structure__
+earthship structure__
+victorian house structure__
+ranch house structure__
+split-level home structure__
+commercial structure__
+industrial structure__
+office structure__
+storefront structure__
+shop structure__
+warehouse structure__
+factory structure__
+gas station structure__
+restaurant structure__
+diner structure__
+drive-in structure__
+quonset hut structure__
+barracks structure__
+guard post structure__
+toll booth structure__
+kiosk structure__
+pavilion structure__
+storage shed structure__
+workshop structure__
+greenhouse structure__
+barn structure__
+stable structure__
+mill structure__
+observatory structure__
+lighthouse structure__
+grain elevator structure__
+transformer station structure__
+telephone exchange structure__
+water pumping station structure__
+military structure__
+defensive structure__
+bunker structure__
+blockhouse structure__
+pillbox structure__
+guard tower structure__
+observation post structure__
+sentry box structure__
+command post structure__
+radar station structure__
+missile silo structure__
+religious structure__
+civic structure__
+church structure__
+chapel structure__
+temple structure__
+shrine structure__
+mausoleum structure__
+schoolhouse structure__
+library structure__
+museum structure__
+town hall structure__
+courthouse structure__
+obelisk structure__
+monolith structure__
+statue structure__
+arch structure__
+gateway structure__
+outhouse structure__
+portable toilet structure__
+ticket booth structure__
+sculpture structure__
+monument structure__
+weather station structure__
+research outpost structure__
+radar dome structure__
+air traffic control tower structure__
+a lifeguard station structure__
+a module structure__
+pod structure__
+tank structure__
+dome structure__
+hangar structure__
+garage structure__
+gatehouse structure__
+apiary structure__
+bioshelter structure__
+biosphere structure__
+vivarium structure__
+cooling tower structure__
+habitat structure__
+grave shelter structure__
+silo structure__
+aquarium structure__
+cylindar structure__
+sphere structure__
+tower structure__
+battery structure__
+aerary__
+cabin space__
+lounge__
+alcove__
+antechamber__
+anteroom__
+armory__
+assembly room__
+atelier__
+attic__
+auditorium__
+backroom__
+ballroom__
+basement__
+bathroom__
+bedroom__
+billiard room__
+boardroom__
+boiler room__
+boudoir__
+breakfast nook__
+breezeway__
+cabin__
+cafeteria__
+caldarium__
+cellar__
+changing room__
+chapel__
+classroom__
+clean room__
+cloakroom__
+closet__
+cold room__
+common room__
+computer lab__
+conference room__
+conservatory__
+control room__
+conversation pit__
+corner office__
+courtroom__
+cry room__
+darkroom__
+den__
+dining room__
+dormitory__
+drawing room__
+dressing room__
+electrical room__
+emergency room__
+engine room__
+equipment room__
+fallout shelter__
+family room__
+fitting room__
+foyer__
+game room__
+garage__
+guest room__
+gym__
+hotel room__
+kitchen__
+laundry room__
+library__
+living room__
+lobby__
+locker room__
+loft__
+lounge__
+mailroom__
+map room__
+motel room__
+mud room__
+newsroom__
+nursery__
+office__
+panic room__
+pantry__
+parlor__
+playroom__
+pool room__
+print room__
+rec room__
+salon__
+sauna__
+schoolroom__
+showroom__
+sitting room__
+staff room__
+stockroom__
+storm cellar__
+studio__
+study__
+sunroom__
+tearoom__
+throne room__
+transmission control room__
+tv room__
+utility room__
+waiting room__
+washroom__
+water closet__
+weight room__
+cellar__
+wiring closet__
+workshop__
+facility kitchen__
+facility closet__
+facility dining room__
+facility lobby__
+facility living room__
+facility bedroom__
+facility bathroom__
+facility restroom__
+facility lavatory__
+facility water closet__
+facility powder room__
+facility study__
+facility library__
+facility office__
+facility den__
+facility lounge__
+facility parlor__
+facility drawing room__
+facility sitting room__
+facility sun room__
+facility conservatory__
+facility vestibule__
+facility foyer__
+facility hallway__
+facility corridor__
+facility passageway__
+facility antechamber__
+facility anteroom__
+facility waiting room__
+facility reception area__
+facility atrium__
+facility courtyard__
+facility cloister__
+facility chapel__
+facility sanctuary__
+facility nave__
+facility chancel__
+facility sacristy__
+facility choir__
+facility loft__
+facility balcony__
+facility mezzanine__
+facility gallery__
+facility salon__
+facility ballroom__
+facility banquet hall__
+facility great hall__
+facility commons__
+facility refectory__
+facility cafeteria__
+facility mess hall__
+facility galley__
+facility pantry__
+facility larder__
+facility cold room__
+facility root cellar__
+facility utility room__
+facility laundry room__
+facility mudroom__
+facility cloak room__
+facility coat check__
+facility inglenook__
+facility nursery__
+facility playroom__
+facility rumpus room__
+facility game room__
+facility rec room__
+facility gymnasium__
+facility exercise room__
+facility sauna__
+facility spa__
+facility grotto__
+facility natatorium__
+facility pool room__
+facility smoking room__
+facility lounge__
+facility den__
+facility man cave__
+facility trophy room__
+facility gunroom__
+facility armory__
+facility workshop__
+facility craft room__
+facility studio__
+facility atelier__
+facility darkroom__
+facility viewing room__
+facility home theater__
+facility media room__
+facility billiard room__
+facility game room__
+facility arcade__
+facility home office__
+facility library__
+facility study__
+facility panic room__
+facility safe room__
+facility vault__
+facility humidor__
+facility garden__
+facility greenhouse__
+facility solarium__
+facility observatory__
+facility cupola__
+facility widow's walk__
+facility warehouse__
+facility storage room__
+facility stockroom__
+facility storeroom__
+facility supply room__
+facility armory__
+facility munitions depot__
+facility magazine__
+facility arsenal__
+facility tank farm__
+facility fuel depot__
+facility loading dock__
+facility receiving area__
+facility shipping department__
+facility mail room__
+facility motor pool__
+facility garage__
+facility auto shop__
+facility body shop__
+facility service bay__
+facility maintenance bay__
+facility repair shop__
+facility machine shop__
+facility fabrication lab__
+facility assembly line__
+facility production floor__
+facility factory floor__
+facility clean room__
+facility biosafety cabinet__
+facility fume hood__
+facility blast furnace__
+facility smelter__
+facility foundry__
+facility forge__
+facility mill__
+facility refinery__
+facility treatment plant__
+facility control room__
+facility operations center__
+facility oversight booth__
+facility security station__
+facility monitoring station__
+facility camera room__
+facility comms room__
+facility server room__
+facility data center__
+facility archives__
+facility records room__
+facility vault__
+facility evidence locker__
+facility armory__
+facility generator room__
+facility reactor room__
+facility engine room__
+facility boiler room__
+facility furnace room__
+facility utilities access__
+facility service tunnel__
+facility maintenance shaft__
+facility conduit__
+facility ventilation duct__
+facility air vent__
+facility exhaust vent__
+facility catwalk__
+facility gantry__
+facility mezzanine__
+facility control platform__
+facility railing__
+facility platform__
+facility stairwell__
+facility ladder shaft__
+facility elevator shaft__
+facility dumbwaiter shaft__
+facility trash chute__
+facility pneumatic tube__
+facility conveyor belt__
+facility assembly line__
+facility sorting facility__
+facility distribution center__
+facility dispatch hub__
+facility trucking terminal__
+facility rail yard__
+facility container yard__
+facility dry dock__
+facility graving dock__
+facility shipyard__
+facility dockyard__
+facility hangar deck__
+facility research Lab__
+facility chemistry lab__
+facility physics lab__
+facility biology lab__
+facility genetics lab__
+facility bioengineering lab__
+facility xenobiology lab__
+facility botany lab__
+facility ecology lab__
+facility environmental lab__
+facility cleanroom__
+facility particle accelerator__
+facility laser lab__
+facility electromagnetism lab__
+facility cryogenics lab__
+facility quantum computing lab__
+facility nanofab lab__
+facility holography lab__
+facility virtual reality lab__
+facility antigravity research__
+facility warp field dynamics__
+facility subspace analytics__
+facility dimensional transit__
+facility time dilation chamber__
+facility causality research__
+facility medical examination room__
+facility medical triage__
+facility medical treatment room__
+facility medical trauma center__
+facility medical operating room__
+facility medical surgery suite__
+facility medical recovery room__
+facility medical intensive care unit__
+facility medical neonatal icu__
+facility medical burn unit__
+facility medical isolation ward__
+facility medical decontamination__
+facility medical quarantine__
+facility medical diagnostic imaging__
+facility medical radiology__
+facility medical mri chamber__
+facility medical cat scanner__
+facility medical angiography__
+facility medical radiation therapy__
+facility medical chemotherapy__
+facility medical inpatient ward__
+facility medical patient rooms__
+facility medical therapy rooms__
+facility medical rehabilitation center__
+facility medical prosthetics lab__
+facility medical cybernetics lab__
+facility medical nanomed lab__
+facility medical regeneration matrix__
+facility medical life node__
+facility medical mind transference__
+facility medical psychoportation__
+facility medical bioprinting__
+facility medical body bank__
+facility medical cryo preservation__
+facility medical stasis pods__
+facility medical cloning lab__
+facility medical genetics research__
+facility medical genomic engineering__
+facility medical embryonic research__
+facility medical rejuvenation alcove__
+facility medical wellness center__
+facility medical mental health__
+facility medical psychiatric care__
+facility medical counseling__
+facility medical psychotherapy__
+facility medical psychology labs__
+facility medical neuroscience__
+facility medical pharmacy__
+facility medical apothecary__
+facility medical iv prep__
+facility medical medication dispensary__
+facility medical nutritional services__
+facility medical gardens__
+facility medical hydroponics__
+facility medical virus lab__
+facility medical bioweapons research lab__
+facility industrial hazmat area__
+facility industrial antenna__
+facility industrial satellite dish__
+facility industrial communications array__
+facility industrial radar dome__
+facility industrial sensor cluster__
+facility industrial external camera__
+facility industrial floodlight__
+facility industrial landing light__
+facility industrial beacon__
+facility industrial wind sensor__
+facility industrial telemetry probe__
+facility industrial docking ring__
+facility industrial grappling arm__
+facility industrial external tool storage__
+facility industrial hull inspection gantry__
+facility industrial maintenance handrail__
+facility industrial cargo elevator__
+facility industrial cargo conveyor__
+facility industrial cargo tram__
+facility industrial cargo gantry__
+facility industrial cargo net__
+facility industrial cargo crane__
+facility industrial cargo mech bay__
+facility industrial forklift bay__
+facility industrial tractor beam emitter__
+facility industrial force field generator__
+facility industrial deflector dish__
+facility industrial structural integrity field__
+facility industrial inertial damping projector__
+facility industrial auxiliary craft deployment__
+facility industrial escape pod hatch__
+facility industrial shuttlebay door__
+facility industrial shipyard gantry__
+facility industrial drydock clamps__
+facility industrial docking umbilical__
+facility industrial refueling pipe__
+facility industrial power feed__
+facility industrial sewer outlet__
+facility industrial waste reclamation__
+facility industrial outflow pipe__
+facility industrial smokestacks__
+facility industrial vents__
+facility industrial exterior ladder__
+facility industrial service hatch__
+facility industrial external access panel__
+facility industrial inspection panel__
+facility industrial hull breach umbilical__
+facility industrial rescue arm__
+facility industrial damage control party__
+facility industrial fire suppression__
+facility industrial emergency forcefield__
+facility industrial manhole__
+facility industrial utility vault__
+facility industrial steam tunnel__
+facility industrial pipe trench__
+facility industrial conduit corridor__
+facility industrial crusher__
+facility industrial shredder__
+facility industrial furnace__
+facility industrial incinerator__
+facility industrial smelter__
+facility industrial recycler__
+facility industrial compactor__
+facility industrial sorting facility__
+facility industrial materials recovery__
+facility industrial bioreactor__
+facility industrial digester__
+facility industrial smokestack__
+facility industrial flare stack__
+facility industrial scrubber__
+facility industrial ash handling__
+facility industrial precipitator__
+facility industrial conveyor__
+facility industrial assembly line__
+facility industrial robotic arm__
+facility industrial hydraulic lift__
+facility industrial autoclave__
+facility industrial centrifuge__
+facility industrial mixer__
+facility industrial extruder__
+facility industrial injection molder__
+facility industrial 3d printer__
+facility industrial cnc mill__
+facility industrial laser cutter__
+facility industrial waterjet__
+facility industrial plasma torch__
+facility industrial welding station__
+facility industrial forge__
+facility industrial furance__
+facility industrial kiln__
+facility industrial crucible__
+facility industrial cupola__
+facility industrial ladle__
+facility industrial casting pit__
+facility industrial mold__
+facility industrial tumbler__
+facility industrial grinder__
+facility industrial sander__
+facility industrial buffer__
+facility industrial deburr station__
+facility industrial shot blaster__
+facility industrial paint booth__
+facility industrial packaging line__
+facility industrial palletizer__
+facility industrial loading dock__
+facility industrial truck ramp__
+facility industrial forklift chargers__
+facility industrial pallet racks__
+facility industrial shelving__
+facility industrial cold storage__
+facility industrial freezers__
+facility industrial climate control__
+facility industrial shipping dock__
+facility industrial pump__
+facility industrial compressor__
+facility industrial blower__
+facility industrial fan__
+facility industrial hydraulic pump__
+facility industrial pneumatic system__
+facility industrial conveyor belt__
+facility industrial assembly line__
+facility industrial robotic arm__
+facility industrial universal constructor__
+facility industrial molecular assembler__
+facility industrial nanofactory__
+facility industrial replicator__
+facility industrial fabricator__
+facility industrial 3D printer farm__
+facility industrial rapid prototyping__
+facility industrial injection molding__
+facility industrial die casting__
+facility industrial extrusion__
+facility industrial rotational molding__
+facility industrial composite layup__
+facility industrial filament winding__
+facility industrial vacuum forming__
+facility industrial diffusion furnace__
+facility industrial sputtering system__
+facility industrial vapor deposition__
+facility industrial microfabrication__
+facility industrial dip pen nanolithography__
+facility industrial automated pick and place__
+facility industrial pick and place manipulator__
+facility industrial sorting robot__
+facility industrial palletizing robot__
+facility industrial control cabinet__
+facility industrial motor control center__
+facility industrial rectifier__
+facility industrial transformer__
+facility industrial bushings__
+facility industrial surge protector__
+facility industrial uninterruptible power supply__
+facility industrial cogeneration plant__
+facility industrial steam turbine__
+facility industrial gas turbine__
+facility industrial heat recovery system__
+facility industrial condenser__
+facility industrial deaerator__
+facility industrial water treatment__
+facility industrial demineralizer__
+facility industrial reverse osmosis__
+facility industrial aerator__
+facility industrial neutralization pit__
+facility industrial scrubber__
+facility industrial thermal oxidizer__
+facility industrial baghouse__
+facility industrial electrostatic precipitator__
+facility industrial catalyst regenerator__
+facility industrial hydrodesulfurizer__
+facility industrial hydrotreater__
+facility industrial isomerization unit__
+facility industrial reformer__
+facility industrial distillation column__
+facility industrial fractionation tower__
+facility industrial stripper__
+facility industrial reboiler__
+facility industrial condenser__
+facility industrial knockout drum__
+facility industrial process heater__
+facility industrial fired heater__
+facility industrial heat exchanger__
+facility industrial cooling tower__
+facility industrial chiller__
+facility industrial refrigeration unit__
+facility industrial pressure vessel__
+facility industrial storage tank__
+facility industrial sphere tank__
+facility industrial bullet tank__
+facility industrial spheroid tank__
+facility industrial bin__
+facility industrial hopper__
+facility industrial silo__
+facility industrial gantry crane__
+facility industrial overhead crane__
+facility industrial jib crane__
+facility industrial portal crane__
+facility industrial semi-gantry crane__
+facility industrial straddle carrier__
+facility industrial automated stacker crane__
+facility industrial automatic guided vehicle__
+facility flight-deck__
+facility hangar__
+facility helipad__
+facility landing pad__
+facility anatomical theatre__
+facility anechoic chamber__

@@ -1,0 +1,74 @@
+full body camera shot type,__
+medium camera shot type,__
+close-up camera shot type,__
+extreme close-up shot type,__
+wide camera shot type,__
+panoramic camera shot type,__
+over the shoulder camera shot type,__
+point of view camera shot type,__
+low angle camera shot type,__
+high angle camera shot type,__
+overhead camera shot type,__
+wide angle camera shot type,__
+two-shot camera shot type,__
+three-shot camera shot type,__
+establishing camera shot type,__
+reaction camera shot type,__
+cutaway camera shot type,__
+tracking camera shot type,__
+tilt camera shot type,__
+dolly camera shot type,__
+zoom camera shot type,__
+aerial camera shot type,__
+static camera shot type,__
+dynamic camera shot type,__
+portrait camera shot type,__
+landscape camera shot type,__
+bokeh camera shot type,__
+upside-down camera shot type,__
+rotated to side camera shot type,__
+overhead view camera shot type,__
+bird's eye view camera shot type,__
+eye level view camera shot type,__
+profile view camera shot type,__
+close-up view camera shot type,__
+wide-angle view camera shot type,__
+medium shot camera shot type,__
+long shot camera shot type,__
+isometric camera shot type,__
+orthographic camera shot type,__
+perspective camera shot type,__
+first person camera shot type,__
+second person camera shot type,__
+third person camera shot type,__
+portrait shot camera shot type,__
+landscape shot camera shot type,__
+wide shot of landscape camera shot type,__
+close-up of subject camera shot type,__
+profile shot camera shot type,__
+candid shot camera shot type,__
+formal portrait camera shot type,__
+environmental portrait camera shot type,__
+group shot camera shot type,__
+self-portrait camera shot type,__
+isolated subject shot camera shot type,__
+up close distance camera shot type,__
+distant distance camera shot type,__
+extreme close-up distance camera shot type,__
+medium distance distance camera shot type,__
+far away distance camera shot type,__
+close-up distance camera shot type,__
+long-range distance camera shot type,__
+close focus distance camera shot type,__
+wide focus distance camera shot type,__
+macro shot distance camera shot type,__
+zoomed in distance camera shot type,__
+zoomed out distance camera shot type,__
+front view camera shot type,__
+side view camera shot type,__
+back view camera shot type,__
+underneath view camera shot type,__
+topdown view camera shot type,__
+low-angle view camera shot type,__
+high-angle view camera shot type,__
+diagonal view camera shot type,__

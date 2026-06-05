@@ -1,0 +1,1091 @@
+served on a skewer__
+served on a stick__
+served on a platter__
+served on a slate__
+served on a stone__
+served on a block__
+served on a leaf__
+served on a paper__
+served on a banana leaf__
+served on a shovel__
+served on a slate board__
+served on a tile__
+served on a plank__
+served on a cedar plank__
+served on a slate plate__
+served on a wooden board__
+served on a metal tray__
+served on a bamboo mat__
+served on a skewer rack__
+served on a sushi mat__
+served on a grill__
+served on a spit__
+served on a rotisserie__
+served on a hot stone__
+served on a pizza stone__
+served on a baking sheet__
+served on a parchment__
+served on a napkin__
+served on a slate slab__
+served on a slate tile__
+served on a marble slab__
+served on a slate platter__
+served on a wooden slab__
+served on a metal slab__
+served on a ceramic plate__
+served on a glass plate__
+served on a crystal plate__
+served on a silver platter__
+served on a gold platter__
+served on a slate serving board__
+served on a wooden tray__
+served on a metal platter__
+served on a bamboo tray__
+served on a leaf plate__
+served on a stone slab__
+served on a granite slab__
+served on a wooden platter__
+served on a metal stand__
+served on a bamboo skewer__
+served on a toothpick__
+served on a cocktail stick__
+served on a skewer rod__
+served on a bamboo stick__
+served on a metal rod__
+served on a wooden stick__
+served on a plastic tray__
+served on a paper boat__
+served on a parchment paper__
+served on a wax paper__
+served on a foil__
+served on a silver foil__
+served on a gold leaf__
+served on a slate piece__
+served on a wooden block__
+served on a marble block__
+served on a granite block__
+served on a ceramic tile__
+served on a glass tile__
+served on a crystal tile__
+served on a bamboo leaf__
+served on a palm leaf__
+served on a lotus leaf__
+served on a banana bark__
+served on a wooden plate__
+served on a metal plate__
+served on a ceramic slab__
+served on a glass slab__
+served on a crystal slab__
+served on a stone plate__
+served on a clay slab__
+served on a slate dish__
+served on a wooden dish__
+served on a metal dish__
+served on a ceramic dish__
+served on a glass dish__
+served on a crystal dish__
+served on a stone dish__
+served on a clay dish__
+served on a bamboo dish__
+served on a leaf dish__
+served on a table__
+served in a cup__
+served in a jar__
+served in a mug__
+served in a glass__
+served in a pot__
+served in a pitcher__
+served in a hollowed fruit__
+served in a bread bowl__
+served in a coconut shell__
+served in a test tube__
+served in a shot glass__
+served in a martini glass__
+served in a wine glass__
+served in a champagne flute__
+served in a tumbler__
+served in a mason jar__
+served in a teapot__
+served in a coffee cup__
+served in a sake cup__
+served in a ramekin__
+served in a gravy boat__
+served in a sauce boat__
+served in a fondue pot__
+served in a chafing dish__
+served in a casserole dish__
+served in a tagine__
+served in a clay pot__
+served in a ceramic pot__
+served in a glass jar__
+served in a metal tin__
+served in a wooden box__
+served in a bento box__
+served in a lunchbox__
+served in a takeout container__
+served in a styrofoam cup__
+served in a paper cup__
+served in a plastic cup__
+served in a coconut cup__
+served in a pineapple shell__
+served in a pumpkin__
+served in a gourd__
+served in a squash__
+served in a zucchini boat__
+served in a bell pepper__
+served in a tomato shell__
+served in a cucumber cup__
+served in a avocado half__
+served in a melon bowl__
+served in a papaya boat__
+served in a bread roll__
+served in a pastry shell__
+served in a tart shell__
+served in a pie crust__
+served in a phyllo cup__
+served in a wonton cup__
+served in a taco shell__
+served in a tortilla bowl__
+served in a pita pocket__
+served in a naan basket__
+served in a rice paper roll__
+served in a lettuce wrap__
+served in a cabbage leaf__
+served in a seaweed wrap__
+served in a spring roll wrapper__
+served in a crepe__
+served in a waffle cone__
+served in a sugar cone__
+served in a chocolate cup__
+served in a candy shell__
+served in a cookie cup__
+served in a meringue nest__
+served in a chocolate bowl__
+served in a caramel basket__
+served in a tuile cup__
+served in a cheese wheel__
+served in a hollowed loaf__
+served in a baguette boat__
+served in a pretzel cone__
+served in a bread cone__
+served in a potato skin__
+served in a onion bowl__
+served in a portobello mushroom__
+served in a edible bowl__
+served in a ice bowl__
+served in a salt block__
+served in a coconut husk__
+served in a bamboo tube__
+served in a clay cup__
+served in a metal goblet__
+served in a wooden mug__
+served in a stone cup__
+served in a glass bowl__
+served in a ceramic bowl__
+served in a metal bowl__
+served in a wooden bowl__
+served in a stone bowl__
+served in a bamboo bowl__
+served in a coconut bowl__
+served in a pumpkin bowl__
+served in a melon half__
+served in a pineapple boat__
+served in a papaya half__
+served in a apple bowl__
+served in a pear boat__
+served in a hollowed cucumber__
+served in a eggplant boat__
+served in a squash bowl__
+served in a tomato cup__
+served in a bell pepper cup__
+served in a jalapeno popper__
+served in a mushroom cap__
+served in a wonton bowl__
+served in a rice bowl__
+served in a noodle bowl__
+served in a sushi boat__
+served in a dim sum basket__
+served in a steamer basket__
+served in a bamboo basket__
+served in a wire basket__
+served in a mesh basket__
+served in a colander__
+served in a strainer__
+served in a sieve__
+served in a funnel__
+served in a piping bag__
+served in a squeeze bottle__
+served in a sauce dish__
+served in a condiment cup__
+served in a ramekin dish__
+served in a custard cup__
+served in a test tube rack__
+served in a petri dish__
+served in a beaker__
+served in a flask__
+served in a decanter__
+served in a carafe__
+served in a jug__
+served in a thermos__
+served in a travel mug__
+served in a insulated cup__
+served in a disposable cup__
+served in a biodegradable container__
+served in a compostable bowl__
+served in a edible container__
+served in a sushi mat__
+served in a nori sheet__
+served in a rice paper__
+served in a parchment envelope__
+served in a foil packet__
+served in a plastic bag__
+served in a ziplock bag__
+served in a vacuum-sealed pouch__
+served in a tin can__
+served in a glass bottle__
+served in a plastic bottle__
+served in a jam jar__
+served in a honey pot__
+served in a syrup dispenser__
+served in a squeeze tube__
+served in a tube__
+served in a capsule__
+served in a blister pack__
+served in a wrapper__
+served in a box__
+served in a carton__
+served in a tetra pak__
+served in a juice box__
+served in a milk carton__
+served in a egg carton__
+served in a ice cream tub__
+served in a yogurt container__
+served in a deli container__
+served in a clamshell container__
+served in a oyster shell__
+served in a scallop shell__
+served in a mussel shell__
+served in a coconut half__
+served in a walnut shell__
+served in a eggshell__
+served in a chocolate shell__
+served in a sugar bowl__
+served in a salt cellar__
+served in a pepper mill__
+served in a spice jar__
+served in a honey dipper__
+served in a butter dish__
+served in a cheesecloth__
+served in a net bag__
+served in a mesh bag__
+served in a burlap sack__
+served in a paper bag__
+served in a cloth bag__
+served in a silk pouch__
+served in a velvet bag__
+served in a leather pouch__
+served in a metal case__
+served in a wooden crate__
+served in a plastic tub__
+served in a ceramic crock__
+served in a cookie tin__
+served in a bread bin__
+served in a cake stand__
+served in a trifle bowl__
+served in a punch bowl__
+served in a salad bowl__
+served in a mixing bowl__
+served in a serving bowl__
+served in a soup tureen__
+served in a chowder bowl__
+served in a gumbo bowl__
+served in a chili bowl__
+served in a stew pot__
+served in a dutch oven__
+served in a slow cooker__
+served in a rice cooker__
+served in a pressure cooker__
+served in a paella pan__
+served in a wok__
+served in a skillet__
+served in a frying pan__
+served in a grill pan__
+served in a roasting pan__
+served in a baking dish__
+served in a casserole__
+served in a loaf pan__
+served in a cake pan__
+served in a pie plate__
+served in a tart pan__
+served in a muffin tin__
+served in a cupcake liner__
+served in a silicone mold__
+served in a ice cube tray__
+served in a popsicle mold__
+served in a chocolate mold__
+served in a gelatin mold__
+served in a bundt pan__
+served in a springform pan__
+served in a cake ring__
+served in a pastry ring__
+served in a cookie cutter__
+served in a doughnut mold__
+served in a bread pan__
+served in a baguette pan__
+served in a pizza pan__
+served in a quiche pan__
+served in a crepe pan__
+served in a blini pan__
+served in a pancake griddle__
+served in a waffle iron__
+served in a panini press__
+served in a sandwich grill__
+served in a tortilla press__
+served in a pasta maker__
+served in a ravioli mold__
+served in a gnocchi board__
+served in a sushi roller__
+served in a noodle maker__
+served in a meat grinder__
+served in a sausage stuffer__
+served in a jerky gun__
+served in a dehydrator tray__
+served in a smoker rack__
+served in a bbq grill__
+served in a rotisserie basket__
+served in a kebob skewer__
+served in a corn holder__
+served in a lobster cracker__
+served in a nutcracker__
+served in a cheese plane__
+served in a mandoline slicer__
+served in a spiralizer__
+served in a grater__
+served in a zester__
+served in a peeler__
+served in a corer__
+served in a melon baller__
+served in a cookie scoop__
+served in a ice cream scoop__
+served in a ladle__
+served in a spoon__
+served in a fork__
+served in a knife__
+served in a spork__
+served in a chopstick__
+served in a skewer__
+served in a toothpick__
+served in a cocktail stick__
+served in a straw__
+served in a stirrer__
+served in a muddler__
+served in a shaker__
+served in a jigger__
+served in a measure__
+served in a pour spout__
+served in a cork__
+served in a cap__
+served in a lid__
+served in a cover__
+served in a wrap__
+served in a foil__
+served in a cling film__
+served in a beeswax wrap__
+served in a silicone lid__
+served in a jar topper__
+served in a vacuum seal__
+served in a pump__
+served in a sprayer__
+served in a dropper__
+served in a brush__
+served in a baster__
+served in a syringe__
+served in a pipette__
+served in a condiment dispenser__
+served in a salt shaker__
+served in a pepper shaker__
+served in a spice mill__
+served in a grinder__
+served in a mortar and pestle__
+served in a molcajete__
+served in a mezzaluna__
+served in a cleaver__
+served in a chef's knife__
+served in a paring knife__
+served in a bread knife__
+served in a carving knife__
+served in a boning knife__
+served in a fillet knife__
+served in a utility knife__
+served in a santoku__
+served in a nakiri__
+served in a usuba__
+served in a deba__
+served in a yanagiba__
+served in a honesuki__
+served in a kiritsuke__
+served in a slicer__
+served in a scimitar__
+served in a tomato knife__
+served in a cheese knife__
+served in a butter knife__
+served in a steak knife__
+served in a oyster knife__
+served in a clam knife__
+served in a grapefruit knife__
+served in a avocado slicer__
+served in a pineapple corer__
+served in a apple corer__
+served in a melon slicer__
+served in a channel knife__
+served in a tourne knife__
+served in a bird's beak knife__
+served in a turning knife__
+served in a peeling knife__
+served in a serrated knife__
+served in a straight edge knife__
+served in a granton edge__
+served in a hollow edge__
+served in a ceramic knife__
+served in a damascus knife__
+served in a stainless steel knife__
+served in a carbon steel knife__
+served in a titanium knife__
+served in a plastic knife__
+served in a disposable knife__
+served in a splayd__
+served in a knork__
+served in a spife__
+served in a sporf__
+served in a hashi__
+served in a reusable chopstick__
+served in a disposable chopstick__
+served in a training chopstick__
+served in a fork-spoon hybrid__
+served in a spoon-knife hybrid__
+served in a knife-fork hybrid__
+served in a spork-knife hybrid__
+served in a multi-tool__
+served in a swiss army knife__
+served in a pocket knife__
+served in a survival knife__
+served in a machete__
+served in a hatchet__
+served in a tomahawk__
+served in a kitchen axe__
+served in a meat tenderizer__
+served in a mallet__
+served in a rolling pin__
+served in a dough docker__
+served in a pastry wheel__
+served in a pizza cutter__
+served in a dough scraper__
+served in a bench scraper__
+served in a bowl scraper__
+served in a spatula__
+served in a turner__
+served in a fish slice__
+served in a palette knife__
+served in a frosting spatula__
+served in a offset spatula__
+served in a silicone spatula__
+served in a rubber spatula__
+served in a wooden spoon__
+served in a slotted spoon__
+served in a solid spoon__
+served in a perforated spoon__
+served in a skimmer__
+served in a gravy ladle__
+served in a soup ladle__
+served in a sauce ladle__
+served in a measuring spoon__
+served in a tablespoon__
+served in a teaspoon__
+served in a dessert spoon__
+served in a serving spoon__
+served in a rice paddle__
+served in a pasta server__
+served in a salad server__
+served in a tongs__
+served in a spring tongs__
+served in a locking tongs__
+served in a silicone tongs__
+served in a metal tongs__
+served in a wooden tongs__
+served in a grill tongs__
+served in a salad tongs__
+served in a sugar tongs__
+served in a ice tongs__
+served in a oyster tongs__
+served in a crab cracker__
+served in a lobster pick__
+served in a shrimp deveiner__
+served in a garlic press__
+served in a citrus press__
+served in a juicer__
+served in a reamer__
+served in a doughnut cutter__
+served in a biscuit cutter__
+served in a scone cutter__
+served in a ravioli cutter__
+served in a pastry cutter__
+served in a lattice cutter__
+served in a fluted cutter__
+served in a crinkle cutter__
+served in a zigzag cutter__
+served in a round cutter__
+served in a square cutter__
+served in a heart cutter__
+served in a star cutter__
+served in a flower cutter__
+served in a animal-shaped cutter__
+served in a holiday-themed cutter__
+served in a alphabet cutter__
+served in a number cutter__
+served in a geometric cutter__
+served in a custom-shaped cutter__
+served in a stencil__
+served in a template__
+served in a mold__
+served in a form__
+served in a ring__
+served in a frame__
+served in a basket__
+served in a tray__
+served in a rack__
+served in a stand__
+served in a holder__
+served in a dispenser__
+served in a organizer__
+served in a storage container__
+served in a bin__
+served in a canister__
+served in a bread box__
+served in a cookie jar__
+served in a flour bin__
+served in a spice rack__
+served in a herb keeper__
+served in a produce saver__
+served in a egg holder__
+served in a butter keeper__
+served in a cheese dome__
+served in a cake dome__
+served in a pie carrier__
+served in a cupcake carrier__
+served in a caddy__
+served in a highball__
+served in a lowball__
+served in a rocks glass__
+served in a collins glass__
+served in a hurricane glass__
+served in a margarita glass__
+served in a coupe glass__
+served in a sherry glass__
+served in a port glass__
+served in a snifter__
+served in a brandy glass__
+served in a cognac glass__
+served in a pilsner glass__
+served in a pint glass__
+served in a beer mug__
+served in a stein__
+served in a goblet__
+served in a chalice__
+served in a red wine glass__
+served in a white wine glass__
+served in a dessert wine glass__
+served in a water goblet__
+served in a juice glass__
+served in a iced tea glass__
+served in a coffee mug__
+served in a tea cup__
+served in a demitasse__
+served in a espresso cup__
+served in a cappuccino cup__
+served in a latte mug__
+served in a tea pot__
+served in a coffee pot__
+served in a french press__
+served in a measuring cup__
+served in a measuring jug__
+served in a cone__
+served on parchment paper__
+served in a hollowed bread__
+served on a taco holder__
+served in a clamshell__
+served on a sushi boat__
+served in a bamboo steamer__
+served in a cauldron__
+served on a bed of rice__
+served on a cheese board__
+served on a waffle iron__
+served in a hollowed pineapple__
+served on a pizza peel__
+served in a cast-iron skillet__
+served on a skewer spiral__
+served on a grill rack__
+served on a butter board__
+served on a kebab stand__
+served in a bao steamer__
+served on a raclette grill__
+served on a corn husk__
+served on a skewer tower__
+served on a banh mì tray__
+served in a dumpling basket__
+served on a shawarma spit__
+served in a noodle box__
+served on a charcuterie slate__
+served in a pho bowl__
+served on a tawa__
+served on a grill stone__
+served on a sushi conveyor__
+served in a samovar__
+served on a tiffin carrier__
+served in a tajine lid__
+served on a dosa pan__
+served in a takoyaki mold__
+served on a hibachi__
+served in a mooncake mold__
+served on a plancha__
+served on a katsuobushi shaver__
+served on a smoker rack__
+served in a tart tin__
+served on a crepe spreader__
+served in a ceviche dish__
+served on a pupusa press__
+served in a gyoza steamer__
+served on a tapas plate__
+served in a churro maker__
+served on a griddle__
+served in a paleta mold__
+served on a bao bun tray__
+served in a mezze platter__
+served on a kebab grill__
+served in a hot pot__
+served on a pierogi press__
+served in a sushi oke__
+served on a taco cart__
+served in a curry leaf__
+served on a naan peel__
+served in a kulfi mold__
+served on a satay stick__
+served in a langos pan__
+served on a parrilla__
+served in a empanada mold__
+served on a teppanyaki__
+served in a arepa press__
+served on a shabu-shabu pot__
+served in a bibimbap stone bowl__
+served on a jianbing griddle__
+served in a falafel scoop__
+served on a pita warmer__
+served in a gimbap roller__
+served on a yakitori grill__
+served in a baozi steamer__
+served on a injera platter__
+served in a murtabak pan__
+served on a kleftiko paper__
+served in a khao soi bowl__
+served on a malawah pan__
+served in a knafeh tray__
+served on a banh cuon cloth__
+served in a hāngī pit__
+served on a katsu sando press__
+served in a bibingka wrapper__
+served on a paratha tawa__
+served in a kabsa platter__
+served on a shakshuka pan__
+served in a mantu steamer__
+served on a balut shell__
+served in a huarache mold__
+served on a pupu platter__
+served in a cezve__
+served on a mofongo mortar__
+served in a baklava tray__
+served on a chapati tawa__
+served in a kouign-amann mold__
+served on a banh xeo pan__
+served in a saganaki flambé__
+served on a pide stone__
+served in a gözleme griddle__
+served on a lahmacun peel__
+served in a menemen pan__
+served on a simit tray__
+served in a borek spiral__
+served on a manti tray__
+served in a kokorec skewer__
+served on a döner vertical spit__
+served in a cig köfte mold__
+served on a baklava phyllo__
+served in a midye dolma shell__
+served on a künefe pan__
+served in a tantuni wrap__
+served on a pide boat__
+served in a caydanlık__
+served on a testi kebab pot__
+served in a mantı bowl__
+served on a gözleme cloth__
+served in a lahmacun paddle__
+served on a simit ring__
+served in a börek sheet__
+served on a kokorec grill__
+served in a döner slicer__
+served on a cig köfte plate__
+served in a midye shell__
+served on a künefe shredder__
+served in a tantuni press__
+served on a pide peel__
+served in a testi clay__
+served on a coconut husk__
+served on a dried leaf__
+served in a pastry cone__
+served on a paper napkin__
+served on a woven tray__
+served on a fried tortilla__
+served in a hollowed bread loaf__
+served on a wooden paddle__
+served in a crab shell__
+served on a salt block__
+served in a ceramic ramekin__
+served on a plank of cedar__
+served in a banana peel__
+served on a sesame cracker__
+served in a pumpkin shell__
+served on a fried wonton wrapper__
+served in a folded tortilla__
+served on a thick corn cake__
+served in a flower petal__
+served on a grilled cheese wheel__
+served in a waffle pocket__
+served on a melted cheese crisp__
+served in a scooped-out tomato__
+served on a mini brioche bun__
+served in a thick-cut onion ring__
+served on a roasted eggplant half__
+served in a cabbage cup__
+served on a folded banana leaf__
+served in a parchment paper cup__
+served on a deep-fried lotus root__
+served in a peanut brittle cup__
+served on a cracker stack__
+served in a pepper ring__
+served on a baked potato boat__
+served in a bamboo leaf pocket__
+served on a thin rice crisp__
+served in a wooden noodle bowl__
+served on a ramen nest__
+served in a carved-out pineapple__
+served on a deep-fried cheese bowl__
+served in a mango half__
+served on a small wooden dish__
+served in a spinach leaf__
+served on a baked tortilla shell__
+served in a sesame bun__
+served on a mushroom cap__
+served in a scooped-out avocado__
+served on a grilled polenta round__
+served in a fried rice cake__
+served on a pastry disc__
+served in a coconut cream bowl__
+served on a glazed ceramic dish__
+served in a biscuit cup__
+served on a thin pancake__
+served in a lotus leaf__
+served on a scallop shell__
+served in a charred bell pepper__
+served on a parchment round__
+served in a puffed rice shell__
+served on a cheese crisp__
+served in a flatbread pocket__
+served on a baked bread sheet__
+served in a grilled zucchini boat__
+served on a buttered crostini__
+served in a fried dough pocket__
+served on a spiced pita wedge__
+served in a cornmeal shell__
+served on a rosemary sprig__
+served in a rice cup__
+served on a crispy chicken skin__
+served in a roasted beet cup__
+served on a black garlic clove__
+served in a layered phyllo cup__
+served on a spinach tortilla__
+served in a cheese wheel hollow__
+served on a hot lava rock__
+served in a small copper pot__
+served on a toasted seaweed sheet__
+served in a melon rind bowl__
+served on a crispy hash brown__
+served in a folded phyllo square__
+served on a saffron rice bed__
+served in a crispy tofu cup__
+served on a folded arepa__
+served in a hollowed artichoke heart__
+served on a cinnamon stick__
+served in a breadstick cup__
+served on a fried pork rind__
+served in a roasted chestnut shell__
+served on a tapioca crisp__
+served in a golden beet slice__
+served on a caramelized onion layer__
+served in a dried pasta shell__
+served on a toasted rye crisp__
+served in a smoked ham cup__
+served on a nori-wrapped rice ball__
+served in a cherry tomato cup__
+served on a sunflower petal__
+served in a gingerbread cup__
+served on a corn husk boat__
+served in a pretzel bowl__
+served on a pecan shell__
+served in a split passionfruit__
+served on a grilled lemon half__
+served on a thinly sliced jicama__
+served in a lavender blossom__
+served on a baked apple slice__
+served in a grilled banana half__
+served on a steamed lotus leaf__
+served in a fried sage leaf__
+served on a charred cedar plank__
+served in a roasted garlic bulb__
+served on a toasted almond slice__
+served in a pineapple core ring__
+served on a puff pastry shell__
+served in a prosciutto cup__
+served on a maple leaf__
+served in a graham cracker bowl__
+served on a hot himalayan salt slab__
+served in a smoked salmon wrap__
+served on a tempura-fried basil leaf__
+served in a turmeric root cup__
+served on a caramelized plantain slice__
+served in a deep-fried sushi roll__
+served on a grilled portobello cap__
+served in a croissant cup__
+served on a black sesame wafer__
+served in a roasted poblano cup__
+served on a chocolate-dipped spoon__
+served in a grilled endive leaf__
+served on a honeycomb slab__
+served in a baked cinnamon roll__
+served on a paper-thin potato crisp__
+served in a roasted bell pepper half__
+served on a sushi nori cone__
+served in a truffle shell__
+served on a poached pear slice__
+served in a cabbage wrap__
+served on a yogurt-dipped berry__
+served in a black rice crisp__
+served on a crispy chicken wafer__
+served in a matcha-dusted rice cake__
+served on a grilled garlic clove__
+served in a hollowed persimmon__
+served on a coconut rice wrap__
+served in a roasted fig half__
+served on a toasted sunflower seed cracker__
+served on a plate__
+served in a bowl__
+served on a tray__
+served in a shell__
+served on a spoon__
+served in a pouch__
+served on a board__
+served in a bucket__
+served on a sheet__
+served on a cutting board__
+served on a sizzling plate__
+served in a plastic container__
+served on a saucer__
+served on a taco shell__
+served in a wax paper wrap__
+served on a hot plate__
+served on a wooden plank__
+served in a tin__
+served in a foam tray__
+served in a pie tin__
+served on a cooling rack__
+served on a wax paper liner__
+served in a small boat dish__
+served on a charcuterie board__
+served on a serving spoon__
+served in a foil wrap__
+served on a seashell__
+served in a takeout box__
+served on a paper doily__
+served on a shingle__
+served in a parchment pouch__
+served on a tart pan__
+served in a teacup__
+served on a cast iron pan__
+served on a silver tray__
+served on a disposable plate__
+served in a hollowed-out fruit__
+served in a stone mortar__
+served on a sushi board__
+served on a newspaper__
+served in a cardboard sleeve__
+served on a waffle cone__
+served in a sugar shell__
+served on a marshmallow base__
+served in a corn husk__
+served on a porcelain plate__
+served in a split melon__
+served on a fondue fork__
+served in a hollowed-out vegetable__
+served on a deviled egg tray__
+served in a folded leaf__
+served on a wicker tray__
+served on a paper towel__
+served in a small clay cup__
+served on a fish-shaped plate__
+served in a drink glass__
+served on a flatbread__
+served in a steamed bun__
+served on a toast slice__
+served in a bowl made of ice__
+served on a plastic lid__
+served in a silicone cup__
+served on a tortilla__
+served in a pancake roll__
+served in a sushi roll__
+served on a metal skewer__
+served in a pepper shell__
+served on a dough pocket__
+served in a rice paper wrap__
+served on a dumpling spoon__
+served in a lettuce cup__
+served on a pastry shell__
+served in a crispy noodle nest__
+served on a corn chip__
+served in a bread wrap__
+served on a pita__
+served in a tinfoil packet__
+served on a bao bun__
+served in a paper wrap__
+served on a potato skin__
+served in a serving ladle__
+served on a steamed leaf__
+served in a hollow bread roll__
+served on a slab of rock salt__
+served in a puff pastry shell__
+served on a mini tart crust__
+served in a split baguette__
+served on a thin cracker__
+served in a small cauldron__
+served on a pita chip__
+served in a deep-fried cup__
+served on a rice cake__
+served in a hollowed-out apple__
+served on a crepe__
+served in a peanut shell__
+served on a wooden chop block__
+served in a dumpling wrapper__
+served on a cucumber slice__
+served in a fried wonton cup__
+served on a grilled portobello__
+served on a thick cheese slice__
+served on a plantain chip__
+served in a ceramic spoon__
+served on a dried seaweed sheet__
+served in a mini skillet__
+served on a roasted squash half__
+served in a citrus peel__
+served from a skewer__
+served with a doily__
+served with a spoon__
+served with a fork__
+served from a cone__
+served with tongs__
+served with a knife__
+served on a flagstone__
+served from a griddle__
+served with a straw__
+served in a cocotte__
+served from a cart__
+served from a spit__
+served on a salver__
+served on a slab__
+served with a ladle__
+served in a bag__
+served in a tureen__
+served from a tower__
+served with a stick__
+served on a tarp__
+served on a peel__
+served with chopsticks__
+served from a truck__
+served on a stand__
+served in a dish__
+served in a crock__
+served with a skimmer__
+served in a case__
+served on foil__
+served in a packet__
+served on a cart__
+served in a clam__
+served on a cloth__
+served from a stove__
+served in a can__
+served on a log__
+served from a buffet__
+served on a dishcloth__
+served with a dipper__
+served on a coaster__
+served in a fondue__
+served in a cornet__
+served from a vendor__
+served on a pan__
+served in a papercone__
+served on a breadboard__
+served from a bucket__
+served in a hollow__
+served from a trough__
+served on a shield__
+served from a tap__
+served on a cake stand__
+served in a vessel__
+served with a pick__
+served on a bed__
+served in a shotglass__
+served on a skiff__
+served in a takeout__
+served on a mat__
+served in a pan__
+served on the palm__
+served from a dispenser__
+served in a hulu__
+served on a trowel__
+served from a silo__
+served in a steamer__
+served in a kettle__
+served on a trivet__
+served on a paddle__
+served from a cooler__
+served on a grater__
+served on a shell__
+served with a probe__
+served on a cakeplate__
+served in a testtube__
+served on a doily__
+served from a vat__
+served in a crucible__
+served on a paperclip__
+served on a roof__
+served in a paperboat__
+served on a mirror__
+served on a pillow__
+served in a pocket__
+served on a frisbee__
+served in a net__
+served on a blanket__
+served in a lunchpail__
+served on a hat__
+served in a cocoon__
+served from a brazier__
+served in a bento__
+served from a carousel__
+served on a raft__
+served from a funnel__
+served in a horn__
+served on a rack__
+served on a plinth__

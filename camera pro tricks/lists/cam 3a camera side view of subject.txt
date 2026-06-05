@@ -1,0 +1,7 @@
+front view of subject,__
+side view of subject,__
+back view of subject,__
+underneath view of subject,__
+from below view of subject,__
+top-down view of subject,__
+diagonal view of subject,__

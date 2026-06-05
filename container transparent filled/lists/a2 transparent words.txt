@@ -1,0 +1,8 @@
+clear__
+see-through__
+transparent__
+translucent__
+crystalline__
+glassy__
+vitreous__
+pellucid__

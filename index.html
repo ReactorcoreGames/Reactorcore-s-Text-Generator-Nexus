@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Text Generator Nexus</title>
+  <style>
+    :root {
+      --bg:           #1a1a2e;
+      --surface:      #4b5bbb;
+      --primary:      #ff7700;
+      --primary-dark: #cc4400;
+      --secondary:    #44ccff;
+      --accent:       #33ff33;
+      --border:       #ffdd00;
+      --text:         #ffffff;
+      --text-light:   #a6a6ff;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      min-height: 100vh;
+      color: var(--text);
+    }
+
+    /* === Animated background — dark with medium-intensity blue pulse === */
+    .animated-bg {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      background: linear-gradient(
+        to bottom,
+        #0a0a18 0%,
+        #1a3a8a 25%,
+        #0a0a18 50%,
+        #1a3a8a 75%,
+        #0a0a18 100%
+      );
+      background-size: 100% 200%;
+      animation: bgFlow 9s linear infinite;
+    }
+
+    @keyframes bgFlow {
+      0%   { background-position: 0% 0%; }
+      100% { background-position: 0% -100%; }
+    }
+
+    /* === Layout wrapper === */
+    .page {
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    /* === Header container === */
+    header {
+      background: #1a1040;
+      border-bottom: 2px solid #2d1f6e;
+      box-shadow: inset 0 -2px 12px rgba(0,0,0,0.4), 0 2px 18px rgba(0,0,0,0.5);
+      padding: 1rem 2rem 1rem;
+      text-align: center;
+    }
+
+    .header-titles {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.1rem;
+    }
+
+    .header-top-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      max-width: 480px;
+    }
+
+    .header-byline {
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--text-light);
+    }
+
+    header h1 {
+      font-size: clamp(1.6rem, 4vw, 2.8rem);
+      font-weight: 900;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--primary);
+      text-shadow: 0 0 22px rgba(255, 119, 0, 0.55), 0 2px 0 #000;
+      line-height: 1;
+    }
+
+    header p {
+      margin-top: 0.35rem;
+      font-size: 1rem;
+      color: var(--text-light);
+      letter-spacing: 0.02em;
+    }
+
+    .help-btn {
+      flex-shrink: 0;
+      align-self: flex-start;
+      background: none;
+      border: 1px solid var(--secondary);
+      color: var(--secondary);
+      border-radius: 4px;
+      padding: 0.2rem 0.6rem;
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      cursor: pointer;
+      line-height: 1.4;
+      transition: background 0.15s, color 0.15s;
+      white-space: nowrap;
+    }
+    .help-btn:hover {
+      background: var(--secondary);
+      color: #000;
+    }
+
+    /* === Grid === */
+    main {
+      flex: 1;
+      max-width: 1400px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 1.1rem 1rem 1rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      gap: 14px;
+    }
+
+    .card {
+      display: block;
+      text-decoration: none;
+      color: var(--text);
+      background: var(--surface);
+      border: 2px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+      cursor: pointer;
+    }
+
+    .card:hover {
+      transform: scale(1.03);
+      border-color: var(--primary);
+      box-shadow: 0 0 18px rgba(255, 119, 0, 0.55), 0 4px 16px rgba(0, 0, 0, 0.5);
+    }
+
+    .card img {
+      display: block;
+      width: 100%;
+      height: 130px;
+      object-fit: cover;
+      background: #0d0d1a;
+    }
+
+    .card-body {
+      padding: 0.5rem 0.7rem 0.6rem;
+      text-align: center;
+    }
+
+    .card-body strong {
+      display: block;
+      font-size: 0.92rem;
+      font-weight: 700;
+      line-height: 1.25;
+    }
+
+    /* === Footer container === */
+    footer {
+      background: #1a1040;
+      border-top: 2px solid #2d1f6e;
+      box-shadow: inset 0 2px 12px rgba(0,0,0,0.4), 0 -2px 18px rgba(0,0,0,0.5);
+      text-align: center;
+      padding: 0.85rem 1rem;
+      font-size: 0.98rem;
+      color: var(--text-light);
+    }
+
+    footer a {
+      color: var(--secondary);
+      text-decoration: none;
+    }
+    footer a:hover { text-decoration: underline; }
+
+    /* === Help modal === */
+    .modal-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.75);
+      z-index: 100;
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+    }
+    .modal-overlay.open { display: flex; }
+
+    .modal {
+      background: #1a1040;
+      border: 2px solid #2d1f6e;
+      box-shadow: inset 0 0 24px rgba(0,0,0,0.35), 0 8px 40px rgba(0,0,0,0.7);
+      border-radius: 12px;
+      width: min(1100px, 94vw);
+      max-height: 88vh;
+      overflow-y: auto;
+      padding: 2rem 3rem 2rem;
+      position: relative;
+
+    }
+
+    .modal h2 {
+      font-size: 1.5rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      color: var(--primary);
+      letter-spacing: 0.05em;
+      margin-bottom: 1rem;
+
+    }
+
+    .modal h3 {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--secondary);
+      margin: 1.2rem 0 0.45rem;
+
+    }
+
+    .modal p {
+      font-size: 0.92rem;
+      line-height: 1.7;
+      color: #d0d0ee;
+      margin-bottom: 0.5rem;
+
+    }
+
+    .modal a {
+      color: var(--secondary);
+      text-decoration: none;
+    }
+    .modal a:hover { text-decoration: underline; }
+
+    .modal-close {
+      position: absolute;
+      top: 0.85rem;
+      right: 1rem;
+      background: none;
+      border: none;
+      color: var(--text-light);
+      font-size: 1.5rem;
+      cursor: pointer;
+      line-height: 1;
+    }
+    .modal-close:hover { color: var(--text); }
+
+    .combo-group {
+      background: rgba(255, 255, 255, 0.05);
+      border-left: 3px solid var(--primary);
+      border-radius: 4px;
+      padding: 0.5rem 0.75rem;
+      margin-bottom: 0.5rem;
+    }
+    .combo-group p {
+      margin: 0;
+      color: var(--accent);
+      font-size: 0.87rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="animated-bg"></div>
+  <div class="page">
+
+    <header>
+      <div class="header-titles">
+        <div class="header-top-row">
+          <span class="header-byline">Reactorcore's</span>
+          <button class="help-btn" id="helpBtn">How to use</button>
+        </div>
+        <h1>Text Generator Nexus</h1>
+        <p>Many curated generators for AI image prompts, writing ideas &amp; creative inspiration</p>
+      </div>
+    </header>
+
+    <main>
+      <div class="grid" id="grid"></div>
+    </main>
+
+    <footer>
+      Made by <strong>Reactorcore</strong> &mdash;
+      <a href="https://linktr.ee/reactorcore" target="_blank" rel="noopener">linktr.ee/reactorcore</a>
+    </footer>
+
+  </div>
+
+  <!-- Help modal -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Close">&times;</button>
+      <h2 id="modalTitle">How to Use</h2>
+
+      <p>
+        Create thousands or millions of unique text prompts for content ideas, writing, or AI image generation.
+        Each generator combines painstakingly curated word lists as wildcards — designed for maximum variety
+        with minimal nonsense — so every output is interesting and usable.
+      </p>
+
+      <h3>Basic Usage</h3>
+      <p>
+        Within each generator, toggle individual component lists on or off on the left side, choose how many lines you want, then
+        preview results on the right. When you're happy, download the <code>.txt</code> file or use Copy to Clipboard.
+        The previews are live examples only — they are <em>not</em> included in the downloaded file.
+      </p>
+      <p>
+        You can generate up to 9,999 entries per click. Spam the download button to accumulate hundreds of
+        thousands of unique entries — each click produces a freshly randomized batch.
+      </p>
+
+      <h3>Pro Tip — Combine Generators</h3>
+      <p>Layer generators together for richer, more evocative prompts. A great starting combo:</p>
+      <div class="combo-group">
+        <p>Artstyle, Mood, Filters, Light &nbsp;+&nbsp; Camera Pro Tricks</p>
+      </div>
+      <p>...plus any of the Locations generators:</p>
+      <div class="combo-group">
+        <p>Crazy Backgrounds &nbsp;/&nbsp; Human Made Places &nbsp;/&nbsp; Megastructures in Space &nbsp;/&nbsp; Natural Biome Zones &nbsp;/&nbsp; Space &amp; Exoplanets</p>
+      </div>
+      <p>
+        Then add your specific subject. Merge the resulting lists horizontally with
+        <a href="https://reactorcore.itch.io/verti-horiz-text-file-merger" target="_blank" rel="noopener">Verti-Horiz Text File Merger</a>,
+        then feed the mega prompt sheet into your favorite AI image generator.
+        Every image is likely to come out exceptionally cool.
+      </p>
+
+      <h3>More Tools</h3>
+      <p>
+        Check out all other software and web apps at
+        <a href="https://linktr.ee/reactorcore" target="_blank" rel="noopener">linktr.ee/reactorcore</a>
+        to automate, combine, or assist with AI image creation in bulk.
+      </p>
+    </div>
+  </div>
+
+  <script>
+    const generators = [
+      { name: "Ability Combat Power",               folder: "ability combat power" },
+      { name: "Artstyle, Mood, Filters, Light",     folder: "artstyle, mood, filters, light" },
+      { name: "Camera Pro Tricks",                  folder: "camera pro tricks" },
+      { name: "Container Transparent Filled",       folder: "container transparent filled" },
+      { name: "Corporate Branded Things",           folder: "corporate branded things" },
+      { name: "Crosshair Reticle",                  folder: "crosshair reticle" },
+      { name: "Doomsday Event",                     folder: "doomsday event" },
+      { name: "Epic Superweapon",                   folder: "epic superweapon" },
+      { name: "Food Yummies",                       folder: "food yummies" },
+      { name: "Genemon",                            folder: "genemon" },
+      { name: "Horrifying Abomination",             folder: "horrifying abomination" },
+      { name: "Locations: Crazy Backgrounds",       folder: "locations, crazy backgrounds" },
+      { name: "Locations: Human Made Places",       folder: "locations, human made built places" },
+      { name: "Locations: Megastructures in Space", folder: "locations, megastructures in space" },
+      { name: "Locations: Natural Biome Zones",     folder: "locations, natural biome zones" },
+      { name: "Locations: Space & Exoplanets",      folder: "locations, space and exoplanets" },
+      { name: "Loot Surprise",                      folder: "loot surprise" },
+      { name: "Mecha War Robot",                    folder: "mecha war robot" },
+      { name: "Particle Effect Texture",            folder: "particle effect texture" },
+      { name: "Reactor Machine",                    folder: "reactor machine" },
+      { name: "Structure Building Smash",           folder: "structure building smash" },
+      { name: "Symbols, Emblems, Logos",            folder: "symbols, emblems, logos" },
+      { name: "Texture Seamless Tiling",            folder: "texture seamless tiling" },
+      { name: "Umbrella Term Things",               folder: "umbrella term things" },
+      { name: "Vehicle Being Wrecked",              folder: "vehicle being wrecked" },
+      { name: "Warrior Scifi Badass",               folder: "warrior scifi badass" },
+      { name: "Weapon Ammo Types",                  folder: "weapon ammo types" },
+      { name: "Weapon Any Complex",                 folder: "weapon any complex" },
+      { name: "Weapon Grenade Device",              folder: "weapon grenade device" },
+      { name: "Weapon Guns Simple",                 folder: "weapon guns simple" },
+      { name: "Weapon Melee CQC",                   folder: "weapon melee cqc" },
+    ];
+
+    const grid = document.getElementById("grid");
+    generators.forEach(({ name, folder }) => {
+      const a = document.createElement("a");
+      a.href = `./${folder}/index.html`;
+      a.className = "card";
+
+      const img = document.createElement("img");
+      img.src = `./${folder}/cover.jpg`;
+      img.alt = name;
+      img.loading = "lazy";
+
+      const body = document.createElement("div");
+      body.className = "card-body";
+
+      const title = document.createElement("strong");
+      title.textContent = name;
+
+      body.appendChild(title);
+      a.appendChild(img);
+      a.appendChild(body);
+      grid.appendChild(a);
+    });
+
+    const overlay = document.getElementById("modalOverlay");
+    document.getElementById("helpBtn").addEventListener("click", () => overlay.classList.add("open"));
+    document.getElementById("modalClose").addEventListener("click", () => overlay.classList.remove("open"));
+    overlay.addEventListener("click", e => { if (e.target === overlay) overlay.classList.remove("open"); });
+    document.addEventListener("keydown", e => { if (e.key === "Escape") overlay.classList.remove("open"); });
+  </script>
+</body>
+</html>

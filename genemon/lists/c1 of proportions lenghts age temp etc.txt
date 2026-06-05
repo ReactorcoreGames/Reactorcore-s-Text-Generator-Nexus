@@ -1,0 +1,472 @@
+of small proportions__
+of thin proportions__
+of narrow proportions__
+of slender proportions__
+of lean proportions__
+of svelte proportions__
+of wiry proportions__
+of slight proportions__
+of slim proportions__
+of skinny proportions__
+of petite proportions__
+of dainty proportions__
+of delicate proportions__
+of miniature proportions__
+of minute proportions__
+of tiny proportions__
+of compact proportions__
+of shrunken proportions__
+of average proportions__
+of condensed proportions__
+of short proportions__
+of stubby proportions__
+of squat proportions__
+of stocky proportions__
+of chubby proportions__
+of plump proportions__
+of overweight proportions__
+of obese proportions__
+of huge proportions__
+of massive proportions__
+of giant proportions__
+of gigantic proportions__
+of colossal proportions__
+of titanic proportions__
+of mountainous proportions__
+of blocky proportions__
+of elongated form__
+of compact form__
+of expanded form__
+of compressed form__
+of tapered shape__
+of bulbous shape__
+of conical shape__
+of spherical shape__
+of cubical shape__
+of cylindrical shape__
+of flattened shape__
+of distorted shape__
+of warped shape__
+of exaggerated features__
+of miniature size__
+of oversized size__
+of fragile proportions__
+of sturdy proportions__
+of slender profile__
+of stout profile__
+of graceful lines__
+of angular lines__
+of curved lines__
+of sinuous lines__
+of streamlined design__
+of blocky design__
+of ornate details__
+of minimalist design__
+of abstract design__
+of geometric patterns__
+of organic forms__
+of symmetrical design__
+of asymmetrical design__
+of balanced proportions__
+of unbalanced proportions__
+of top-heavy design__
+of bottom-heavy design__
+of elongated handle__
+of short handle__
+of wide base__
+of narrow base__
+of tall stem__
+of short stem__
+of thin neck__
+of thick neck__
+of large opening__
+of small opening__
+of deep cavity__
+of shallow cavity__
+of smooth surface__
+of textured surface__
+of polished finish__
+of rough finish__
+of layered design__
+of multi-part construction__
+of modular design__
+of integrated components__
+of exposed mechanisms__
+of concealed mechanisms__
+of transparent sections__
+of opaque sections__
+of reflective surface__
+of matte surface__
+of iridescent sheen__
+of metallic finish__
+of wooden texture__
+of stone texture__
+of fabric texture__
+of leather texture__
+of glass texture__
+of ceramic texture__
+of porcelain finish__
+of crystalline structure__
+of cellular design__
+of honeycomb pattern__
+of fractal pattern__
+of repeating motif__
+of spiral design__
+of concentric circles__
+of radiating lines__
+of radial symmetry__
+of bilateral symmetry__
+of fragmented design__
+of mosaic pattern__
+of patchwork design__
+of distorted perspective__
+of forced perspective__
+of optical illusion__
+of kinetic element__
+of static element__
+of movable parts__
+of fixed parts__
+of complex geometry__
+of simple geometry__
+of exaggerated scale__
+of diminutive scale__
+of monumental scale__
+of gravity-defying__
+of weightless appearance__
+of heavy appearance__
+of buoyant design__
+of sinkable design__
+of streamlined form__
+of air-resistant__
+of water-resistant__
+of flexible form__
+of rigid structure__
+of hollow core__
+of solid core__
+of segmented form__
+of articulated joints__
+of hinged design__
+of sliding parts__
+of telescopic design__
+of nested design__
+of multi-functional form__
+of single-purpose form__
+of integrated controls__
+of hidden controls__
+of exposed controls__
+of ergonomic design__
+of awkward design__
+of functional form__
+of decorative form__
+of symbolic representation__
+of abstract representation__
+of realistic representation__
+of cartoonish design__
+of stylized representation__
+of flattened profile__
+of volumetric form__
+of volumetric displacement__
+of distorted curvature__
+of smooth curves__
+of sharp angles__
+of blunt edges__
+of pointed edges__
+of rounded corners__
+of inset details__
+of raised details__
+of recessed details__
+of flush surface__
+of protruding elements__
+of inward-curving__
+of outward-bulging__
+of concave shape__
+of convex shape__
+of irregular shape__
+of perfectly regular__
+of chaotic arrangement__
+of organized arrangement__
+of grid pattern__
+of random pattern__
+of biomorphic form__
+of zoomorphic form__
+of anthropomorphic features__
+of robotic elements__
+of mechanical components__
+of electronic components__
+of glowing elements__
+of layered transparency__
+of multiple reflections__
+of distorted reflections__
+of warped perspective__
+of elongated shadow__
+of short shadow__
+of dramatic lighting__
+of subtle lighting__
+of gradient colors__
+of monochrome design__
+of vibrant colors__
+of muted colors__
+of contrasting colors__
+of complementary colors__
+of patterned surface__
+of embossed details__
+of debossed details__
+of sculpted details__
+of cast form__
+of forged form__
+of carved form__
+of woven texture__
+of knitted texture__
+of pleated texture__
+of folded texture__
+of stretched form__
+of compressed layers__
+of stacked layers__
+of interconnected parts__
+of separate components__
+of floating elements__
+of balanced composition__
+of unbalanced composition__
+of dynamic composition__
+of static composition__
+of fragmented silhouette__
+of integrated whole__
+offbeat__
+offensive__
+official__
+offhanded__
+officious__
+of opaque transparency__
+of translucent transparency__
+of transparent transparency__
+of clear transparency__
+of frosted transparency__
+of light weight__
+of moderate weight__
+of heavy weight__
+of massive weight__
+of weightless weight__
+of cramped volume (space)__
+of compact volume (space)__
+of spacious volume (space)__
+of vast volume (space)__
+of infinite volume (space)__
+of feather-light weight (heaviness)__
+of light weight (heaviness)__
+of moderate weight (heaviness)__
+of heavy weight (heaviness)__
+of burdensome weight (heaviness)__
+of quiet volume__
+of soft volume__
+of moderate volume__
+of loud volume__
+of deafening volume__
+of new age (perception)__
+of aged age (perception)__
+of worn age (perception)__
+of antique age (perception)__
+of timeless age (perception)__
+of young age__
+of middle-aged age__
+of old age__
+of ancient age__
+of timeless age__
+of horizontal angles__
+of vertical angles__
+of diagonal angles__
+of tilted angles__
+of skewed angles__
+of dim brightness__
+of soft brightness__
+of bright brightness__
+of intense brightness__
+of blinding brightness__
+of pale brightness (color)__
+of soft brightness (color)__
+of vibrant brightness (color)__
+of intense brightness (color)__
+of neon brightness (color)__
+of blurry clarity__
+of hazy clarity__
+of clear clarity__
+of sharp clarity__
+of crystal-clear clarity__
+of dirty cleanliness__
+of messy cleanliness__
+of clean cleanliness__
+of spotless cleanliness__
+of pristine cleanliness__
+of dull color saturation__
+of muted color saturation__
+of vibrant color saturation__
+of saturated color saturation__
+of radiant color saturation__
+of simple complexity__
+of straightforward complexity__
+of moderate complexity__
+of intricate complexity__
+of complex complexity__
+of plain complexity (object detail)__
+of simple complexity (object detail)__
+of ornate complexity (object detail)__
+of intricate complexity (object detail)__
+of detailed complexity (object detail)__
+of shallow depth__
+of moderate depth__
+of deep depth__
+of profound depth__
+of endless depth__
+of near distance__
+of moderate distance__
+of far distance__
+of distant distance__
+of infinite distance__
+of fleeting duration__
+of brief duration__
+of prolonged duration__
+of lasting duration__
+of eternal duration__
+of calm emotion__
+of neutral emotion__
+of strong emotion__
+of intense emotion__
+of overwhelming emotion__
+of coarse fineness__
+of simple fineness__
+of refined fineness__
+of detailed fineness__
+of exquisite fineness__
+of tiny height__
+of short height__
+of average height__
+of tall height__
+of enormous height__
+of minuscule height (vertical)__
+of average height (vertical)__
+of towering height (vertical)__
+of lofty height (vertical)__
+of colossal height (vertical)__
+of faint intensity__
+of mild intensity__
+of moderate intensity__
+of strong intensity__
+of overwhelming intensity__
+of still motion__
+of slow motion__
+of steady motion__
+of flowing motion__
+of erratic motion__
+of fluid motion (type)__
+of jerky motion (type)__
+of graceful motion (type)__
+of chaotic motion (type)__
+of swift motion (type)__
+of sluggish movement speed__
+of gradual movement speed__
+of steady movement speed__
+of brisk movement speed__
+of swift movement speed__
+of rough precision__
+of approximate precision__
+of accurate precision__
+of exact precision__
+of meticulous precision__
+of immediate proximity__
+of nearby proximity__
+of distant proximity__
+of remote proximity__
+of faraway proximity__
+of few quantity__
+of some quantity__
+of many quantity__
+of countless quantity__
+of infinite quantity__
+of dim quantity of light__
+of soft quantity of light__
+of bright quantity of light__
+of harsh quantity of light__
+of radiant quantity of light__
+of sporadic rhythm__
+of steady rhythm__
+of rhythmic rhythm__
+of erratic rhythm__
+of consistent rhythm__
+of round shape__
+of square shape__
+of triangular shape__
+of abstract shape__
+of plain simplicity vs. extravagance__
+of modest simplicity vs. extravagance__
+of elaborate simplicity vs. extravagance__
+of extravagant simplicity vs. extravagance__
+of opulent simplicity vs. extravagance__
+of tiny size__
+of small size__
+of medium size__
+of large size__
+of gigantic size__
+of compact size (relative)__
+of average size (relative)__
+of large size (relative)__
+of massive size (relative)__
+of gigantic size (relative)__
+of tiny__
+of small__
+of medium__
+of large__
+of huge__
+of low sound pitch__
+of moderate sound pitch__
+of high sound pitch__
+of shrill sound pitch__
+of bass-heavy sound pitch__
+of slow speed__
+of moderate speed__
+of fast speed__
+of rapid speed__
+of lightning-fast speed__
+of creeping speed (object)__
+of slow speed (object)__
+of moderate speed (object)__
+of swift speed (object)__
+of fast-paced speed (object)__
+of solid state__
+of liquid state__
+of gaseous state__
+of frozen state__
+of fluid state__
+of flat surface__
+of bumpy surface__
+of uneven surface__
+of jagged surface__
+of contoured surface__
+of cold temperature__
+of cool temperature__
+of warm temperature__
+of hot temperature__
+of scorching temperature__
+of cool temperature (emotion)__
+of neutral temperature (emotion)__
+of warm temperature (emotion)__
+of heated temperature (emotion)__
+of fiery temperature (emotion)__
+of smooth texture__
+of soft texture__
+of rough texture__
+of bumpy texture__
+of jagged texture__
+of soft texture (fabric)__
+of rough texture (fabric)__
+of silky texture (fabric)__
+of velvety texture (fabric)__
+of gritty texture (fabric)__
+of thin thickness__
+of moderate thickness__
+of thick thickness__
+of dense thickness__
+of solid thickness__
+of brief time length__
+of short time length__
+of moderate time length__
+of prolonged time length__
+of endless time length__

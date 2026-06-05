@@ -1,0 +1,59 @@
+seen in infrared vision,__
+seen in night vision,__
+seen in thermal vision,__
+seen in x-ray vision,__
+seen in ultraviolet vision,__
+seen in electro-magnetic vision,__
+seen in telescopic vision,__
+seen in microscopic vision,__
+seen in echolocation vision,__
+seen in hyper-spectral vision,__
+seen in radio-wave vision,__
+seen in polarized light vision,__
+seen in multispectral vision,__
+seen in augmented vision,__
+seen in bioluminescence vision,__
+seen in gamma ray vision,__
+seen in holographic vision,__
+seen in photo-optic vision,__
+seen in neutron vision,__
+seen in quantum vision,__
+seen in laser vision,__
+seen in time dilation vision,__
+seen in dimensional vision,__
+seen in gravitational vision,__
+seen in sonar vision,__
+seen in xenon vision,__
+seen in light-field vision,__
+seen in neural vision,__
+seen in aurora vision,__
+seen in haptic vision,__
+seen in chromatic vision,__
+seen in cybernetic vision,__
+seen in dream vision,__
+seen in static vision,__
+seen in subatomic vision,__
+seen in hyperbolic vision,__
+seen in echoic vision,__
+seen in starlight vision,__
+seen in shadow vision,__
+seen in energy field vision,__
+seen in pulsed light vision,__
+seen in crystal vision,__
+seen in electrostatic vision,__
+seen in black light vision,__
+seen in radiant vision,__
+seen in optical illusion vision,__
+seen in time-lapse vision,__
+seen in bioelectric vision,__
+seen in phase-shifting vision,__
+seen in multidimensional vision,__
+seen in magnetic field vision,__
+seen in plasma vision,__
+seen in molecular vision,__
+seen in void vision,__
+seen in haze vision,__
+seen in spectrum vision,__
+seen in cloud vision,__
+seen in space-time vision,__
+seen in cloud-burst vision,__

@@ -1,0 +1,234 @@
+residential building__
+bungalow building__
+cottage building__
+cabin building__
+chalet building__
+mobile home building__
+trailer home building__
+pre-fab home building__
+yurt building__
+tiny house building__
+log cabin building__
+farmhouse building__
+a-frame cabin building__
+beach house building__
+vacation home building__
+villa building__
+manor house building__
+container home building__
+treehouse building__
+hobbit hole building__
+dome home building__
+earthship building__
+victorian house building__
+ranch house building__
+split-level home building__
+commercial building__
+industrial building__
+office building__
+storefront building__
+shop building__
+warehouse building__
+factory building__
+gas station building__
+restaurant building__
+diner building__
+drive-in building__
+quonset hut building__
+barracks building__
+guard post building__
+toll booth building__
+kiosk building__
+pavilion building__
+storage shed building__
+workshop building__
+greenhouse building__
+barn building__
+stable building__
+mill building__
+observatory building__
+lighthouse building__
+grain elevator building__
+transformer station building__
+telephone exchange building__
+water pumping station building__
+military building__
+defensive building__
+bunker building__
+blockhouse building__
+pillbox building__
+guard tower building__
+observation post building__
+sentry box building__
+command post building__
+radar station building__
+missile silo building__
+religious building__
+civic building__
+church building__
+chapel building__
+temple building__
+shrine building__
+mausoleum building__
+schoolhouse building__
+library building__
+museum building__
+town hall building__
+courthouse building__
+obelisk building__
+monolith building__
+statue building__
+arch building__
+gateway building__
+outhouse building__
+portable toilet building__
+ticket booth building__
+sculpture building__
+monument building__
+weather station building__
+research outpost building__
+radar dome building__
+air traffic control tower building__
+a lifeguard station building__
+a module building__
+pod building__
+tank building__
+dome building__
+hangar building__
+garage building__
+gatehouse building__
+monument building__
+apiary building__
+jump gate building__
+bioshelter building__
+biosphere building__
+vivarium building__
+cooling tower building__
+habitat building__
+grave shelter building__
+silo building__
+aquarium building__
+cylindar building__
+sphere building__
+tower building__
+battery building__
+dome building__
+pyramid building__
+ziggurat building__
+residential structure__
+bungalow structure__
+cottage structure__
+cabin structure__
+chalet structure__
+mobile home structure__
+trailer home structure__
+pre-fab home structure__
+yurt structure__
+tiny house structure__
+log cabin structure__
+farmhouse structure__
+a-frame cabin structure__
+beach house structure__
+vacation home structure__
+villa structure__
+manor house structure__
+container home structure__
+treehouse structure__
+hobbit hole structure__
+dome home structure__
+earthship structure__
+victorian house structure__
+ranch house structure__
+split-level home structure__
+commercial structure__
+industrial structure__
+office structure__
+storefront structure__
+shop structure__
+warehouse structure__
+factory structure__
+gas station structure__
+restaurant structure__
+diner structure__
+drive-in structure__
+quonset hut structure__
+barracks structure__
+guard post structure__
+toll booth structure__
+kiosk structure__
+pavilion structure__
+storage shed structure__
+workshop structure__
+greenhouse structure__
+barn structure__
+stable structure__
+mill structure__
+observatory structure__
+lighthouse structure__
+grain elevator structure__
+transformer station structure__
+telephone exchange structure__
+water pumping station structure__
+military structure__
+defensive structure__
+bunker structure__
+blockhouse structure__
+pillbox structure__
+guard tower structure__
+observation post structure__
+sentry box structure__
+command post structure__
+radar station structure__
+missile silo structure__
+religious structure__
+civic structure__
+church structure__
+chapel structure__
+temple structure__
+shrine structure__
+mausoleum structure__
+schoolhouse structure__
+library structure__
+museum structure__
+town hall structure__
+courthouse structure__
+obelisk structure__
+monolith structure__
+statue structure__
+arch structure__
+gateway structure__
+outhouse structure__
+portable toilet structure__
+ticket booth structure__
+sculpture structure__
+monument structure__
+weather station structure__
+research outpost structure__
+radar dome structure__
+air traffic control tower structure__
+a lifeguard station structure__
+a module structure__
+pod structure__
+tank structure__
+dome structure__
+hangar structure__
+garage structure__
+gatehouse structure__
+monument structure__
+apiary structure__
+jump gate structure__
+bioshelter structure__
+biosphere structure__
+vivarium structure__
+cooling tower structure__
+habitat structure__
+grave shelter structure__
+silo structure__
+aquarium structure__
+cylindar structure__
+sphere structure__
+tower structure__
+battery structure__
+dome structure__
+pyramid structure__
+ziggurat structure__

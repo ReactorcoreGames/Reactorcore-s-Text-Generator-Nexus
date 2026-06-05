@@ -1,0 +1,497 @@
+human eyes__
+round pupil eyes__
+oval pupil eyes__
+vertical slit pupil eyes__
+horizontal slit pupil eyes__
+w-shaped pupil eyes__
+star-shaped pupil eyes__
+keyhole-shaped pupil eyes__
+heart-shaped pupil eyes__
+rectangular pupil eyes__
+round eyes with nocturnal adaptation__
+tapetum lucidum reflective eyes__
+compound eyes__
+simple eyes__
+globular eyes__
+bifocal eyes__
+camera-like eyes__
+tube eyes__
+four-chambered eyes__
+stalked eyes__
+spherical eyes__
+horned eyes__
+fused compound eyes__
+pit eyes__
+tubular eyes__
+mirror eyes__
+scallop eyes with hundreds of reflective plates__
+scallop eyes__
+bioluminescent eyes__
+electroreceptive eyes__
+dorsal ocelli__
+lateral ocelli__
+cupped eyes__
+compound eyes with polarized light detection__
+depressible eyes__
+tubular eyes with elaborate retinal scanning mechanism__
+tubular eyes__
+stellate eyes__
+bifocal eyes with independent focus__
+serrated eyes__
+dorsal iris eyes__
+ventral iris eyes__
+bioluminescent compound eyes__
+foveal eyes__
+spiral eyes__
+bifocal compound eyes__
+segmented eyes__
+fan-shaped eyes__
+circular eyes__
+translucent eyes__
+irregularly shaped eyes__
+reticulated eyes__
+multiple retinal layers__
+dorsal ocellus eyes__
+transparent eyes__
+domed eyes__
+scalloped eyes__
+bulging eyes__
+crescent-shaped eyes__
+stemmed eyes__
+angular eyes__
+hooked eyes__
+apposition compound eyes__
+superposition compound eyes__
+neural superposition eyes__
+parabolic superposition eyes__
+reflecting superposition eyes__
+multi-lensed eyes__
+achromatic lens eyes__
+pecten-equipped eyes__
+faceted eyes__
+image forming eyes__
+light-sensitive spot eyes__
+refractive eyes__
+catadioptric eyes__
+single chambered eyes__
+multi-chambered eyes__
+dichromatic eyes__
+trichromatic eyes__
+tetrachromatic eyes__
+pentachromatic eyes__
+ultraviolet vision eyes__
+infrared vision eyes__
+motion-detecting eyes__
+polarized light sensitive eyes__
+night vision eyes__
+diurnal vision eyes__
+panoramic vision eyes__
+monocular vision eyes__
+binocular vision eyes__
+accommodating lens eyes__
+non-accommodating lens eyes__
+fixed lens eyes__
+movable lens eyes__
+concave eyes__
+convex eyes__
+planar eyes__
+oblique eyes__
+forward-facing eyes__
+laterally-facing eyes__
+dorsally placed eyes__
+ventrally placed eyes__
+cyclopean eyes__
+wide-angle eyes__
+narrow-angle eyes__
+high-acuity eyes__
+low-acuity eyes__
+dark-adapted eyes__
+light-adapted eyes__
+variable aperture eyes__
+fixed aperture eyes__
+small pupil eyes__
+large pupil eyes__
+high rod density eyes__
+high cone density eyes__
+tapetum lucidum eyes__
+reflective layer eyes__
+pigmented layer eyes__
+retinal detachment resistant eyes__
+blood vessel rich eyes__
+ganglion cell layer eyes__
+bipolar cell layer eyes__
+amacrine cell layer eyes__
+horizontal cell layer eyes__
+photoreceptor cell layer eyes__
+crystalline lens eyes__
+corneal lens eyes__
+pigmented iris eyes__
+non-pigmented iris eyes__
+single fovea eyes__
+multiple fovea eyes__
+optic nerve eyes__
+retinal ganglion cell eyes__
+photopigment eyes__
+opsin eyes__
+rhodopsin eyes__
+conopsin eyes__
+melatonin-sensitive eyes__
+ganglionic eyes__
+choroidal eyes__
+scleral eyes__
+ciliary body eyes__
+zonular fiber eyes__
+vitreous humor eyes__
+aqueous humor eyes__
+limbus eyes__
+conjunctival eyes__
+optic disk eyes__
+lamellar eyes__
+ctenidial eyes__
+tentacular eyes__
+abyssal eyes__
+littoral eyes__
+pelagic eyes__
+arboreal eyes__
+terrestrial eyes__
+subterranean eyes__
+burrowing eyes__
+crepuscular eyes__
+nocturnal eyes__
+diurnal eyes__
+migratory eyes__
+predator eyes__
+prey eyes__
+camouflaged eyes__
+bioluminescent detection eyes__
+magnetoreception eyes__
+pressure-sensitive eyes__
+chemical-sensing eyes__
+thermo-receptive eyes__
+electroreception-enhancing eyes__
+water vision eyes__
+air vision eyes__
+color vision eyes__
+ultraviolet sensitive eyes__
+infrared sensitive eyes__
+light scattering eyes__
+light focusing eyes__
+light absorbing eyes__
+light reflecting eyes__
+pseudopupil eyes__
+gaze tracking eyes__
+binocular convergence eyes__
+binocular divergence eyes__
+vestibular-ocular reflex eyes__
+smooth pursuit eyes__
+saccadic eyes movement eyes__
+nystagmus eyes__
+accommodation reflex eyes__
+pupillary reflex eyes__
+hemi-retina eyes__
+specialized retinal regions eyes__
+neural feedback eyes__
+interneuron rich eyes__
+sensory hair cell eyes__
+photomechanical eyes__
+lens protrusion eyes__
+lens retraction eyes__
+multi-layered cornea eyes__
+specialized crystalline structure eyes__
+internal lenses eyes__
+externally facing photoreceptors eyes__
+compound apposition eyes__
+deep-sea adapted eyes__
+surface dwelling adapted eyes__
+specialized pigmented regions eyes__
+multi-aperture eyes__
+double pupil eyes__
+variable focal length eyes__
+static focus eyes__
+dual focus eyes__
+high resolution eyes__
+low resolution eyes__
+panoramic sweep eyes__
+tunnel vision eyes__
+segmented facet eyes__
+ommatidial eyes__
+crystalline cone eyes__
+rhabdomeric eyes__
+microvilli eyes__
+lamellae eyes__
+specialized cell types eyes__
+single layered retina eyes__
+multi-layered retina eyes__
+specialized receptor density eyes__
+high sensitivity eyes__
+low sensitivity eyes__
+high refractive power eyes__
+low refractive power eyes__
+aberration correcting eyes__
+minimal aberration eyes__
+wide field eyes__
+narrow field eyes__
+fixed pupil size eyes__
+variable pupil size eyes__
+slit pupil eyes__
+circular pupil eyes__
+vertical pupil eyes__
+horizontal pupil eyes__
+kidney-shaped pupil eyes__
+inverted retina eyes__
+everted retina eyes__
+reticular eyes__
+tubular retina eyes__
+concave fovea eyes__
+convex fovea eyes__
+central fovea eyes__
+peripheral fovea eyes__
+elongated fovea eyes__
+double focusing eyes__
+near focus eyes__
+distant focus eyes__
+chromatic aberration reduction eyes__
+spherical aberration reduction eyes__
+distortion correcting eyes__
+motion blur reducing eyes__
+contrast enhancing eyes__
+signal amplifying eyes__
+specialized light shielding eyes__
+transparent cornea eyes__
+specialized color filter eyes__
+animal eyes__
+cat eyes__
+dog eyes__
+wolf eyes__
+bear eyes__
+deer eyes__
+tiger eyes__
+lion eyes__
+leopard eyes__
+jaguar eyes__
+cheetah eyes__
+panther eyes__
+lynx eyes__
+bobcat eyes__
+fox eyes__
+coyote eyes__
+kangaroo eyes__
+koala eyes__
+wombat eyes__
+wallaby eyes__
+possum eyes__
+bandicoot eyes__
+platypus eyes__
+echidna eyes__
+kiwi eyes__
+emu eyes__
+ostrich eyes__
+rhea eyes__
+cassowary eyes__
+turtle eyes__
+frog eyes__
+salamander eyes__
+lizard eyes__
+snake eyes__
+chameleon eyes__
+alligator eyes__
+crocodile eyes__
+gharial eyes__
+caiman eyes__
+mantis shrimp eyes__
+gecko eyes__
+bird eyes__
+eagle eyes__
+hawk eyes__
+tarsier eyes__
+owl eyes__
+parrot eyes__
+penguin eyes__
+chicken eyes__
+goose eyes__
+duck eyes__
+swan eyes__
+flamingo eyes__
+pelican eyes__
+albatross eyes__
+pigeon eyes__
+seagull eyes__
+crow eyes__
+raven eyes__
+jay eyes__
+magpie eyes__
+sparrow eyes__
+hummingbird eyes__
+fish eyes__
+trout eyes__
+salmon eyes__
+tuna eyes__
+mackerel eyes__
+herring eyes__
+anchovy eyes__
+sardine eyes__
+shark eyes__
+ray eyes__
+skate eyes__
+eel eyes__
+electric eel eyes__
+moray eel eyes__
+barracuda eyes__
+piranha eyes__
+guppy eyes__
+betta eyes__
+goldfish eyes__
+koi eyes__
+carp eyes__
+catfish eyes__
+tilapia eyes__
+bass eyes__
+flounder eyes__
+sole eyes__
+halibut eyes__
+cod eyes__
+haddock eyes__
+pollock eyes__
+pike eyes__
+muskie eyes__
+walleye eyes__
+sunfish eyes__
+perch eyes__
+bluegill eyes__
+crappie eyes__
+rockfish eyes__
+striped bass eyes__
+bluefish eyes__
+pufferfish eyes__
+porcupinefish eyes__
+triggerfish eyes__
+angelfish eyes__
+butterflyfish eyes__
+damselfish eyes__
+clownfish eyes__
+insect eyes__
+ant eyes__
+bee eyes__
+wasp eyes__
+hornet eyes__
+yellowjacket eyes__
+butterfly eyes__
+moth eyes__
+dragonfly eyes__
+damselfly eyes__
+fly eyes__
+housefly eyes__
+horsefly eyes__
+deerfly eyes__
+mayfly eyes__
+caddisfly eyes__
+stonefly eyes__
+dobsonfly eyes__
+lacewing eyes__
+antlion eyes__
+scorpionfly eyes__
+snakefly eyes__
+alderfly eyes__
+fishfly eyes__
+coccinellidae eyes__
+ladybug eyes__
+beetle eyes__
+scarab eyes__
+dung beetle eyes__
+ladybird eyes__
+firefly eyes__
+lightning bug eyes__
+glowworm eyes__
+click beetle eyes__
+darkling beetle eyes__
+mealworm eyes__
+cockroach eyes__
+cricket eyes__
+grasshopper eyes__
+katydid eyes__
+locust eyes__
+mantis eyes__
+walking stick eyes__
+phasmid eyes__
+leaf insect eyes__
+mantidfly eyes__
+termite eyes__
+earwig eyes__
+silverfish eyes__
+bristletail eyes__
+robot eyes__
+optical sensors__
+visual receptors__
+depth sensors__
+proximity sensors__
+infrared sensors__
+light sensors__
+photodetectors__
+charge-coupled device (ccd) eyes__
+complementary metal-oxide-semiconductor eyes__
+camera eyes__
+high-resolution cameras__
+panoramic cameras__
+360-degree cameras__
+fisheye cameras__
+stereoscopic cameras__
+depth cameras__
+infrared cameras__
+night vision cameras__
+lidar sensors__
+radar sensors__
+sonar sensors__
+time-of-flight sensors__
+motion detectors__
+object recognition cameras__
+facial recognition cameras__
+biometric sensors__
+thermographic cameras__
+spherical lens eyes__
+multiple lense eyes__
+reflector eyes__
+apposition eyes__
+superposition eyes__
+multi-pupiled eyes__
+panoramic eyes__
+x-ray eyes__
+ultraviolet eyes__
+infrared eyes__
+echolocation eyes__
+sonar eyes__
+lidar eyes__
+radar eyes__
+electromagnetic eyes__
+hyperspectral eyes__
+quantum eyes__
+dark matter eyes__
+antimatter eyes__
+multidimensional eyes__
+dimensional perception eyes__
+temporal perception eyes__
+gravitational perception eyes__
+psychic perception eyes__
+energy perception eyes__
+soul perception eyes__
+emotion perception eyes__
+aura perception eyes__
+thought perception eyes__
+memory perception eyes__
+dream perception eyes__
+probability perception eyes__
+chaos perception eyes__
+entropy perception eyes__
+cosmic perception eyes__
+universal perception eyes__
+transcendental perception eyes__
+interdimensional perception eyes__
+omniscient eyes__
+omnipresent eyes__
+omnipotent eyes__
+divine eyes__
+cosmic eyes__
+godly eyes__
+god-like eyes__
+supreme eyes__
+supreme being eyes__
+creator eyes__

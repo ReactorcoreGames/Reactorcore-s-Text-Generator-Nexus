@@ -1,0 +1,5 @@
+and is equipped with a ultralight-class__
+and is equipped with a light-class__
+and is equipped with a medium-class__
+and is equipped with a heavy-class__
+and is equipped with a superheavy-class__

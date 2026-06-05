@@ -1,0 +1,238 @@
+animal__
+bug__
+mammal__
+reptile__
+turtle__
+tortoise__
+beetle__
+seahorse__
+leviathan animal__
+snake__
+monster__
+insect__
+aphid__
+fish__
+bird__
+canid__
+felinid__
+amphibian__
+arachnid__
+avian__
+beast__
+beastie__
+cephalopod__
+chimera__
+worm__
+crawler__
+critter__
+creature__
+fauna__
+feline__
+fowl__
+insectoid__
+rodent__
+serpent__
+vermin__
+aquatic animal__
+carnivore animal__
+canine__
+dinosaur__
+dragon__
+wyvern__
+wyrm__
+drake__
+salamander__
+newt__
+lizard__
+equine__
+exotic animal__
+feral animal__
+furry animal__
+hybrid animal__
+invertebrate__
+marsupial__
+mythical animal__
+omnivore animal__
+pack animal__
+predator animal__
+primordial animal__
+primate__
+amoeba__
+shellfish__
+swarm animal__
+undead animal__
+ursine animal__
+vertebrate animal__
+wild animal__
+wildlife__
+crustacean__
+microbe__
+plankton__
+parasite creature__
+larva__
+herd animal__
+pod animal__
+flock animal__
+hive animal__
+nest animal__
+burrower animal__
+grazer animal__
+scavenger animal__
+migratory animal__
+nocturnal animal__
+diurnal animal__
+endangered animal__
+extinct animal__
+domesticated animal__
+tame animal__
+game animal__
+livestock animal__
+pest animal__
+pollinator animal__
+prey animal__
+carrion animal__
+biped animal__
+quadruped animal__
+arboreal animal__
+cetacean animal__
+terrestrial animal__
+fossorial animal__
+aerial animal__
+pelagic animal__
+benthic animal__
+limbless animal__
+venomous animal__
+poisonous animal__
+camouflaged animal__
+symbiotic animal__
+commensal animal__
+parasitic animal__
+mutualistic animal__
+endemic animal__
+invasive animal__
+keystone animal__
+apex animal__
+megafauna animal__
+microfauna animal__
+detritivore animal__
+herbivore animal__
+abomination__
+animals__
+bugs__
+mammals__
+reptiles__
+turtles__
+tortoises__
+beetles__
+seahorses__
+leviathan animals__
+snakes__
+monsters__
+insects__
+aphids__
+fishs__
+birds__
+canids__
+felinids__
+amphibians__
+arachnids__
+avians__
+beasts__
+beasties__
+cephalopods__
+chimeras__
+worms__
+crawlers__
+critters__
+creatures__
+faunas__
+felines__
+fowls__
+insectoids__
+rodents__
+serpents__
+vermins__
+aquatic animals__
+carnivore animals__
+canines__
+dinosaurs__
+dragons__
+wyverns__
+wyrms__
+drakes__
+salamanders__
+newts__
+lizards__
+equines__
+exotic animals__
+feral animals__
+furry animals__
+hybrid animals__
+invertebrates__
+marsupials__
+mythical animals__
+omnivore animals__
+pack animals__
+predator animals__
+primordial animals__
+primates__
+amoebas__
+shellfishs__
+swarm animals__
+undead animals__
+ursine animals__
+vertebrate animals__
+wild animals__
+wildlifes__
+crustaceans__
+microbes__
+planktons__
+parasite creatures__
+larvas__
+herd animals__
+pod animals__
+flock animals__
+hive animals__
+nest animals__
+burrower animals__
+grazer animals__
+scavenger animals__
+migratory animals__
+nocturnal animals__
+diurnal animals__
+endangered animals__
+extinct animals__
+domesticated animals__
+tame animals__
+game animals__
+livestock animals__
+pest animals__
+pollinator animals__
+prey animals__
+carrion animals__
+biped animals__
+quadruped animals__
+arboreal animals__
+cetacean animals__
+terrestrial animals__
+fossorial animals__
+aerial animals__
+pelagic animals__
+benthic animals__
+limbless animals__
+venomous animals__
+poisonous animals__
+camouflaged animals__
+symbiotic animals__
+commensal animals__
+parasitic animals__
+mutualistic animals__
+endemic animals__
+invasive animals__
+keystone animals__
+apex animals__
+megafauna animals__
+microfauna animals__
+detritivore animals__
+herbivore animals__
+abominations__

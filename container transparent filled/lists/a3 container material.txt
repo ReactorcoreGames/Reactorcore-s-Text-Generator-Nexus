@@ -1,0 +1,1039 @@
+plexiglass__
+plastic__
+glass__
+solid material__
+plaster__
+gypsum board__
+cement__
+ceramic tile__
+terrazzo__
+carpet__
+wallpaper__
+paint__
+wood__
+adobe__
+brick__
+glass brick__
+terra cotta__
+cinder block__
+stone__
+urbanite__
+rebar__
+wire rope__
+copper__
+timber__
+dimensional lumber__
+plywood__
+shiplap__
+oriented strand board__
+parallel strand lumber__
+glue-laminate__
+plastic laminate__
+aluminum__
+asphalt__
+concrete__
+hemp__
+rammed earth__
+mud__
+sand__
+asbestos__
+glass wool__
+glass fiber__
+polyurethane__
+polystyrene__
+styrofoam__
+clay__
+paper__
+gravel__
+aluminium foil__
+bopet__
+bubble wrap__
+cellophane__
+corrugated fiberboard__
+corrugated plastic__
+cushioning__
+foam peanut__
+hot-melt adhesive__
+kraft paper__
+linear low-density polyethylene__
+liquid packaging board__
+low-density polyethylene__
+metallised film__
+modified atmosphere__
+molded pulp__
+nonwoven fabric__
+paperboard__
+plastic film__
+plastic wrap__
+polyester__
+polyethylene__
+polypropylene__
+shrinkwrap__
+tinplate__
+velostat__
+alabaster__
+barre granite__
+cold porcelain__
+equilibrium gel__
+faux bois__
+ferrocement__
+fimo__
+granite__
+hepatizon__
+ivory__
+kato polyclay__
+latex__
+limestone__
+marble__
+metal clay__
+microcrystalline wax__
+milliput__
+modelling clay__
+pagodite__
+papier-mâché__
+plasticine__
+plastilina__
+play-doh__
+polymer clay__
+roman concrete__
+rtv silicone__
+salt ceramic__
+salt dough__
+sculpey__
+silicone rubber__
+soapstone__
+stone sculpture__
+sugru__
+terracotta__
+tuckahoe marble__
+vegetable ivory__
+wax carving__
+weathering steel__
+westchester marble__
+aberdeen granite__
+acorn__
+acrylic__
+actinium__
+actinolite__
+adamant__
+adamite__
+aegerine__
+aertex__
+afghanite__
+agardite__
+agate__
+air__
+airdura__
+airguard__
+ajoite__
+albite__
+alcohol__
+alexandrite__
+almandine__
+aluminium__
+alunite__
+amazonite__
+amber__
+ambrosia__
+americium__
+amethyst__
+ametrine__
+ammolite__
+amniotic fluid__
+amorphous carbon__
+analcime__
+anatase__
+ancaster stone__
+andalusite__
+andesine__
+andradite__
+anglesite__
+angora__
+anhydrite__
+ankerite__
+annabergite__
+anorthosite__
+anthophyllite__
+antibiotics__
+antigorite__
+antlerite__
+anyolite__
+apache tears__
+apophyllite__
+aquamarine__
+aqueous humour__
+aragonite__
+argyle__
+ash__
+astrophyllite__
+atacamite__
+augite__
+aurichalcite__
+austinite__
+aventurine__
+axinite__
+azurite__
+baize__
+bakelite__
+bamboo__
+ban-lon__
+banktop__
+barathea__
+barite__
+barium__
+bark__
+barkcloth__
+barnack rag__
+baryte__
+basalt__
+batiste__
+batting__
+bauxite__
+bayldonite__
+bearl__
+bedford cord__
+beer stone__
+bengaline silk__
+benitoite__
+berkelium__
+beryl__
+beryllium__
+beta cloth__
+beudantite__
+bile__
+biotite__
+bismuth__
+bixbite__
+bizarre silk__
+blaxter__
+blood__
+blood serum__
+blue amber__
+bobbinet__
+bohrium__
+boiled wool__
+boleite__
+bombazine__
+bone__
+boracite__
+bornite__
+boron fiber__
+botallackite__
+botryogen__
+bowenite__
+bramble__
+brass__
+brazilianite__
+bread__
+brilliantine__
+broadcloth__
+brocade__
+brochantite__
+bronze__
+bronzite__
+brookite__
+brownstone__
+brucite__
+bubblegram__
+buckram__
+bunting__
+burlap__
+bytownite__
+c change__
+cacoxenite__
+cadmium__
+caen stone__
+cake__
+calcite__
+calcium__
+caledonite__
+calico__
+californite__
+californium__
+cambric__
+camlet__
+candy__
+canvas__
+capilene__
+carbon fiber__
+carbon nanobuds__
+carbon nanofoam__
+carbon nanotube__
+cardboard__
+carding__
+carletonite__
+carminite__
+carnallite__
+carnelian__
+cashmere__
+cassiterite__
+castorite__
+catcastle__
+cavansite__
+cedar bark__
+celestine__
+celestite__
+cellulose__
+cellulose fiber__
+ceramic__
+cerebrospinal fluid__
+cerium__
+cerumen__
+cerussite__
+cesium__
+ceylonite__
+chain__
+chalcedony__
+chalcopyrite__
+chalk__
+challis__
+chambersite__
+chambray__
+char cloth__
+charcoal__
+charmeuse__
+charnockite__
+charoite__
+charvet__
+cheese__
+cheesecloth__
+chenille__
+cherrywood__
+chiffon__
+chino__
+chintz__
+chiné__
+chlorastrolite__
+chloromelanite__
+chocolate__
+chondrodite__
+chromium__
+chrysoberyl__
+chrysocolla__
+chrysotile__
+chyle__
+chyme__
+cinnabar__
+citrine__
+clinochlore__
+clinohumite__
+clinozoisite__
+clintonite__
+clipsham stone__
+cloqué__
+cloth of gold__
+clunch__
+coal__
+cobalt__
+codilla__
+coin__
+coir__
+comblanchien__
+conductive__
+conichalcite__
+coolmax__
+copal__
+coral__
+corallian limestone__
+cordierite__
+cordura__
+corduroy__
+cordwood__
+cork__
+corn__
+corncockle__
+corundum__
+cotswold stone__
+cotton__
+coutil__
+crape__
+crayon__
+cream__
+creedite__
+cretonne__
+crimplene__
+crocidolite__
+crêpe__
+cummingtonite__
+cuprite__
+curium__
+cymophane__
+czaple__
+côte d'or__
+damask__
+danburite__
+darlexx__
+darmstadtium__
+datolite__
+dazzle__
+denim__
+desizing__
+diabase__
+diaboleite__
+diamond__
+diaspore__
+dimity__
+diopside__
+dioptase__
+diorite__
+dna__
+dolomite__
+donegal tweed__
+dornix__
+dowlas__
+dravite__
+dream__
+drill__
+drug__
+drugget__
+druzy__
+dubnium__
+duck__
+dumortierite__
+dung__
+dunhouse blue__
+dunhouse buff__
+dust__
+dysprosium__
+debnik__
+e-textiles__
+earth__
+earth-sheltered__
+earwax__
+eilat stone__
+einsteinium__
+ekanite__
+elaeolite__
+elbaite__
+electricity__
+electrum__
+emerald__
+emprador__
+endolymph__
+enstatite__
+eolienne__
+epidosite__
+epidote__
+erbium__
+erythrite__
+esperite__
+essence__
+ether__
+europium__
+fabric__
+fat__
+fayalite__
+feather__
+feldspar__
+felt__
+fermium__
+ferroaxinite__
+fiber__
+fibril__
+fire__
+fish__
+fishnet__
+flaggy limestone__
+flannel__
+flesh__
+fliant__
+flint__
+flower__
+fluid__
+fluorapatite__
+fluorapophyllite__
+fluorite__
+foam__
+food__
+forbon__
+forest marble__
+forsterite__
+foulard__
+francium__
+frosterley marble__
+fruit__
+fur__
+fustian__
+gabardine__
+gabbro__
+gadolinium__
+gallium__
+gannex__
+garnet__
+garnierite__
+gas__
+gasoline__
+gastric acid__
+gastric juice__
+gauze__
+gazar__
+gear__
+gel__
+gelatine__
+georgette__
+ghalamkar__
+gibbsite__
+gingham__
+glaucophane__
+glitter__
+glue__
+gneiss__
+goethite__
+gold__
+gore-tex__
+goshenite__
+grandidierite__
+granodiorite__
+graphene__
+graphenylene__
+graphite__
+grass__
+grenadine__
+grenfell cloth__
+grosgrain__
+grossular__
+gum__
+gypsum__
+habutai__
+hafnium__
+hair__
+haircloth__
+halite__
+hall dale__
+hambergite__
+hanksite__
+hardystonite__
+harris tweed__
+haslingden flag__
+hassium__
+hauyne__
+heavitree stone__
+helenite__
+heliodor__
+hematite__
+hemimorphite__
+herb__
+herringbone__
+hessonite__
+hibonite__
+hiddenite__
+hide__
+himroo__
+hodden__
+holmium__
+horn__
+houndstooth__
+humite__
+ice__
+iddingsite__
+idocrase__
+indium__
+ink__
+iolite__
+iridium__
+irish linen__
+iron__
+iron-on__
+jacinth__
+jade__
+jadeite__
+jamdani__
+jarosite__
+jasper__
+jeremejevite__
+jersey__
+jet__
+jewel__
+jute__
+kainite__
+kente cloth__
+keratin__
+kerseymere__
+ketton stone__
+kevlar__
+khaki drill__
+khadi__
+kidney ore__
+kielce__
+kimberlite__
+kornerupine__
+kosmin__
+kryptonite__
+kunzite__
+kutnohorite__
+kyanite__
+labradorite__
+lace__
+lammerite__
+lampas__
+lamé__
+langbeinite__
+langite__
+lanthanum__
+lapis lazuli__
+larimar__
+larvikite__
+lava__
+lawn__
+lawrencium__
+lawsonite__
+lazurite__
+lead__
+leadhillite__
+leaf__
+leather__
+leatheroid__
+lechatelierite__
+legrandite__
+lenzing grimsby__
+lepidolite__
+leucophanite__
+lichen__
+light__
+linarite__
+linen__
+linsey-woolsey__
+lint__
+lithium__
+locharbriggs__
+loden__
+londonite__
+longcloth__
+lonsdaleite__
+lumalive__
+lutetium__
+lymph__
+machine knitting__
+mackinaw__
+madapolam__
+madras__
+magnesian limestone__
+magnesioaxinite__
+magnesite__
+magnesium__
+malachite__
+manganaxinite__
+manganese__
+manganoan calcite__
+marmara__
+maw sit sit__
+meat__
+meitnerium__
+melanterite__
+memory__
+mendelevium__
+mendipite__
+mercerised cotton__
+mercury__
+mesh__
+metal-coated crystals__
+meteor__
+microfiber__
+microfibril__
+milk__
+milky quartz__
+milliskin__
+mimetite__
+mineral__
+mirror__
+mithril__
+mockado__
+mohair__
+moissanite__
+mold__
+moleskin__
+molybdenum__
+monzonite__
+mookaite__
+moon__
+moonstone__
+moquette__
+morganite__
+moss__
+mucus__
+mugla white__
+muscovite__
+musgravite__
+mushroom__
+music__
+muslin__
+nacre__
+nainsook__
+nalgene__
+nankeen__
+nanofiber__
+naslawice__
+natrophilite__
+natural fiber__
+needlerun net__
+neodymium__
+nepheline__
+nephrite__
+neptunium__
+nickel__
+nightmare__
+nimite__
+ninon__
+niobium__
+nobelium__
+noche travertine__
+noil__
+normandite__
+nylon__
+oak__
+obsidian__
+oil__
+oilskin__
+olefin__
+olenite__
+olivenite__
+olivine__
+olivinite__
+onion__
+onyx__
+oolitic limestone__
+ooze__
+opal__
+organ__
+organdy__
+organza__
+orthoclase__
+osmium__
+osnaburg__
+ottoman__
+oxford__
+paduasoy__
+paisley__
+palladium__
+pallasite__
+pantellerite__
+papagoite__
+papercrete__
+pargasite__
+pashmina__
+pearl__
+pectolite__
+peperino__
+percale__
+pericardial fluid__
+peridot__
+peridotite__
+perilymph__
+peritoneal fluid__
+petalite__
+petoskey stone__
+pewter__
+pezzottaite__
+pharmacosiderite__
+phlogopite__
+phosgenite__
+pierre d'euville__
+pierre de jaumont__
+pietersite__
+pietra serena__
+pimelite__
+pin stripes__
+pine__
+piña__
+plancheite__
+plasma__
+platinum__
+pleural fluid__
+plumbogummite__
+plush__
+plutonium__
+polar fleece__
+pollen__
+pollucite__
+polonium__
+polyhalite__
+pongee__
+poplin__
+porcelain__
+portland stone__
+portoro buono__
+posnjakite__
+potassium__
+poudretteite__
+powder__
+praseodymium__
+prasiolite__
+prehnite__
+promethium__
+protactinium__
+proustite__
+przedborowa__
+pumpellyite__
+purbeck marble__
+purpurite__
+pus__
+pyrite__
+pyromorphite__
+pyrope__
+pyrrhotite__
+quartz__
+quartzite__
+quicksilver__
+radium__
+radków__
+rakematiz__
+ramie__
+raspite__
+rayadillo__
+rayon__
+rep__
+resin__
+rhenium__
+rheum__
+rhodium__
+rhodizite__
+rhodochrosite__
+riebeckite__
+rinzu__
+ripstop__
+rock__
+roentgenium__
+rolag__
+root__
+rosasite__
+rose quartz__
+rossmanite__
+roving__
+rubber__
+rubellite__
+rubidium__
+ruby__
+rune__
+russell cord__
+rust__
+ruthenium__
+rutherfordium__
+rutile__
+saga nishiki__
+saliva__
+salt__
+samarium__
+samite__
+sandstone__
+sap__
+sapphire__
+sardonyx__
+sateen__
+satin__
+sawdust__
+saye__
+scale__
+scandium__
+scapolite__
+scarlet__
+scheelite__
+schorlomite__
+schwarzites__
+scolecite__
+scorodite__
+scrim__
+sea silk__
+seaborgium__
+sebum__
+seed__
+seersucker__
+selenite__
+seraphinite__
+serendibite__
+serge__
+serpentinite__
+serpentite__
+setralit__
+sewage__
+shadow__
+shattuckite__
+shell__
+shigaite__
+shot silk__
+shweshwe__
+siderite__
+silica__
+silicon__
+silk__
+silnylon__
+silver__
+sisal__
+skala__
+skin__
+skull__
+slate__
+slime__
+smartwool__
+smithsonite__
+smoke__
+smoky quartz__
+snot__
+snow__
+soap__
+sodalite__
+sodium__
+songket__
+soul__
+spandex__
+spark__
+spessartine__
+spessartite__
+sphene__
+spherocobaltite__
+spider silk__
+spidersilk__
+spinel__
+spodumene__
+sponge__
+sputum__
+steam__
+steatite__
+steel__
+sterling__
+stichtite__
+stilbite__
+stishovite__
+stolzite__
+straw__
+strengite__
+stromatolites__
+strontium__
+strzegom__
+strzelin__
+stub-tex__
+stuff__
+sugar__
+sugilite__
+sulfur__
+sun__
+sunstone__
+susannite__
+sweat__
+syenite__
+sylvite__
+sympatex__
+synovial fluid__
+syrup__
+szczytna__
+sérandite__
+taaffeite__
+tactite__
+taffeta__
+tais__
+talc__
+tantalite__
+tantalum__
+tanzanite__
+tar__
+tartan__
+tattersall__
+tears__
+teased wool__
+technetium__
+terbium__
+terrycloth__
+tezontle__
+thallium__
+thatch__
+thomsonite__
+thorium__
+thorn__
+thulite__
+thulium__
+tiger's-eye__
+tin__
+tinaksite__
+tinzenite__
+titanite__
+titanium__
+toile__
+tooth__
+topaz__
+tourmaline__
+travertine__
+tree__
+tremolite__
+trinitite__
+tsavorite__
+tschermakite__
+tucuyo__
+tuffeau stone__
+tugtupite__
+tulle__
+tumor__
+tungsten__
+turquoise__
+tusionite__
+tweed__
+twill__
+twine__
+tyrolite__
+ultrasuede__
+unakite__
+ununbium__
+ununhexium__
+ununpentium__
+ununquadium__
+ununtrium__
+uranium__
+uvarovite__
+vacuum__
+vanadinite__
+vanadium__
+vapour__
+variscite__
+vauxite__
+vegetable__
+velour__
+velours du kasaï__
+velvet__
+velveteen__
+venom__
+ventile__
+verde antico__
+vermiculite__
+vesuvianite__
+villiaumite__
+vine__
+vinyl__
+vitreous carbon__
+vitreous humour__
+viyella__
+voile__
+vomit__
+wadmal__
+wakefieldite__
+watap__
+water__
+wavellite__
+wax__
+weed__
+weloganite__
+welsh slate__
+whipcord__
+whiskey__
+wigan__
+wind__
+windstopper__
+wine__
+wodka__
+wolfenite__
+wood wool__
+wool__
+xenotime__
+yarn__
+yorkstone__
+ytterbium__
+yttrium__
+zari__
+zektzerite__
+zeolite__
+zephyr__
+zibeline__
+zinc__
+zincite__
+zinnwaldite__
+zircon__
+zirconium__
+zoisite__
+zorbeez__

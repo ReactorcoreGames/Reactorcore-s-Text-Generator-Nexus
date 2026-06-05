@@ -1,0 +1,13 @@
+Ah, I understand the issue. This is happening because web browsers block direct file system access when you're running HTML files locally (using the file:// protocol) as a security measure. There are a few ways we can solve this:
+
+The simplest solution is to use a local web server to serve the files. Here's how:
+
+Option A - Using Python (if you have Python installed):
+
+# Open command prompt in your app folder and run:
+python -m http.server 8000
+
+# Then open http://localhost:8000 in your browser
+# Then navigate to the index.html of your app
+
+Yes, it will work on itch.io! When you upload it as an HTML game, itch.io provides proper server hosting that will handle all the file loading correctly.

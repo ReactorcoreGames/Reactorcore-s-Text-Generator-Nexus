@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text List Randomizer</title>
+    <style>
+		:root {
+			/* Color palette */
+			--color-primary: #ff3131;
+			--color-primary-dark: #b80000;
+			--color-secondary: #3a9efd;
+			--color-accent: #f7c100;
+			--color-background: #1a1e29;
+			--color-surface: #313744;
+			--color-text: #ffffff;
+			--color-text-light: #b0c4de;
+			--color-border: #ff6a00;
+			--shadow-sm: 0 2px 4px rgba(255, 49, 49, 0.3);
+			--shadow-md: 0 4px 6px rgba(255, 49, 49, 0.5);
+		}
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: var(--color-background);
+            color: var(--color-text);
+            line-height: 1.5;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background-color: var(--color-surface);
+            padding: 24px;
+            border-radius: 12px;
+            box-shadow: var(--shadow-md);
+        }
+
+        h1 {
+            text-align: center;
+            margin: 0 0 24px 0;
+            color: var(--color-text);
+            font-size: 2rem;
+        }
+
+        .main-content {
+            display: grid;
+            grid-template-columns: minmax(280px, 350px) 1fr;
+            gap: 24px;
+            margin-bottom: 24px;
+        }
+
+        @media (max-width: 768px) {
+            .main-content {
+                grid-template-columns: 1fr;
+            }
+
+            .container {
+                padding: 16px;
+            }
+
+            body {
+                padding: 10px;
+            }
+
+            .cover-image {
+                height: 200px !important;
+            }
+        }
+
+        .instructions {
+            font-size: 0.9rem;
+            line-height: 1.5;
+            margin-bottom: 20px;
+            padding: 12px;
+            background-color: var(--color-background);
+            border-radius: 8px;
+            color: var(--color-text-light);
+        }
+
+        .section-label {
+            font-weight: 600;
+            margin: 16px 0 8px 0;
+            color: var(--color-text);
+        }
+
+        .quick-buttons {
+            display: flex;
+            gap: 6px;
+            flex-wrap: wrap;
+            margin: 12px 0;
+        }
+
+        .quick-buttons button {
+            padding: 6px 12px;
+            background-color: var(--color-primary);
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+
+        .quick-buttons button:hover {
+            background-color: var(--color-primary-dark);
+        }
+
+        .range-info {
+            font-size: 0.85rem;
+            color: var(--color-text-light);
+            margin-left: 8px;
+        }
+
+        .cover-image {
+            width: 100%;
+            height: 260px;
+            background-color: var(--color-border);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 8px;
+            background-size: cover;
+            background-position: center;
+            color: var(--color-text-light);
+        }
+
+        .preview-controls {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin: 16px 0;
+            flex-wrap: wrap;
+        }
+
+        .preview-area {
+            background-color: var(--color-background);
+            padding: 16px;
+            border-radius: 8px;
+            margin-bottom: 24px;
+        }
+
+        .preview-item {
+            margin: 8px 0;
+            padding: 12px;
+            background-color: var(--color-surface);
+            border-radius: 6px;
+            box-shadow: var(--shadow-sm);
+            word-break: break-word;
+        }
+
+        .file-list {
+            margin: 12px 0;
+            max-height: 240px;
+            overflow-y: auto;
+            padding-right: 8px;
+        }
+
+        .file-item {
+            display: flex;
+            align-items: center;
+            margin: 6px 0;
+            padding: 8px;
+            background-color: var(--color-background);
+            border-radius: 6px;
+            font-size: 0.9rem;
+        }
+
+        .file-item label {
+            margin-left: 8px;
+            cursor: pointer;
+        }
+
+        button {
+            padding: 8px 16px;
+            background-color: var(--color-secondary);
+            color: var(--color-text);
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: background-color 0.2s;
+            font-size: 0.9rem;
+        }
+
+        button:hover {
+            background-color: var(--color-primary);
+            color: white;
+        }
+
+        button.primary {
+            background-color: var(--color-primary);
+            color: white;
+        }
+
+        button.primary:hover {
+            background-color: var(--color-primary-dark);
+        }
+		
+		button:active {
+			background-color: var(--color-accent);
+			color: var(--color-text);
+			transform: scale(0.98);
+			transition: background-color 0.1s, transform 0.1s;
+		}
+
+        input[type="number"] {
+            padding: 6px 8px;
+            border: 1px solid var(--color-border);
+            border-radius: 6px;
+            width: 80px;
+            font-size: 0.9rem;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 24px;
+            padding-top: 16px;
+            border-top: 1px solid var(--color-border);
+            font-size: 0.9rem;
+            color: var(--color-text-light);
+        }
+
+        .footer a {
+            color: var(--color-primary);
+            text-decoration: none;
+        }
+
+        .footer a:hover {
+            text-decoration: underline;
+        }
+
+        /* Scrollbar styling */
+        .file-list::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        .file-list::-webkit-scrollbar-track {
+            background: var(--color-background);
+            border-radius: 4px;
+        }
+
+        .file-list::-webkit-scrollbar-thumb {
+            background: var(--color-secondary);
+            border-radius: 4px;
+        }
+
+        .file-list::-webkit-scrollbar-thumb:hover {
+            background: var(--color-primary);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Text List Randomizer: Mecha War Robot</h1>
+        
+        <div class="main-content">
+            <div class="controls">
+                <div class="instructions">
+                    Create a list of Mecha War Robots (giant piloted machines of war, epic battle robots of various types and styles, armed with large weapons and tremendously powerful abilities or devices) for content ideas, writing or AI image prompts. Try unselecting some lists for different or simpler results!<br><br> 
+					Use my other tools to automate, combine or assist you when creating AI images in bulk: <a href="#" id="otherToolLink" target="_blank">VISIT HERE</a><br><br>
+                    Select how many lines you want and download the txt file. Previews are NOT included in the txt, use Copy to Clipboard button if you want preview lines.
+                </div>
+
+                <div class="section-label">How many lines do you want?</div>
+                <div class="quick-buttons">
+                    <button onclick="setAmount(20)">20</button>
+                    <button onclick="setAmount(50)">50</button>
+                    <button onclick="setAmount(100)">100</button>
+                    <button onclick="setAmount(400)">400</button>
+                    <button onclick="setAmount(1000)">1000</button>
+                    <button onclick="setAmount(4000)">4000</button>
+                    <button onclick="setAmount(9999)">9999</button>
+                    <span class="range-info">Lines: Minimum 1, Maximum 9999</span>
+                </div>
+
+                <div style="display: flex; gap: 8px; margin: 16px 0;">
+                    <input type="number" id="custom-amount" min="1" max="9999" value="100" placeholder="Amount">
+                    <button class="primary" onclick="generateResults()">Download lines to txt file</button>
+                </div>
+
+                <div class="section-label">Choose which parts you want included:</div>
+                <div class="file-list" id="fileList">
+                    <div class="loading">Loading text lists...</div>
+                </div>
+            </div>
+
+            <div class="right-content">
+                <div class="cover-image" id="coverImage">
+                    <span>Add cover.jpg or cover.png to see image here</span>
+                </div>
+                
+                <div class="preview-controls">
+                    <label for="preview-count">Preview count:</label>
+                    <input type="number" id="preview-count" min="1" max="9" value="4" onchange="updatePreview()">
+                    <button onclick="copyPreviews()">Copy to clipboard</button>
+					<input type="checkbox" id="title-case-checkbox" onchange="updatePreview()">
+					<label for="title-case-checkbox">Use Title Case</label>
+
+                </div>
+
+                <div class="preview-area" id="previewArea">
+                    <!-- Preview items will be generated here -->
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            Author: <a href="https://linktr.ee/reactorcore" target="_blank">https://linktr.ee/reactorcore</a>
+        </div>
+    </div>
+
+    <script>
+        // Configuration
+        const OTHER_TOOL_URL = "https://reactorcore.itch.io/";
+        let textLists = new Map();
+
+        // Update the other tool link
+        document.getElementById('otherToolLink').href = OTHER_TOOL_URL;
+        
+        // Input validation functions
+        function clampNumber(input, min, max) {
+            const value = parseInt(input.value) || 0;
+            input.value = Math.max(min, Math.min(max, value));
+            return input.value;
+        }
+
+        // Add input validation to number fields
+        document.getElementById('preview-count').addEventListener('input', function() {
+            clampNumber(this, 1, 9);
+        });
+
+        document.getElementById('custom-amount').addEventListener('input', function() {
+            clampNumber(this, 1, 9999);
+        });
+		
+		function toTitleCase(str) {
+			return str.replace(/\w\S*/g, function(txt) {
+				return txt.charAt(0).toUpperCase() + txt.substr(1).toLowerCase();
+			});
+		}
+
+		async function loadTextFile(filename) {
+			try {
+				const response = await fetch(`lists/${filename}?nocache=${new Date().getTime()}`);
+				if (!response.ok) throw new Error(`Failed to load ${filename}`);
+				const content = await response.text();
+				// Remove the filter so blank lines remain intact
+				const lines = content.split('\n');
+				textLists.set(filename, {
+					content: lines,
+					enabled: true
+				});
+			} catch (error) {
+				console.error(`Error loading ${filename}:`, error);
+			}
+		}
+
+        async function initializeApp() {
+            try {
+                const response = await fetch('lists/index.json?nocache=' + new Date().getTime());
+                if (!response.ok) throw new Error('Failed to load file index');
+                const fileList = await response.json();
+                
+                await Promise.all(fileList.map(filename => loadTextFile(filename)));
+                
+                updateFileList();
+                updatePreview();
+            } catch (error) {
+                console.error('Error initializing app:', error);
+                document.getElementById('fileList').innerHTML = 
+                    '<div class="error">Error loading text lists. Please check the console for details.</div>';
+            }
+        }
+
+        function toggleList(filename) {
+            const list = textLists.get(filename);
+            list.enabled = !list.enabled;
+            updatePreview();
+        }
+
+        function updateFileList() {
+            const fileListElement = document.getElementById('fileList');
+            fileListElement.innerHTML = '';
+
+            Array.from(textLists.keys()).sort().forEach(filename => {
+                const div = document.createElement('div');
+                div.className = 'file-item';
+                
+                const checkbox = document.createElement('input');
+                checkbox.type = 'checkbox';
+                checkbox.checked = textLists.get(filename).enabled;
+                checkbox.onchange = () => toggleList(filename);
+
+                const label = document.createElement('label');
+                label.textContent = filename.replace('.txt', '');
+
+                div.appendChild(checkbox);
+                div.appendChild(label);
+                fileListElement.appendChild(div);
+            });
+        }
+		
+		function generateRandomSequence() {
+			const sequence = [];
+			// Get an array of filenames sorted lexicographically
+			const sortedFilenames = Array.from(textLists.keys()).sort();
+			sortedFilenames.forEach(filename => {
+				const list = textLists.get(filename);
+				if (list.enabled && list.content.length > 0) {
+					const randomIndex = Math.floor(Math.random() * list.content.length);
+					sequence.push(list.content[randomIndex].trimEnd());
+				}
+			});
+			return sequence.join('').replace(/__/g, ' ');
+		}
+
+		function updatePreview() {
+			const previewArea = document.getElementById('previewArea');
+			const previewCount = clampNumber(document.getElementById('preview-count'), 1, 9);
+			const useTitleCase = document.getElementById('title-case-checkbox')?.checked;
+			previewArea.innerHTML = '';
+
+			for (let i = 0; i < previewCount; i++) {
+				let sequence = generateRandomSequence();
+				if (useTitleCase) {
+				sequence = toTitleCase(sequence);
+			}
+			const div = document.createElement('div');
+			div.className = 'preview-item';
+			div.textContent = sequence;
+			previewArea.appendChild(div);
+			}
+		}
+
+
+
+        function copyPreviews() {
+            const previews = [...document.querySelectorAll('.preview-item')]
+                .map(item => item.textContent)
+                .join('\n');
+            navigator.clipboard.writeText(previews)
+                /*.then(() => alert('Previews copied to clipboard!'))
+                .catch(err => alert('Failed to copy previews: ' + err));*/
+        }
+
+        function setAmount(value) {
+            const input = document.getElementById('custom-amount');
+            input.value = value;
+        }
+
+		function generateResults() {
+			const amount = clampNumber(document.getElementById('custom-amount'), 1, 9999);
+			const useTitleCase = document.getElementById('title-case-checkbox')?.checked;
+
+			const results = [];
+			for (let i = 0; i < amount; i++) {
+				let sequence = generateRandomSequence();
+				if (useTitleCase) {
+					sequence = toTitleCase(sequence);
+				}
+				results.push(sequence);
+			}
+
+			const now = new Date();
+			const timestamp = `${String(now.getHours()).padStart(2, '0')}${String(now.getMinutes()).padStart(2, '0')}${String(now.getSeconds()).padStart(2, '0')}_${String(now.getDate()).padStart(2, '0')}${String(now.getMonth() + 1).padStart(2, '0')}${String(now.getFullYear()).slice(-2)}`;
+
+			const blob = new Blob([results.join('\n')], { type: 'text/plain' });
+			const url = window.URL.createObjectURL(blob);
+			const a = document.createElement('a');
+			a.href = url;
+			a.download = `NewTextList_${timestamp}.txt`;
+			document.body.appendChild(a);
+			a.click();
+			document.body.removeChild(a);
+			window.URL.revokeObjectURL(url);
+		}
+
+
+		function loadCoverImage() {
+			const img = new Image();
+			const timestamp = new Date().getTime(); // Unique value to bypass cache
+			
+			img.onload = function() {
+				const coverImage = document.getElementById('coverImage');
+				coverImage.innerHTML = '';
+				coverImage.style.backgroundImage = `url(${img.src})`;
+				coverImage.style.backgroundSize = 'cover';
+				coverImage.style.backgroundPosition = 'center';
+			};
+			
+			img.onerror = function() {
+				img.src = `cover.jpg?t=${timestamp}`; // Try alternative image with timestamp
+			};
+			
+			img.src = `cover.png?t=${timestamp}`; // Force reload
+		}
+
+
+        loadCoverImage();
+        initializeApp();
+    </script>
+</body>
+</html>

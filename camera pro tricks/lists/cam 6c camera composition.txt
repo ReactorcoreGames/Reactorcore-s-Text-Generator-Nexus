@@ -1,0 +1,17 @@
+balanced image composition,__
+imbalanced image composition,__
+minimalist image composition,__
+cluttered image composition,__
+dynamic image composition,__
+static image composition,__
+symmetrical image composition,__
+asymmetrical image composition,__
+visual weight image composition,__
+contrast image composition,__
+depth image composition,__
+contrast of texture image composition,__
+contrast of color image composition,__
+leading lines image composition,__
+depth of field image composition,__
+visual hierarchy image composition,__
+negative space image composition,__

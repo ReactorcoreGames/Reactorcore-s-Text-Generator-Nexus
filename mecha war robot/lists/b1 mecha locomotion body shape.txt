@@ -1,0 +1,251 @@
+tank tread__
+wheeled__
+hover__
+flying__
+submarine__
+aquatic__
+amphibious__
+serpentine__
+insectoid__
+avian__
+reptilian__
+mammalian__
+arachnid__
+crustacean__
+humanoid__
+bipedal__
+spider__
+reverse joint__
+quad legged__
+roller wheel__
+chimera__
+centipede__
+centaur__
+insectoid__
+quadruped__
+wheeled__
+tracked__
+birdlike__
+serpentine__
+slug-like__
+amphibious__
+landstrider__
+quadrupedal crawler__
+multi-limbed__
+monopedal__
+cyclopean__
+tank treads__
+hovercraft__
+tripod__
+crablike__
+trilobite__
+arachnid__
+railgun walker__
+walking fortress__
+insectoid exoskeleton__
+winged__
+avian__
+clawed__
+armored tortoise__
+slithering__
+mechanical scorpion__
+thruster-propelled__
+hover-legged__
+bi-pedal crawler__
+mantis__
+beetle__
+mech dragon__
+mechanized cheetah__
+battle rhino__
+spider-hybrid__
+kinetic walker__
+battle tank__
+aerial__
+heavy assault crawler__
+quadruped transport__
+multi-jointed legs__
+pentapedal__
+mobile siege unit__
+combat chassis__
+exo-skeletal__
+octopedal__
+nano-legged__
+jet legged__
+stag beetle__
+gecko__
+aquatic diver__
+interstellar__
+wrecking ball__
+armored car__
+mechanical elephant__
+mole crawler__
+light infantry walker__
+winged assault__
+amphibious crawler__
+gyro-stabilized__
+low-rider__
+urban combat bot__
+rolling fortress__
+mountain crawler__
+drill arm crawler__
+fast-strike legs__
+flame-fanged__
+rail-based walker__
+skittering__
+mole__
+grappling crawler__
+dune crawler__
+cyclopean rover__
+modular__
+satellite-guided walker__
+mantis legs__
+mantid brawler__
+orbital combat__
+mech-claw arm__
+heavy-duty exo__
+hybrid combat walker__
+jumpjet walker__
+slamming behemoth__
+tri-legged hoverbot__
+exo-powered crawler__
+arm-mounted weapon system__
+rail mounted__
+battle-bug__
+heavy frame__
+wheeled crawler__
+armature walker__
+legged tank__
+walking turret__
+mecha jaguar__
+razor-footed__
+lava crawler__
+city stomper__
+beastmode battlemech__
+ambush crawler__
+rotor-dash bot__
+heat-resistant unit__
+tank-killer__
+kinetic strike walker__
+hunter-killer bot__
+airborne unit__
+multi-phase combat unit__
+predator unit__
+ground-stabilized walker__
+hover tank__
+__
+==__
+__
+__
+__
+humanoid__
+bipedal__
+spider__
+reverse joint__
+quad legged__
+roller wheel__
+chimera__
+centipede__
+centaur__
+serpentine__
+hover__
+jet__
+winged__
+drill__
+bipedal hover__
+quad hover__
+bipedal reverse-jointed__
+tank tread__
+tracked__
+artillery platform__
+sniper__
+close combat__
+heavy weapons__
+support__
+reconnaissance__
+stealth__
+underwater__
+space combat__
+aerial superiority__
+ground assault__
+siege__
+engineering__
+medical__
+transport__
+command__
+electronic warfare__
+jammer__
+psychic warfare__
+psionic__
+summoner__
+shielder__
+berserker__
+artillery__
+melee__
+anti-aircraft__
+recon__
+scout__
+tank__
+flying__
+aquatic__
+amphibious__
+multi-mode__
+transforming__
+modular__
+customizable__
+berserk__
+glass cannon__
+brick__
+scrapper__
+hunter__
+long range__
+mid range__
+short range__
+grappler__
+swarmer__
+juggernaut__
+sentinel__
+drone master__
+deception__
+saboteur__
+bomber__
+interceptor__
+assassin__
+trickster__
+all-rounder__
+powerhouse__
+artillery support__
+shield support__
+combat medic__
+engineer support__
+scout support__
+long range support__
+stealth support__
+electronic warfare support__
+command support__
+variable__
+hybrid__
+advanced__
+experimental__
+prototype__
+elite__
+veteran__
+rookie__
+specialist__
+generalist__
+standard__
+common__
+uncommon__
+rare__
+legendary__
+ancient__
+futuristic__
+retro__
+steampunk__
+dieselpunk__
+cyberpunk__
+nanotech__
+biotech__
+psychotech__
+magitech__
+divine__
+demonic__

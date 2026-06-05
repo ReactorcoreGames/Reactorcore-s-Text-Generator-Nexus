@@ -1,0 +1,165 @@
+, the mecha is standing__
+, the mecha is walking__
+, the mecha is running__
+, the mecha is sprinting__
+, the mecha is jogging__
+, the mecha is trotting__
+, the mecha is strolling__
+, the mecha is skipping__
+, the mecha is hopping__
+, the mecha is jumping__
+, the mecha is leaping__
+, the mecha is climbing__
+, the mecha is scaling__
+, the mecha is ascending__
+, the mecha is descending__
+, the mecha is ascending__
+, the mecha is crawling__
+, the mecha is crouching__
+, the mecha is kneeling__
+, the mecha is squatting__
+, the mecha is sitting__
+, the mecha is lying down__
+, the mecha is resting__
+, the mecha is lounging__
+, the mecha is reclining__
+, the mecha is sleeping__
+, the mecha is slouching__
+, the mecha is hunching__
+, the mecha is stretching__
+, the mecha is bending__
+, the mecha is reaching__
+, the mecha is grasping__
+, the mecha is holding__
+, the mecha is shaking__
+, the mecha is waving__
+, the mecha is pointing__
+, the mecha is gesturing__
+, the mecha is posing__
+, the mecha is dancing__
+, the mecha is spinning__
+, the mecha is twirling__
+, the mecha is pirouetting__
+, the mecha is tiptoeing__
+, the mecha is waddling__
+, the mecha is shuffling__
+, the mecha is limping__
+, the mecha is staggering__
+, the mecha is swaying__
+, the mecha is stumbling__
+, the mecha is teetering__
+, the mecha is dangling__
+, the mecha is swinging__
+, the mecha is hanging__
+, the mecha is clinging__
+, the mecha is gripping__
+, the mecha is clasping__
+, the mecha is hugging__
+, the mecha is embracing__
+, the mecha is huddling__
+, the mecha is crouching__
+, the mecha is perching__
+, the mecha is balancing__
+, the mecha is tumbling__
+, the mecha is rolling__
+, the mecha is somersaulting__
+, the mecha is cartwheeling__
+, the mecha is flip flopping__
+, the mecha is somersaulting__
+, the mecha is tripping__
+, the mecha is falling__
+, the mecha is collapsing__
+, the mecha is sliding__
+, the mecha is gliding__
+, the mecha is skating__
+, the mecha is skiing__
+, the mecha is snowboarding__
+, the mecha is surfing__
+, the mecha is wakeboarding__
+, the mecha is skateboarding__
+, the mecha is cycling__
+, the mecha is biking__
+, the mecha is pedaling__
+, the mecha is swimming__
+, the mecha is diving__
+, the mecha is floating__
+, the mecha is treading water__
+, the mecha is paddling__
+, the mecha is rowing__
+, the mecha is kayaking__
+, the mecha is canoeing__
+, the mecha is sailing__
+, the mecha is flying__
+, the mecha is soaring__
+, the mecha is hovering__
+, the mecha is drifting__
+, the mecha is driving__
+, the mecha is riding__
+, the mecha is cruising__
+, the mecha is speeding__
+, the mecha is racing__
+, the mecha is chasing__
+, the mecha is fleeing__
+, the mecha is fleeing__
+, the mecha is dodging__
+, the mecha is evading__
+, the mecha is sneaking__
+, the mecha is hiding__
+, the mecha is camouflaging__
+, the mecha is stalking__
+, the mecha is prowling__
+, the mecha is hunting__
+, the mecha is attacking__
+, the mecha is defending__
+, the mecha is sparring__
+, the mecha is wrestling__
+, the mecha is boxing__
+, the mecha is kickboxing__
+, the mecha is martial arts__
+, the mecha is grappling__
+, the mecha is sword fighting__
+, the mecha is archery__
+, the mecha is shooting__
+, the mecha is aiming__
+, the mecha is firing__
+, the mecha is reloading__
+, the mecha is throwing__
+, the mecha is catching__
+, the mecha is kicking__
+, the mecha is punching__
+, the mecha is slapping__
+, the mecha is hitting__
+, the mecha is stabbing__
+, the mecha is slicing__
+, the mecha is ducking__
+, the mecha is dodging__
+, the mecha is weaving__
+, the mecha is blocking__
+, the mecha is parrying__
+, the mecha is counterattacking__
+, the mecha is retreating__
+, the mecha is surrendering__
+, the mecha is submitting__
+, the mecha is yielding__
+, the mecha is collapsing__
+, the mecha is fainting__
+, the mecha is dying__
+, the mecha is resurrecting__
+, the mecha is aiming__
+, the mecha is aiming at viewer__
+, the mecha is looking through scope__
+, the mecha is casing ejection__
+, the mecha is cleaning weapon__
+, the mecha is cocking gun__
+, the mecha is dual wielding__
+, the mecha is firing__
+, the mecha is performing a magazine ejection__
+, the mecha is pointing gun__
+, the mecha is ready to draw__
+, the mecha is reloading__
+, the mecha is showing trigger discipline__
+, the mecha is triple wielding__
+, the mecha is going two-handed__
+, the mecha is pointing gun towards sky above__
+, the mecha is nailing a headshot__
+, the mecha is doing target practice__

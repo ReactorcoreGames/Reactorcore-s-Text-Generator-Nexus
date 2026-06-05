@@ -1,0 +1,68 @@
+pitch black darkness,__
+dark,__
+dimly lit,__
+moderately illuminated,__
+bright illumination,__
+overly bright,__
+moody lighting,__
+emergency lighting,__
+flickering lights,__
+cold white lighting,__
+harsh fluorescent glow,__
+soft ambient glow,__
+pulsing neon lights,__
+sporadic light sources,__
+distant glimmers,__
+bioluminescent glow,__
+ultraviolet radiance,__
+red emergency lights,__
+malfunctioning strobes,__
+ghostly luminescence,__
+faint phosphorescence,__
+infrared-only visibility,__
+glitching holographic projections,__
+scattered spotlights,__
+warm golden glow,__
+sodium vapor haze,__
+blinding starlight,__
+subsurface glow,__
+deep shadowed corridors,__
+hidden led strips casting eerie light,__
+guttered-out lighting with occasional sparks,__
+hazard beacon flashes,__
+soft candle-like flickers,__
+unnatural oily shimmer,__
+stuttering lights,__
+electric blue illumination,__
+dim light filtered through thick dust,__
+radioactive glow,__
+sun-dappled illumination,__
+gentle daylight simulation,__
+soft morning glow,__
+warm tungsten radiance,__
+golden-hour ambiance,__
+soft pastel neon hues,__
+holographic sunrise effect,__
+glowing fiber-optic strands,__
+bioluminescent garden lights,__
+starlit ambiance with gentle reflections,__
+aurora-like shifting lights,__
+floating orbs of warm light,__
+soft blue led pathways,__
+candle-like flickers in a controlled breeze,__
+lush green-tinted illumination,__
+soft rainbow refractions,__
+elegant chandelier glow,__
+skylight-style artificial sunbeams,__
+cool moonlit corridors,__
+diffused sunlight panels,__
+golden fairy-light strands,__
+dreamy phosphorescent mist,__
+gentle pulse of organic lighting,__
+warm hearth-like luminescence,__
+glowing waterfalls of light,__
+airy, cloud-filtered radiance,__
+starfield projections on walls,__
+pearlescent shimmer in the air,__
+soft gradient lighting that shifts through hues,__
+peaceful meditation-zone illumination,__

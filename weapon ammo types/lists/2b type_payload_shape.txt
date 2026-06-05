@@ -1,0 +1,200 @@
+slim-shaped__
+slender-shaped__
+skinny-shaped__
+thin-shaped__
+narrow-shaped__
+lean-shaped__
+svelte-shaped__
+willowy-shaped__
+lanky-shaped__
+wiry-shaped__
+gaunt-shaped__
+emaciated-shaped__
+skeletal-shaped__
+slinky-shaped__
+slimline-shaped__
+slim-fit-shaped__
+streamlined-shaped__
+tapered-shaped__
+slight-shaped__
+narrow-gauge-shaped__
+narrow-bodied-shaped__
+petite-shaped__
+diminutive-shaped__
+dainty-shaped__
+tiny-shaped__
+small-shaped__
+little-shaped__
+miniature-shaped__
+mini-shaped__
+compact-shaped__
+squat-shaped__
+dumpy-shaped__
+stubby-shaped__
+short-shaped__
+truncated-shaped__
+snub-nosed-shaped__
+compact-shaped__
+dense-shaped__
+close-packed-shaped__
+tightly-packed-shaped__
+cramped-shaped__
+confined-shaped__
+restricted-shaped__
+constricted-shaped__
+narrowed-shaped__
+shrunken-shaped__
+shrunk-shaped__
+reduced-shaped__
+lessened-shaped__
+diminished-shaped__
+shortened-shaped__
+curtailed-shaped__
+abbreviated-shaped__
+minimized-shaped__
+minuscule-shaped__
+wide-shaped__
+broad-shaped__
+expansive-shaped__
+spacious-shaped__
+roomy-shaped__
+ample-shaped__
+generous-shaped__
+abundant-shaped__
+copious-shaped__
+bountiful-shaped__
+plentiful-shaped__
+capacious-shaped__
+voluminous-shaped__
+vast-shaped__
+immense-shaped__
+enormous-shaped__
+gigantic-shaped__
+colossal-shaped__
+gargantuan-shaped__
+monumental-shaped__
+mammoth-shaped__
+massive-shaped__
+huge-shaped__
+bulky-shaped__
+heavy-shaped__
+ponderous-shaped__
+weighty-shaped__
+unwieldy-shaped__
+awkward-shaped__
+clumsy-shaped__
+cumbersome-shaped__
+round-shaped__
+circular-shaped__
+spherical-shaped__
+rotund-shaped__
+rounded-shaped__
+curved-shaped__
+convex-shaped__
+concave-shaped__
+orbicular-shaped__
+ovoid-shaped__
+elliptical-shaped__
+egg-shaped-shaped__
+oblong-shaped__
+oval-shaped__
+elongated-shaped__
+cylindrical-shaped__
+columnar-shaped__
+tubular-shaped__
+hollow-shaped__
+barrel-shaped-shaped__
+pear-shaped-shaped__
+apple-shaped-shaped__
+hourglass-shaped-shaped__
+bell-shaped-shaped__
+funnel-shaped-shaped__
+mushroom-shaped-shaped__
+pear-shaped-shaped__
+teardrop-shaped-shaped__
+heart-shaped-shaped__
+crescent-shaped-shaped__
+star-shaped-shaped__
+pentagonal-shaped__
+hexagonal-shaped__
+octagonal-shaped__
+polygonal-shaped__
+triangular-shaped__
+square-shaped__
+rectangular-shaped__
+prismatic-shaped__
+pyramidal-shaped__
+conical-shaped__
+frustum-shaped__
+truncated cone-shaped__
+parabolic-shaped__
+hyperbolic-shaped__
+catenary-shaped__
+helical-shaped__
+spiral-shaped__
+wavy-shaped__
+undulating-shaped__
+serpentine-shaped__
+meandering-shaped__
+curvilinear-shaped__
+angular-shaped__
+straight-shaped__
+linear-shaped__
+rectilinear-shaped__
+radial-shaped__
+bilateral-shaped__
+symmetrical-shaped__
+asymmetrical-shaped__
+rhomboid-shaped__
+trapezoidal-shaped__
+quadrilateral-shaped__
+pentagonal-shaped__
+hexagonal-shaped__
+heptagonal-shaped__
+octagonal-shaped__
+nonagonal-shaped__
+decagonal-shaped__
+hendecagonal-shaped__
+dodecagonal-shaped__
+tridecagonal-shaped__
+tetradecagonal-shaped__
+pentadecagonal-shaped__
+hexadecagonal-shaped__
+heptadecagonal-shaped__
+octadecagonal-shaped__
+enneadecagonal-shaped__
+icosagonal-shaped__
+icosahedral-shaped__
+tetrahedral-shaped__
+cubic-shaped__
+cuboidal-shaped__
+rectangular prism-shaped__
+pentagonal prism-shaped__
+hexagonal prism-shaped__
+octagonal prism-shaped__
+dodecagonal prism-shaped__
+rhombicuboctahedral-shaped__
+truncated icosahedral-shaped__
+snub dodecahedral-shaped__
+chiral icosahedral-shaped__
+semiregular polyhedron-shaped__
+archimedean solid-shaped__
+catalan solid-shaped__
+johnson solid-shaped__
+deltahedron-shaped__
+disdyakis triacontahedron-shaped__
+truncated icosidodecahedron-shaped__
+rhombicosidodecahedron-shaped__
+truncated cuboctahedron-shaped__
+snub cube-shaped__
+snub dodecahedron-shaped__
+rhombicosidodecahedron-shaped__
+truncated icosidodecahedron-shaped__
+truncated dodecadodecahedron-shaped__
+small rhombicosidodecahedron-shaped__
+great rhombicosidodecahedron-shaped__
+great icosahedron-shaped__
+great stellated dodecahedron-shaped__
+great dodecahedron-shaped__
+great icosidodecahedron-shaped__
+great stellated icosahedron-shaped__

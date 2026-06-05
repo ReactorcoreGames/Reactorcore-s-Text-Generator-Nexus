@@ -1,0 +1,1476 @@
+heatwave__
+drought__
+famine__
+flood__
+pandemic__
+nuclear accident__
+tornado__
+hurricane__
+cyclone__
+typhoon__
+twister__
+whirlwind__
+earthquake__
+tremor__
+seismic activity__
+meteor strike__
+asteroid impact__
+comet strike__
+armageddon__
+doomsday__
+apocalypse__
+extinction event__
+mass extinction__
+cataclysm__
+firestorm__
+wildfire__
+bush fire__
+forest fire__
+conflagration__
+lightning storm__
+thunderstorm__
+hail storm__
+ice storm__
+blizzard__
+snowstorm__
+avalanche__
+landslide__
+mudslide__
+rockslide__
+sinkhole__
+tsunami__
+tidal wave__
+volcanic eruption__
+volcanic ash__
+lava flow__
+pyroclastic flow__
+lahar__
+explosion__
+blast__
+ion storm__
+superstorm__
+derecho__
+drought__
+famine__
+starvation__
+malnutrition__
+heatwave__
+heat dome__
+cold wave__
+deep freeze__
+flood__
+deluge__
+inundation__
+flash flood__
+monsoon__
+cloudburst__
+dam failure__
+levee breach__
+pandemic__
+epidemic__
+outbreak__
+biological disaster__
+nuclear accident__
+radiation leak__
+meltdown__
+oil spill__
+hazardous materials__
+industrial accident__
+structural failure__
+bridge collapse__
+building collapse__
+sinkhole__
+erosion__
+desertification__
+solar flare__
+tornado__
+earthquake__
+meteor strike__
+armageddon__
+extinction event__
+firestorm__
+volcanic eruption__
+lightning storm__
+explosion__
+blizzard__
+hurricane__
+tsunami__
+flood__
+landslide__
+avalanche__
+wildfire__
+drought__
+cyclone__
+typhoon__
+sandstorm__
+hailstorm__
+heatwave__
+ice storm__
+mudslide__
+severe thunderstorm__
+storm surge__
+nuclear disaster__
+radiation leak__
+chemical spill__
+pandemic__
+plague__
+famine__
+sinkhole__
+solar flare__
+supernova__
+gamma ray burst__
+dust storm__
+meteorological drought__
+flash flood__
+glacial burst__
+lahar__
+limnic eruption__
+maelstrom__
+megatsunami__
+paleoflood__
+rogue wave__
+seaquake__
+submarine earthquake__
+tornado outbreak__
+weather bomb__
+windstorm__
+winter storm__
+superstorm__
+derecho__
+microburst__
+downburst__
+polar vortex__
+firenado__
+fire whirl__
+geomagnetic storm__
+haboob__
+squall line__
+cloudburst__
+tropical cyclone__
+extraterrestrial impact__
+black swan event__
+cascading disaster__
+compound event__
+complex humanitarian emergency__
+crisis__
+cataclysm__
+calamity__
+disaster__
+catastrophe__
+apocalypse__
+holocaust__
+annihilation__
+ruination__
+armageddon__
+destruction__
+collapse__
+devastation__
+epidemic__
+collapse__
+conflagration__
+upheaval__
+meltdown__
+inundation__
+washout__
+breakdown__
+disintegration__
+pandemonium__
+chaos__
+unraveling__
+upheaval__
+disruption__
+turmoil__
+trauma__
+emergency__
+critical incident__
+incident__
+accident__
+setback__
+crisis__
+blow__
+scourge__
+wreck__
+havoc__
+hell__
+trouble__
+suffering__
+affliction__
+hardship__
+misfortune__
+woe__
+pain__
+distress__
+grief__
+misery__
+adversity__
+sorrow__
+hardship__
+struggle__
+ordeal__
+gamma ray burst__
+supernova__
+black hole__
+rogue planet__
+alien invasion__
+rage virus__
+nanite swarm__
+grey goo__
+technological singularity__
+robotic uprising__
+cybernetic revolt__
+computer virus__
+electromagnetic pulse__
+coronal mass ejection__
+magnetar__
+quasar__
+wormhole__
+dimensional rift__
+space-time anomaly__
+planetkiller__
+death star__
+doomsday machine__
+dyson sphere__
+planet cracker__
+stellar collision__
+hypernova__
+big rip__
+false vacuum decay__
+cosmic entropy__
+heat death__
+deep freeze__
+acid rain__
+toxic smog__
+radiotoxic fallout__
+methane burst__
+anoxic event__
+impact winter__
+nuclear winter__
+volcanic winter__
+magnetic pole reversal__
+biodiveristy crisis__
+ecophagy__
+marine pollutant__
+insect apocalypse__
+fungal pandemic__
+botanical scourge__
+alien spores__
+microbial evolution__
+prion plague__
+parasitic infestation__
+cryptid scourge__
+celestial fire__
+purgatorial flames__
+colour out of space__
+antimatter explosion__
+singularity collapse__
+collapse__
+catastrophic failure__
+complete destruction__
+strange matter rift__
+degenerate matter annihilation__
+quantum singularity implosion__
+chronosynclastic infundibulum__
+reality failure__
+existential crisis__
+eschatonic singularity__
+omnicidal maniac__
+entropic cascade__
+chaos wave__
+forbidden knowledge__
+eldritch abomination__
+gibbering mouther__
+lich__
+mind flayer__
+beholder__
+aboleth__
+demogorgon__
+tarrasque__
+umbral blot__
+unliving__
+phyrexian plague__
+slivers__
+nephalim__
+planeswalker__
+scion__
+maelstrom__
+ravnica__
+fallen empires__
+time spiral__
+dark contingency__
+null moon__
+null spore__
+shadowmoor__
+perpetual night__
+worldwake__
+new phyrexia__
+xenosphere__
+phyrexian spread__
+stellar umbra__
+cosmic blaze__
+cosmic fissure__
+celestial convergence__
+creature__
+monster__
+beast__
+entity__
+being__
+lifeform__
+alien__
+extraterrestrial__
+invader__
+anomaly__
+abomination__
+mutation__
+hybrid__
+humanoid__
+robot__
+automaton__
+android__
+cyborg__
+golem__
+mech__
+drone__
+droid__
+machine__
+construct__
+ai__
+anomaly__
+apparition__
+spirit__
+specter__
+phantom__
+wraith__
+ghost__
+ghoul__
+demon__
+devil__
+imp__
+fiend__
+vampire__
+werewolf__
+zombie__
+mummy__
+kaiju__
+titan__
+behemoth__
+leviathan__
+dragon__
+serpent__
+chimera__
+griffin__
+sphinx__
+centaur__
+minotaur__
+harpy__
+mermaid__
+fairy__
+unicorn__
+ogre__
+orc__
+troll__
+goblin__
+gnome__
+dwarf__
+elf__
+genie__
+angel__
+deity__
+god__
+titan__
+kaiju__
+godzilla__
+mothra__
+rodan__
+ghidorah__
+gamera__
+cloverfield monster__
+pacific rim kaiju__
+zombie__
+undead__
+ghoul__
+revenant__
+draugr__
+wight__
+liche__
+dullahan__
+banshee__
+wraith__
+specter__
+poltergeist__
+haunt__
+phantom__
+shoggoth__
+cthulhu__
+dagon__
+nyarlathotep__
+azathoth__
+yog-sothoth__
+shub-niggurath__
+hastur__
+elder things__
+mi-go__
+night-gaunts__
+byakhee__
+great race of yith__
+dimensional shambler__
+titan__
+cyclops__
+minotaur__
+gorgon__
+hydra__
+cerberus__
+chimera__
+sphinx__
+manticore__
+basilisk__
+cockatrice__
+hippogriff__
+griffin__
+roc__
+phoenix__
+thunderbird__
+quetzalcoatl__
+leviathan__
+kraken__
+scylla__
+charybdis__
+jörmungandr__
+fenrir__
+dragons__
+wyverns__
+drakes__
+wyrms__
+serpents__
+nagas__
+yuan-ti__
+lizardfolk__
+kobolds__
+orcs__
+ogres__
+trolls__
+giants__
+ettins__
+oni__
+rakshasa__
+asura__
+yokai__
+kappa__
+tengu__
+gashadokuro__
+kuchisake-onna__
+jorogumo__
+arachne__
+stheno__
+euryale__
+medusa__
+gorgons__
+vampires__
+strigoi__
+obayifo__
+penanggalan__
+jiang shi__
+sigbin__
+manananggal__
+pontianak__
+sundel bolong__
+tiyanak__
+rakshasa__
+asura__
+pishacha__
+vetala__
+yaksha__
+daevas__
+parama__
+jinn__
+ifrit__
+ghoul__
+marid__
+shaitan__
+djinn__
+golem__
+nephilim__
+lilim__
+lilin__
+demons__
+devil__
+succubus__
+incubus__
+baphomet__
+beelzebub__
+mephistopheles__
+lucifer__
+legion__
+satan__
+wendigo__
+skinwalker__
+rake__
+fleshgait__
+pale crawler__
+goatman__
+sheepsquatch__
+mothman__
+thunderbird__
+jersey devil__
+loch ness monster__
+ogopogo__
+chupacabra__
+skunk ape__
+bigfoot__
+sasquatch__
+yeti__
+yowie__
+bunyip__
+orang pendek__
+almas__
+ahool__
+mande burung__
+orang-mawas__
+sigbin__
+ahkiyatrio__
+agogwe__
+ijams__
+world serpent__
+leviathan__
+jörmungandr__
+fenrir__
+surtr__
+angel of death__
+reaper__
+pale rider__
+horsemen of apocalypse__
+elder god__
+old one__
+great old one__
+outer god__
+cthulhu__
+nyarlathotep__
+azathoth__
+yog-sothoth__
+shub-niggurath__
+yith__
+mi-go__
+dimensional shambler__
+star vampire__
+byakhee__
+shoggoth__
+eldrazi__
+kaiju attack__
+godzilla__
+giant monster__
+kraken__
+leviathan__
+giant robot__
+berserker__
+gunzerker__
+sea serpent__
+dragon__
+chimera__
+griffin__
+zombies__
+nanites__
+viruses__
+kaiju__
+shoggoth__
+titans__
+dragons__
+demons__
+giant spiders__
+werewolves__
+vampires__
+mutants__
+alien invaders__
+ghosts__
+specters__
+poltergeists__
+wraiths__
+ghouls__
+revenants__
+cthulhu__
+deep ones__
+yeti__
+bigfoot__
+chupacabra__
+kraken__
+leviathan__
+hydra__
+gorgons__
+basilisk__
+chimera__
+manticore__
+minotaur__
+cyclops__
+trolls__
+ogres__
+gargoyles__
+liches__
+necromancers__
+banshees__
+wendigo__
+skinwalkers__
+frost giants__
+fire giants__
+earth elementals__
+water elementals__
+air elementals__
+shadow creatures__
+behemoth__
+harpies__
+sirens__
+sea serpents__
+thunderbirds__
+doppelgangers__
+phantoms__
+lamia__
+djinn__
+efreeti__
+rakshasa__
+nagini__
+hecatoncheires__
+giant worms__
+sandworms__
+mothman__
+hellhounds__
+cerberus__
+griffins__
+phoenix__
+sphinx__
+elder gods__
+old ones__
+nyarlathotep__
+azathoth__
+tsathoggua__
+yig__
+zvilpogghua__
+byakhee__
+mi-go__
+dark young__
+nightgaunts__
+flying polyps__
+servitors of outer gods__
+yog-sothoth__
+glaaki__
+vampiric mist__
+shadow people__
+shade__
+hellspawn__
+pit fiends__
+balrogs__
+nazgul__
+orcs__
+uruk-hai__
+ents__
+treefolk__
+living statues__
+golems__
+stone golems__
+iron golems__
+clay golems__
+flesh golems__
+homunculi__
+simulacra__
+constructs__
+aberrations__
+mind flayers__
+illithids__
+beholders__
+aboleths__
+slaadi__
+cenobites__
+necromorphs__
+xenomorphs__
+predators__
+rancor__
+sarlacc__
+wargs__
+wights__
+lurkers__
+deep dwellers__
+bog monsters__
+swamp things__
+tarrasque__
+zerg__
+overmind__
+broodmother__
+infected__
+plaguebearers__
+chaos spawn__
+great unclean ones__
+bloodthirsters__
+keepers of secrets__
+lords of change__
+soul grinders__
+daemon princes__
+warp beasts__
+horrors__
+hounds of tindalos__
+deep ones__
+servitors of black goat__
+formless spawn__
+migo__
+ghasts__
+nightgaunts__
+spawn of yog-sothoth__
+worms of earth__
+lovecraftian horrors__
+unnamable__
+unknowable__
+colour out of space__
+dagon__
+mother hydra__
+father dagon__
+tcho-tcho__
+insect from shaggai__
+yithians__
+king in yellow__
+hastur__
+yellow sign__
+servants of hastur__
+great race of yith__
+crawling chaos__
+dream-quest of unknown kadath__
+leng spiders__
+moon beasts__
+zoogs__
+gugs__
+ghoul king__
+kuranes__
+randolph carter__
+cthonians__
+zoth-ommog__
+cthylla__
+ghroth__
+atlach-nacha__
+ithaqua__
+rhan-tegoth__
+quachil uttaus__
+shub-niggurath__
+yog-sothoth__
+dholes__
+elder things__
+shoggoths__
+spawn of azathoth__
+tindalosian hounds__
+cupid__
+cherub__
+seraphim__
+archangel__
+michael__
+gabriel__
+raphael__
+uriel__
+satan__
+lucifer__
+beelzebub__
+asmodeus__
+belphegor__
+mammon__
+leviathan__
+lillith__
+azazel__
+abaddon__
+samael__
+valefar__
+decarabia__
+berith__
+astaroth__
+baal__
+moloch__
+chemosh__
+dagon__
+tiamat__
+wraith__
+specter__
+revenant__
+ghoul__
+zombie__
+mummy__
+liche__
+vampire__
+nosferatu__
+strigoi__
+upyr__
+wight__
+barghest__
+wendigo__
+rougarou__
+skinwalker__
+chupacabra__
+yowie__
+bunyip__
+kumiho__
+jenglot__
+penanggalan__
+manananggal__
+aswang__
+pontianak__
+kuntilanak__
+soucouyant__
+tunda__
+tokoloshe__
+anansi__
+mami wata__
+eloko__
+kalik__
+encantado__
+cuca__
+saci__
+nain rouge__
+sluagh__
+cailleach__
+cyhyraeth__
+gwyllion__
+ellyllon__
+bwgan__
+gwilon__
+pwca__
+ihuan__
+ala__
+obstinate__
+orenda__
+will-o'-the-wisp__
+seignior__
+pisky__
+spunkie__
+fenoderee__
+pukwudgie__
+domovoi__
+brownie__
+gremlin__
+imp__
+kobold__
+leprechaun__
+duende__
+kappa__
+nuno sa punso__
+alux__
+boggart__
+tengu__
+boggans__
+dobby__
+smurf__
+gnome__
+pixie__
+sprite__
+goblin__
+hobgoblin__
+troll__
+elf__
+dwarf__
+fairy__
+nymph__
+dryad__
+naiad__
+nisse__
+tomte__
+knocker__
+redcap__
+spriggan__
+bakemono__
+yokai__
+jinn__
+peri__
+puck__
+kikimora__
+rusalka__
+undine__
+sylph__
+neck__
+salamander__
+sandman__
+ouphe__
+menehune__
+patupaiarehe__
+peri__
+dziwozona__
+skogsfru__
+toyol__
+banshee__
+poltergeist__
+succubus__
+incubus__
+wraith__
+specter__
+revenant__
+ghost__
+phantom__
+shade__
+spirit__
+demon__
+devil__
+djinn__
+ifrit__
+rakshasa__
+asura__
+oni__
+yokai__
+kitsune__
+tanuki__
+baku__
+jorogumo__
+gashadokuro__
+nuckelavee__
+kelpie__
+selkie__
+baba yaga__
+leshy__
+vodyanoy__
+mavka__
+domovoi__
+leshak__
+vampir__
+upyr__
+strigoi__
+groac__
+lloigor__
+zhar__
+lloigor__
+zoth-ommog__
+shudde m'ell__
+y'golonac__
+ubbo-sathla__
+yomagn’tho__
+tulzscha__
+xa'ligha__
+zstylzhemghi__
+gloon__
+bugg-shash__
+hziulquoigmnzhah__
+ghatanothoa__
+hnal__
+ka thig__
+nhith__
+gnophkehs__
+bholes__
+yig__
+warrior__
+mage__
+paladin__
+rogue__
+hunter__
+warlock__
+bard__
+cleric__
+druid__
+ranger__
+sorcerer__
+monk__
+barbarian__
+necromancer__
+assassin__
+alchemist__
+shaman__
+knight__
+archer__
+beastmaster__
+berserker__
+champion__
+crusader__
+mystic__
+invoker__
+templar__
+priest__
+elementalist__
+psionicist__
+battlemage__
+spellblade__
+hexblade__
+shadowblade__
+spellcaster__
+thief__
+enchanter__
+witch__
+witch hunter__
+illusionist__
+conjurer__
+geomancer__
+pyromancer__
+cryomancer__
+stormcaller__
+summoner__
+seer__
+oracle__
+valkyrie__
+inquisitor__
+gladiator__
+swashbuckler__
+sellsword__
+mercenary__
+samurai__
+ninja__
+ronin__
+sensei__
+pirate__
+buccaneer__
+corsair__
+privateer__
+dragoon__
+lancer__
+musketeer__
+gunslinger__
+sniper__
+sharpshooter__
+blademaster__
+swordmaster__
+swordsman__
+axeman__
+spearman__
+halberdier__
+pikeman__
+crossbowman__
+bowman__
+longbowman__
+marksman__
+spellwright__
+runecaster__
+runemaster__
+arcane archer__
+magic knight__
+holy knight__
+dark knight__
+death knight__
+blood knight__
+void knight__
+guardian__
+sentinel__
+warden__
+protector__
+defender__
+champion__
+vanguard__
+juggernaut__
+colossus__
+titan__
+reaper__
+harbinger__
+scion__
+chosen__
+ascendant__
+paragon__
+adept__
+operative__
+agent__
+spy__
+infiltrator__
+commando__
+soldier__
+marine__
+trooper__
+pilot__
+starfighter__
+space ranger__
+bounty hunter__
+gadgeteer__
+technomancer__
+mechwarrior__
+cyborg__
+android__
+synthetic__
+clone__
+biomorph__
+telepath__
+telekinetic__
+mindbender__
+chronomancer__
+timewalker__
+dimension walker__
+planeshifter__
+reality bender__
+quantum mage__
+starcaster__
+starseer__
+astromancer__
+voidwalker__
+galactic knight__
+cosmic warrior__
+alienist__
+xenobiologist__
+roboticist__
+engineer__
+scientist__
+geneticist__
+bioengineer__
+chemist__
+physicist__
+medtech__
+medic__
+doctor__
+field surgeon__
+combat medic__
+healer__
+white mage__
+lightbringer__
+sunpriest__
+lunar priest__
+moondancer__
+star priest__
+void priest__
+shadow priest__
+dark mage__
+dark lord__
+overlord__
+archmage__
+grandmaster__
+sage__
+hierophant__
+diviner__
+truthseeker__
+lorekeeper__
+runekeeper__
+spellweaver__
+dreamweaver__
+nightmare weaver__
+warshaper__
+soulshaper__
+spiritwalker__
+phantom__
+ghost__
+specter__
+wraith__
+banshee__
+lich__
+revenant__
+wight__
+vampire__
+lycanthrope__
+werewolf__
+ghoul__
+zombie__
+mummy__
+skeleton__
+bone knight__
+deathmage__
+gravekeeper__
+tomb raider__
+crypt stalker__
+dark avenger__
+shadowstalker__
+nightblade__
+moonblade__
+sunblade__
+stormblade__
+fireblade__
+frostblade__
+earthshaker__
+windwalker__
+wave rider__
+tidecaller__
+seeker__
+wanderer__
+nomad__
+vagabond__
+outlaw__
+ranger__
+pathfinder__
+trailblazer__
+scout__
+explorer__
+tracker__
+beast tamer__
+beast rider__
+beast caller__
+beast whisperer__
+animal handler__
+falconer__
+hawkeye__
+sharpshot__
+gunzerker__
+techblade__
+cyberblade__
+neural knight__
+psi knight__
+obelisk__
+monolith__
+statue__
+effigy__
+totem__
+pillar__
+tower__
+skyscraper__
+fortress__
+castle__
+citadel__
+temple__
+pyramid__
+ziggurat__
+labyrinth__
+maze__
+cavern__
+chasm__
+abyss__
+vortex__
+portal__
+gate__
+barrier__
+wall__
+dam__
+levee__
+mountain__
+anomaly__
+cliff__
+rock formation__
+stonehenge__
+megalith__
+dolmen__
+menhir__
+cromlech__
+cairn__
+barrow__
+tumulus__
+burial mound__
+tomb__
+grave__
+crypt__
+catacomb__
+ruins__
+rubble__
+debris__
+wreckage__
+sunken ship__
+abandoned city__
+ghost town__
+mysterious island__
+lost civilization__
+arcane artifact__
+enigmatic device__
+strange machinery__
+alien technology__
+unknown element__
+bizarre energy source__
+enigmatic force field__
+strange magnetic field__
+unexplained phenomenon__
+battle__
+conflict__
+arson__
+wildfire__
+rebellion__
+uprising__
+plague__
+infection__
+curse__
+evil magic__
+earthquake__
+landslide__
+flood__
+torrential rain__
+pillaging__
+raid__
+famine__
+drought__
+migration__
+flight__
+legendary hero's quest__
+monster rampage__
+infestation__
+explosion__
+impact__
+divine intervention__
+magic catastrophe__
+rebuilding__
+restoration__
+magic civilization__
+fiendish intervention__
+war between giants__
+dragons__
+primordial elemental influence__
+founding of a city__
+fall of a kingdom__
+rise of an empire__
+collapse of an empire__
+discovery of a new land__
+exploration of unknown regions__
+colonization by invaders__
+liberation from tyranny__
+religious schism__
+conversion to a new faith__
+construction of a great monument__
+destruction of a sacred site__
+establishment of a trade route__
+disruption of a trade network__
+invention of a powerful weapon__
+banning of a dangerous technology__
+creation of a magical artifact__
+shattering of a mystical relic__
+rise of a tyrannical ruler__
+overthrow of a benevolent king__
+golden age of art and science__
+dark age of ignorance and fear__
+magical renaissance__
+scientific revolution__
+sudden climate shift__
+slow environmental decay__
+unnatural weather patterns__
+unexplained phenomenon__
+influx of refugees__
+exodus of populace__
+disappearance of a whole civilization__
+emergence of a new species__
+extinction of a powerful race__
+sealing of a great evil__
+unleashing of a sleeping horror__
+opening of a forbidden portal__
+closing of a mystical gate__
+breaking of an ancient pact__
+mending of a broken oath__
+awakening of a titan__
+birth of a star__
+fall of a celestial body__
+arrival of a cosmic entity__
+departure of a god__
+merging of two realms__
+separation of connected lands__
+theft of a magical object__
+recovery of a lost treasure__
+great pilgrimage__
+holy crusade__
+bloody vendetta__
+long-forgotten feud__
+peace treaty that held for centuries__
+betrayal that shattered alliances__
+legendary hunt__
+grand tournament__
+magical experiment gone wrong__
+scientific breakthrough that changed world__
+catastrophic industrial accident__
+uncontrolled magical surge__
+divine blessing upon land__
+terrible curse upon a people__
+pact with a demonic power__
+alliance with a celestial being__
+corruption of a sacred place__
+purification of a tainted land__
+awakening of an ancient machine__
+dismantling of an automated defense system__
+birth of a powerful psychic__
+rise of a charismatic cult leader__
+founding of a secret society__
+exposure of a hidden conspiracy__
+spread of a new philosophy__
+suppression of free thought__
+massive ecological collapse__
+widespread famine leading to cannibalism__
+devastating disease that causes rapid mutation__
+invasive species that overwhelms all others__
+massive psychic shockwave__
+tear in fabric of reality__
+localized time loop__
+complete memory wipe__
+magical transformation of landscape__
+unexplainable shift in gravity__
+strange magnetic anomaly__
+altered perception of reality__
+manifestation of nightmares__
+sudden appearance of illusions__
+corruption of dreams__
+warping of space and time__
+breakdown of natural laws__
+rise of sentient flora__
+awakening of elemental beings__
+clash of titans__
+war between gods and demons__
+creation of a golem__
+animation of a statue__
+summoning of a powerful entity__
+banishment of a great evil__
+transformation of a hero__
+corruption of a noble soul__
+birth of a legendary beast__
+death of a famous dragon__
+rise of a merchant guild__
+fall of a major city__
+mass exodus of fae folk__
+arrival of celestial refugees__
+construction of a grand fortress__
+demolition of a massive structure__
+creation of a artificial ecosystem__
+end of world as they knew it__
+great unification of many races__
+great fragmentation of a people__
+opening of a new age__
+beginning of a dark age__
+period of unprecedented peace__
+time of endless war__
+dawn of a new era__
+rise of a sentient artificial intelligence__
+discovery of key to immortality__
+opening of a massive underground network__
+creation of first arcane university__
+invention of clock__
+creation of a flying machine__
+discovery of fire__
+period of enlightenment__
+space monsters__
+period of immense greed__
+time of religious revival__
+great migration of animals__
+mysterious disappearance of birds__
+blooming of strange flowers__
+falling of black rain__
+rise of a new moon__
+dimming of sun__
+appearance of a new star__
+earth opening up to reveal a dark abyss__
+sky changing color__
+sea turning to blood__
+rivers flowing backwards__
+trees turning to stone__
+mountains turning to dust__
+land becoming barren__
+rise of a powerful magic user__
+downfall of a powerful wizard__
+creation of a sentient spell__
+breaking of a magical seal__
+activation of an ancient artifact__
+period of widespread madness__
+time of enforced quietude__
+time of sudden enlightenment__
+mass delusion__
+coming of a prophet__
+start of a long journey__
+end of a long journey__
+major territorial shift__
+merging of two cultures__
+separation of two groups of people__
+creation of a language__
+destruction of all books__
+widespread loss of memory__
+discovery of a time capsule__
+changing of guard__
+birth of a new god__
+death of a god__
+creation of a new constellation__
+fall of a shooting star__
+discovery of a portal to another world__
+closing of a portal to another world__
+invasion of another world__
+large gathering of otherworldly beings__
+creation of a new race__
+banishment of an old race__
+first signs of sentience__
+last stand of a noble people__
+corruption of an entire city__
+rise of a new religion__
+collapse of all government__
+period of unprecedented change__
+period of profound stagnation__
+birth of a new magical field__
+loss of all magical power__
+arrival of a strange artifact__
+disappearance of a powerful object__
+awakening of a sleeping creature__
+great awakening__
+rise of an ancient enemy__
+massive volcanic eruption__
+great seismic shift__
+massive meteor shower__
+great storm__
+falling of snow during summer__
+rising temperatures in winter__
+sudden change in flora and fauna__
+appearance of strange new species__
+vanishing of an old species__
+breaking of an ancient curse__
+mending of an ancient wrong__
+rise of a noble house__
+fall of a powerful empire__
+beginning of a new age__

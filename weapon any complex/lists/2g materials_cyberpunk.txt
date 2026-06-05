@@ -1,0 +1,160 @@
+neosteel__
+titanium-x__
+carbide alloy__
+chromium steel__
+vibra-alloy__
+plasteel__
+cerametal__
+nanosteel__
+titanium-carbide__
+cyber-alloy__
+starlite__
+carbon fiber reinforced titanium__
+molybdenum alloy__
+armatite__
+durasteel__
+flexi-steel__
+nanoceramic__
+bio-ceramic__
+silica aerogel__
+ceraglass__
+polyceramic__
+hexaceramic__
+alumina ceramic__
+fiberglass composite__
+metalloceramic__
+graphene composite__
+carbon nanotube polymer__
+plasma-infused polymer__
+kevlar-titanium composite__
+polykevlar__
+duralumin polymer__
+silicone-tungsten composite__
+neopolymer__
+elastosteel__
+techno-plastic__
+synth-bone__
+bio-nanite gel__
+hyper-plasma__
+energy crystal__
+liquid metal__
+quantum alloy__
+photonic mesh__
+neon-vibranium__
+plasma-weave__
+nano-foam__
+psychoactive alloy__
+plasmaprene__
+aramid fiber__
+reactive gel__
+holo-glass__
+ionite__
+phased plasma__
+hypercarbon__
+quantum filament__
+electro-metal__
+luminite__
+tesla-coil alloy__
+magneto-plasma__
+tachyon steel__
+void crystal__
+bio-alloy__
+organic metal__
+chitin composite__
+bionanite__
+synthe-sinew__
+mycelium fiber__
+bioplasma__
+genetically modified spider silk__
+organic kevlar__
+living metal__
+psi-steel__
+cryo-fiber__
+ectoplasmic alloy__
+aetherium__
+neuro-weave__
+warp steel__
+phase-shift polymer__
+void alloy__
+stasis metal__
+quantum foam__
+mercurite__
+venusite__
+territe__
+lunite__
+aresite__
+phobite__
+deimite__
+juvite__
+ionite__
+europite__
+ganysite__
+callosite__
+saturnite__
+tiselite__
+rhesite__
+iapalloy__
+uranite__
+mirandite__
+arielite__
+umbrilloy__
+oberonan__
+neptulite__
+tritite__
+plutite__
+charonium__
+eridanite__
+cerilloy__
+pallenite__
+hydrite__
+neixite__
+andromedan__
+perseian__
+triangulite__
+cygnsotope__
+cassiopeium__
+auriganium__
+gemilloy__
+cancrite__
+leoite__
+virgite__
+libryte__
+scorpion steel__
+ophiulloy__
+sagittarium__
+capricite__
+aquariun__
+piscian blend__
+aritesite__
+taurillium__
+orionite__
+eridianloy__
+centaurion__
+luputite__
+coronium__
+serpentium__
+ophiuchite__
+herculian alloy__
+lyranium__
+cygnite__
+pegasium__
+draconian steel__
+carinium__
+hydrite__
+apusium__
+chamaeleite__
+volantium__
+pyxidian alloy__
+antlium__
+pavonium__
+indium__
+grusium__
+phoenicite__
+sculporium__
+microscopium__
+telescopium__
+horologium__
+reticulum__
+fornacite__
+eridanian steel__
+columban alloy__

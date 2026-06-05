@@ -1,0 +1,298 @@
+subject is glowing,__
+subject is oversaturated,__
+subject is inverse colored,__
+subject is silhouetted,__
+subject is bright,__
+subject has glowing edges,__
+subject is thermal vision,__
+subject has chromatic aberration,__
+subject is pixelated selectively,__
+subject is glitch-art styled,__
+subject has x-ray effect,__
+subject is embossed,__
+subject has directional motion blur,__
+subject is cartoonified,__
+subject is sketch-styled,__
+subject has halftone dots,__
+subject is posterized,__
+subject has pointillism effect,__
+subject is cubist-styled,__
+subject is impressionist-styled,__
+subject has neon outline,__
+subject is crystallized,__
+subject has fragmented effect,__
+subject has shattered effect,__
+subject is liquified,__
+subject has vectorized look,__
+subject is low-poly,__
+subject has high-contrast edges,__
+subject is solarized,__
+subject has watercolor effect,__
+subject has oil painting texture,__
+subject is sepia-toned selectively,__
+subject is duotone with vibrant colors,__
+subject is surrounded by particles,__
+subject has radial blur focused on subject,__
+subject is tiled,__
+subject is mosaic,__
+subject has retro comic book style,__
+subject has data visualization overlay,__
+subject is wireframe,__
+subject is double exposure with a related image,__
+subject is anaglyph 3d,__
+subject is red and cyan anaglyph 3d,__
+subject has god rays emanating,__
+subject is color-keyed,__
+subject has only one color visible on subject,__
+subject is surrounded by bokeh,__
+subject is surrounded by a vignette,__
+subject has a dreamy, ethereal glow,__
+subject appears to be made of light,__
+subject has a fractal texture overlay,__
+subject is rendered in a stained-glass style,__
+subject has exaggerated, caricature-like features,__
+subject is partially transparent,__
+subject reveals a pattern beneath,__
+subject has animated texture,__
+subject is top lit,__
+subject is side lit,__
+subject is lit from below,__
+subject has painterly brushstrokes,__
+subject has a mirror-polished reflective surface,__
+subject is pixelated selectively,__
+subject is glitch-art styled,__
+subject has x-ray effect,__
+subject is embossed,__
+subject has radial motion blur,__
+subject is cartoonified,__
+subject is sketch-styled,__
+subject has halftone dots,__
+subject is posterized,__
+subject has pointillism effect,__
+subject is cubist-styled,__
+subject is impressionist-styled,__
+subject has neon outline,__
+subject is crystallized,__
+subject has fragmented effect,__
+subject has shattered effect,__
+subject is liquified,__
+subject has vectorized look,__
+subject is low-poly,__
+subject has high-contrast edges,__
+subject is solarized,__
+subject has watercolor effect,__
+subject has oil painting texture,__
+subject is sepia-toned selectively,__
+subject is duotone with vibrant colors,__
+subject is surrounded by particles,__
+subject has radial blur focused on subject,__
+subject is tiled,__
+subject is mosaic,__
+subject has retro comic book style,__
+subject has data visualization overlay,__
+subject is wireframe,__
+subject is double exposure,__
+subject is double exposure with a related image,__
+subject has god rays emanating,__
+subject is surrounded by bokeh,__
+subject is surrounded by a vignette,__
+subject has a dreamy ethereal glow,__
+subject appears to be made of light,__
+subject has a fractal texture overlay,__
+subject is rendered in a stained-glass style,__
+subject has exaggerated caricature-like features,__
+subject is partially transparent and revealing a pattern beneath,__
+subject has animated texture,__
+subject is top lit,__
+subject is side lit,__
+subject is lit from below,__
+subject has painterly brushstrokes,__
+subject has a mirror-polished reflective surface,__
+subject is outlined,__
+subject is sharpened,__
+subject is embossed,__
+subject is animated,__
+subject is textured,__
+subject is pixelated,__
+subject is holographic,__
+subject is sketchy,__
+subject is painted,__
+subject is watercolor,__
+subject is metallic,__
+subject is chrome,__
+subject is neon,__
+subject is prism,__
+subject is ghostly,__
+subject is x-ray,__
+subject is heat haze,__
+subject is distorted,__
+subject is mirrored,__
+subject is crystallized,__
+subject is stained glass,__
+subject is fractalized,__
+subject is vaporwave,__
+subject is glitched,__
+subject is ascii art,__
+subject is pop art,__
+subject is psychedelic,__
+subject is cartoonized,__
+subject is comic book style,__
+subject is engraved,__
+subject is etched,__
+subject is dotted,__
+subject is striped,__
+subject is spotted,__
+subject is camouflaged,__
+subject is dripping,__
+subject is liquid,__
+subject is fire,__
+subject is ice,__
+subject is smoke,__
+subject is dust,__
+subject is static,__
+subject is electric,__
+subject is magnetic,__
+subject is luminous,__
+subject is iridescent,__
+subject is mother of pearl,__
+subject is opalescent,__
+subject is glittery,__
+subject is reflective,__
+subject is translucent,__
+subject is transparent,__
+subject is wireframe,__
+subject is low poly,__
+subject is high poly,__
+subject is sculpted,__
+subject is carved,__
+subject is projected,__
+subject is projected with light,__
+subject is surrounded by sparks,__
+subject is surrounded by butterflies,__
+subject is surrounded by bubbles,__
+subject is surrounded by stars,__
+subject is surrounded by feathers,__
+subject is surrounded by leaves,__
+subject is surrounded by vines,__
+subject is surrounded by geometric shapes,__
+subject is augmented reality,__
+subject is virtual reality,__
+subject is hyperrealistic,__
+subject is stylized,__
+subject is rendered in clay,__
+subject is rendered in sand,__
+subject is rendered in stone,__
+subject is rendered in wood,__
+subject is rendered in glass,__
+subject is rendered in metal,__
+subject is rendered in fabric,__
+subject is rendered in paper,__
+subject is rendered in plastic,__
+subject is rendered in fur,__
+subject is rendered in skin,__
+subject is rendered in water,__
+subject is animated with trails,__
+subject is animated with motion blur,__
+subject is animated with a halo,__
+subject is animated with light streaks,__
+subject is animated with particles,__
+subject is animated with electricity,__
+subject is animated with fire,__
+subject is animated with water,__
+subject is animated with smoke,__
+subject is animated with dust,__
+subject is animated with glitch effects,__
+subject is neon,__
+subject is pixelated,__
+subject is outlined,__
+subject is wireframe,__
+subject is holographic,__
+subject is transparent,__
+subject is motion blurred,__
+subject is soft focus,__
+subject is high contrast,__
+subject is posterized,__
+subject is vaporwave styled,__
+subject is dithered,__
+subject is low poly,__
+subject is stretched,__
+subject is distorted,__
+subject is x-ray,__
+subject is uv light,__
+subject is sepia toned,__
+subject is split toned,__
+subject is double exposure,__
+subject is halftone,__
+subject is embossed,__
+subject is metallic,__
+subject is cartoonified,__
+subject is gradient mapped,__
+subject is overexposed,__
+subject is ghostly,__
+subject is fuzzy,__
+subject is painted,__
+subject is stained glass,__
+subject is vhs distorted,__
+subject is blooming,__
+subject is abstracted,__
+subject is out of phase,__
+subject is smeared,__
+subject is electric,__
+subject is fractured,__
+subject is rotated,__
+subject is skewed,__
+subject is mirrored,__
+subject is pixel sorted,__
+subject is framed by light,__
+subject is geometric,__
+subject is sketch styled,__
+subject is mosaic,__
+subject is infrared outlined,__
+subject is hypnotic,__
+subject is stippled,__
+subject is traced,__
+subject is faded,__
+subject is soft glowed,__
+subject is shattered,__
+subject is displaced,__
+subject is shadowed,__
+subject is noise textured,__
+subject is poster edged,__
+subject is vaporized,__
+subject is hyper detailed,__
+subject is granulated,__
+subject is soft silhouette,__
+subject is double edged,__
+subject is stylized,__
+subject is glitched,__
+subject is anaglyph,__
+subject is minimalist,__
+subject is calligraphic,__
+subject is overdrawn,__
+subject is inked,__
+subject is tilted,__
+subject is liquified,__
+subject is puffy,__
+subject is puffy outlined,__
+subject is metallic reflected,__
+subject is foggy,__
+subject is watercolor,__
+subject is bokeh enhanced,__
+subject is angular,__
+subject is futuristic,__
+subject is retro filtered,__
+subject is crystallized,__
+subject is dotted,__
+subject is airbrushed,__
+subject is gradient fogged,__
+subject is 3d anaglyph,__
+subject is cloudy,__
+subject is overlapping,__
+subject is outlined in fire,__
+subject is disjointed,__
+subject is masked,__
+subject is surreal,__
+subject is rainbow colored,__
+subject is psychedelic,__
+subject is sketchbook styled,__
+subject is cutout,__

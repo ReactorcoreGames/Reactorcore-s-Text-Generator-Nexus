@@ -1,0 +1,17 @@
+rule of thirds camera framing,__
+centered camera framing,__
+symmetrical camera framing,__
+asymmetrical camera framing,__
+diagonal camera framing,__
+foreground camera framing,__
+background camera framing,__
+natural camera framing,__
+leading lines camera framing,__
+border camera framing,__
+closed camera framing,__
+open camera framing,__
+framing with objects camera framing,__
+headroom camera framing,__
+nose room camera framing,__
+choking the frame camera framing,__
+cut-off camera framing,__

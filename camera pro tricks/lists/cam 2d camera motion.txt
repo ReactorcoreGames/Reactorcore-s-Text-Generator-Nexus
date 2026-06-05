@@ -1,0 +1,73 @@
+still image motion,__
+slow motion motion,__
+fast motion motion,__
+tracking shot motion,__
+steady cam motion,__
+pan motion,__
+tilt motion,__
+zoom-in motion,__
+zoom-out motion,__
+panning shot motion,__
+dolly in motion,__
+dolly out motion,__
+crane shot motion,__
+spin shot motion,__
+camera shake motion,__
+handheld shot motion,__
+swish pan motion,__
+time-lapse motion,__
+hyper-lapse motion,__
+still image motion,__
+slow motion motion,__
+fast motion motion,__
+tracking shot motion,__
+steady cam motion,__
+pan motion,__
+tilt motion,__
+zoom-in motion,__
+zoom-out motion,__
+panning shot motion,__
+dolly in motion,__
+dolly out motion,__
+crane shot motion,__
+spin shot motion,__
+camera shake motion,__
+handheld shot motion,__
+swish pan motion,__
+time-lapse motion,__
+hyper-lapse motion,__
+rack focus motion,__
+whip pan motion,__
+overhead shot motion,__
+low-angle shot motion,__
+high-angle shot motion,__
+aerial shot motion,__
+reverse tracking shot motion,__
+point-of-view shot motion,__
+circular dolly motion,__
+zoom-in-out motion,__
+push-in shot motion,__
+pull-out shot motion,__
+tilt-up motion,__
+tilt-down motion,__
+side-to-side motion,__
+follow shot motion,__
+wide shot motion,__
+close-up shot motion,__
+medium shot motion,__
+jib shot motion,__
+steady cam dolly motion,__
+panoramic shot motion,__
+rotating shot motion,__
+handheld tracking shot motion,__
+snap zoom motion,__
+dolly zoom motion,__
+dutch angle motion,__
+crane up motion,__
+crane down motion,__
+push-pull shot motion,__
+tilt shift motion,__
+spinning camera motion,__
+arc shot motion,__
+overhead tracking shot motion,__
+vertical tracking shot motion,__

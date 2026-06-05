@@ -1,0 +1,233 @@
+background is blurred,__
+background is grayscale,__
+background is darkened,__
+background is washed out,__
+background is dark,__
+background is infrared vision,__
+background has scanline overlay,__
+background is desaturated,__
+background is colorized in green,__
+background is motion blurred radially,__
+background is motion blurred linearly,__
+background has tilt-shift effect,__
+background is pixelated heavily,__
+background is noisy,__
+background is grainy,__
+background has vignette dark edges,__
+background is out of focus,__
+background has limited color palette,__
+background is abstracted,__
+background has geometric pattern overlay,__
+background is textured,__
+background is muted,__
+background has reduced dynamic range,__
+background has radial gradient,__
+background is warped/distorted,__
+background is split tone,__
+background is colorized in different color,__
+background is faded,__
+background is clear,__
+background has light leak effect,__
+background has film grain overlay,__
+background has dust and scratches overlay,__
+background is overexposed,__
+background is underexposed,__
+background has chromatic aberration selectively on bg,__
+background has gaussian blur,__
+background has lens flare subtly,__
+background is rendered as negative,__
+background is converted to ascii art,__
+background is reduced to outlines,__
+background has minimalist flat design,__
+background is stylized as blueprint,__
+background is dithered,__
+background has tv snow static,__
+background is colorized in blue,__
+background is colorized in yellow,__
+background is colorized in red,__
+background is colorized in purple,__
+background has a subtle pulsing glow,__
+background features distorted elongated shapes,__
+background is overlaid with a geometric grid,__
+background appears to be underwater,__
+background is rendered in a pointillist style but blurry,__
+background has a strong directional light source from off-screen,__
+background is composed of repeating abstract patterns,__
+background has a melting effect,__
+background has a dripping effect,__
+background is tiled,__
+background is patterned,__
+background is noisy,__
+background is grainy,__
+background is abstract,__
+background is minimalist,__
+background is geometric,__
+background is organic,__
+background is grunge,__
+background is vintage,__
+background is retro,__
+background is sepia toned,__
+background is duotone,__
+background is polychromatic,__
+background is monochromatic,__
+background is solarized,__
+background is vignetted,__
+background is distorted lens,__
+background is fisheye lens,__
+background is zoomed in,__
+background is zoomed out,__
+background is panoroma,__
+background is night vision,__
+background is heat mapped,__
+background is topographic,__
+background is dithered,__
+background is reduced color palette,__
+background is halftone,__
+background is pointillist,__
+background is impressionistic,__
+background is expressionistic,__
+background is surreal,__
+background is dreamlike,__
+background is nightmare fuel,__
+background is ethereal,__
+background is cosmic,__
+background is underwater,__
+background is overexposed,__
+background is underexposed,__
+background is double exposed,__
+background is motion blurred,__
+background is radial blurred,__
+background is zoom blurred,__
+background is chromatic aberration,__
+background is film grain,__
+background is vhs style,__
+background is scratched,__
+background is cracked,__
+background is weathered,__
+background is eroded,__
+background is decayed,__
+background is corroded,__
+background is rusty,__
+background is dirty,__
+background is stained,__
+background is smudged,__
+background is splattered,__
+background is textured with fabric,__
+background is textured with wood,__
+background is textured with metal,__
+background is textured with stone,__
+background is textured with glass,__
+background is textured with sand,__
+background is textured with water,__
+background is mirrored,__
+background is rotated,__
+background is skewed,__
+background is offset,__
+background is shifted,__
+background is warped,__
+background is twirled,__
+background is swirled,__
+background is collaged,__
+background is fractured,__
+background is repeated,__
+background is mirrored and repeated,__
+background is animated loop,__
+background is diffused,__
+background is noisy,__
+background is smudged,__
+background is grainy,__
+background is faded,__
+background is cross processed,__
+background is washed in neon,__
+background is vaporwave filtered,__
+background is cartoon shaded,__
+background is shattered glass,__
+background is thermal filtered,__
+background is out of focus,__
+background is oversharpened,__
+background is rippled,__
+background is distorted grid,__
+background is kaleidoscopic,__
+background is tilt shifted,__
+background is gradient blurred,__
+background is dreamy,__
+background is frosted glass,__
+background is penciled,__
+background is crayon textured,__
+background is paper textured,__
+background is streaked,__
+background is shadow casted,__
+background is scanned,__
+background is fuzzy,__
+background is cracked,__
+background is water ripples,__
+background is bokeh,__
+background is stained,__
+background is framed in dark,__
+background is night vision,__
+background is cyberpunk styled,__
+background is uv washed,__
+background is glassy,__
+background is softened,__
+background is sketchy,__
+background is misted,__
+background is tinted in haze,__
+background is fragmented,__
+background is circuit overlayed,__
+background is cartooned,__
+background is distant focus,__
+background is glowing outlines,__
+background is abstract noise,__
+background is depth masked,__
+background is soft gradient,__
+background is vignetted,__
+background is black and white,__
+background is static textured,__
+background is hand drawn,__
+background is pixelated grid,__
+background is dotted lines,__
+background is painted over,__
+background is thick lined,__
+background is hollowed out,__
+background is silhouette framed,__
+background is split toned,__
+background is overexposed,__
+background is water droplets,__
+background is raining,__
+background is reflective,__
+background is motion traced,__
+background is double exposure,__
+background is foggy filtered,__
+background is mirrored,__
+background is shadow layered,__
+background is marble textured,__
+background is color blocked,__
+background is mosaic filtered,__
+background is stippled,__
+background is skewed perspective,__
+background is bordered,__
+background is sepia washed,__
+background is paper edged,__
+background is vhs filtered,__
+background is old film grained,__
+background is electric fuzz,__
+background is solarized,__
+background is infrared fogged,__
+background is chiaroscuro styled,__
+background is stretched horizontally,__
+background is dotted pattern,__
+background is surreal,__
+background is poster print,__
+background is stained glass,__
+background is transparent textured,__
+background is sliced,__
+background is x-ray faint,__
+background is puffy clouded,__
+background is airbrushed soft,__
+background is outlined with light,__
+background is parallaxed,__
+background is 3d mesh,__
+background is fog blurred,__
+background is wavy textured,__
+background is oil painted,__
+background is rotoscoped,__

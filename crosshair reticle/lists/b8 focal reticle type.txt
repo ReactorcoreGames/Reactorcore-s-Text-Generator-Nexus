@@ -1,0 +1,79 @@
+bullseye__
+eye__
+eyeball__
+chevron__
+cross__
+dot__
+reticle__
+scope__
+iron sights__
+laser__
+focal point__
+diamond__
+star__
+arrowhead__
+pixel grid__
+sniper mark__
+barrel focus__
+hit indicator__
+red dot__
+rangefinder__
+hex__
+windage__
+prism__
+trajectory__
+aperture__
+ghost ring__
+dynamic grid__
+crosshairs__
+aimpoint__
+mil-dot__
+graticule__
+quadrant__
+axis lines__
+centermark__
+viewfinder__
+boresight__
+pips__
+hair cross__
+centerdot__
+calibrator__
+guideline__
+target dot__
+crossmark__
+gridmark__
+pinhole__
+centercross__
+crosspoint__
+dot sight__
+crosshair__
+sight dot__
+aim dot__
+zero point__
+targeting reticle__
+laser guide__
+sightline__
+grid overlay__
+diamond sight__
+star alignment__
+holographic marker__
+precision notch__
+celestial alignment__
+sniper’s mark__
+predator’s gaze__
+digital overlay__
+tactical lens__
+apex__
+center__
+convergence__
+dead-center__
+exactitude__
+focal__
+focus__
+intersection__
+mark__
+nexus__
+core__
+pinpoint__
+spot__
+target__

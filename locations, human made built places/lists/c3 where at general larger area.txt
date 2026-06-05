@@ -1,0 +1,50 @@
+within city__
+within a megacity__
+within a megastructure__
+within cave__
+within spacestation__
+within starship__
+in a rural area__
+in a village__
+in a suburban area__
+in a town__
+in an arcology__
+on an island__
+on a floating island__
+floating on water__
+at a floating city__
+at a floating town__
+at a floating village __
+in an underwater district__
+in an underground network__
+on a space habitat__
+in a cave system__
+in a sky city__
+in a virtual world__
+in a virtual environment__
+in cyberspace__
+in a space elevator__
+on an artificial island__
+on reclaimed land__
+on a moving vehicle__
+on a train__
+at a caravan__
+in a mobile city__
+in a mega dome__
+inside dome city__
+in a bio-dome__
+in a self-contained environment__
+on a ship__
+on a seafaring city__
+within a massive ship__
+in a crater__
+at a crater bas__
+at a underwater city__
+in a giant tree__
+on a plateau__
+at a mountain city__
+in a floating fortress__
+at a fortress__
+in a bunker complex__
+in a castle__
+in a dungeon__
